@@ -8,22 +8,25 @@ export const Scene8_OutroCTA: React.FC = () => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
 
-  const cardPop = spring({
-    frame: frame - 4,
+  // 1. Header Stamp Animation
+  const stampPop = spring({
+    frame: frame - 2,
     fps,
-    config: { damping: 11, stiffness: 130 },
+    config: { damping: 11, stiffness: 140 },
   });
 
-  const btnPop = spring({
-    frame: frame - 10,
+  // 2. Poll cards entrance
+  const pollSpring = spring({
+    frame: frame - 6,
     fps,
-    config: { damping: 11, stiffness: 130 },
+    config: { damping: 12, stiffness: 120 },
   });
 
-  const btnPulse = 1 + Math.sin(frame * 0.15) * 0.03;
+  // 3. CTA button pulse
+  const ctaScale = 1 + Math.sin(frame * 0.25) * 0.04;
 
   return (
-    <AbsoluteFill>
+    <AbsoluteFill style={{ backgroundColor: '#030712' }}>
       <ParticleBackground theme="indigo" />
 
       <svg
@@ -33,121 +36,170 @@ export const Scene8_OutroCTA: React.FC = () => {
           inset: 0,
           width: '100%',
           height: '100%',
-          zIndex: 10,
           fontFamily: "'Fredoka', 'Plus Jakarta Sans', sans-serif",
         }}
       >
         <defs>
-          <linearGradient id="followGrad8" x1="0%" y1="0%" x2="100%" y2="0%">
-            <stop offset="0%" stopColor="#ef4444" />
-            <stop offset="50%" stopColor="#f43f5e" />
+          <linearGradient id="outroCtaGrad5" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stopColor="#6366f1" />
+            <stop offset="50%" stopColor="#8b5cf6" />
             <stop offset="100%" stopColor="#ec4899" />
           </linearGradient>
-          <filter id="ctaGlow8" x="-20%" y="-20%" width="140%" height="140%">
+
+          <filter id="ctaShadow5" x="-20%" y="-20%" width="140%" height="140%">
             <feGaussianBlur stdDeviation="12" result="blur" />
             <feComposite in="SourceGraphic" in2="blur" operator="over" />
           </filter>
         </defs>
 
-        {/* 1. TOP INTERACTIVE POLL QUESTION CARD */}
-        <g transform={`translate(540, 260) scale(${Math.max(0, cardPop)})`}>
+        {/* 1. Header Stamp (Safe at Y=160, well above character head) */}
+        <g transform={`translate(540, 160) rotate(-1) scale(${Math.max(0, stampPop)})`}>
           <rect
-            x="-380"
-            y="-65"
-            width="760"
-            height="130"
-            rx="32"
-            fill="rgba(15, 23, 42, 0.9)"
-            stroke="#eab308"
+            x="-270"
+            y="-36"
+            width="540"
+            height="72"
+            rx="26"
+            fill="#1e1b4b"
+            stroke="#818cf8"
             strokeWidth="3.5"
-            filter="drop-shadow(0px 10px 30px rgba(0,0,0,0.5))"
+            filter="drop-shadow(0px 8px 24px rgba(129, 140, 248, 0.45))"
           />
           <text
             x="0"
-            y="-10"
-            fill="#ffffff"
+            y="13"
             fontSize="30"
             fontWeight="900"
+            fill="#e0e7ff"
             textAnchor="middle"
+            letterSpacing="1"
             fontFamily="'Fredoka', sans-serif"
           >
-            Jujur, kamu udah nguap berapa kali? 👇
-          </text>
-          <text
-            x="0"
-            y="30"
-            fill="#facc15"
-            fontSize="22"
-            fontWeight="800"
-            textAnchor="middle"
-            fontFamily="'Plus Jakarta Sans', sans-serif"
-          >
-            A. 1 - 2 kali 🥱 | B. Berkali-kali! 😭 | C. Kebal 🛡️
+            POLL @TIBATIBAPAHAM 💬
           </text>
         </g>
 
-        {/* 2. VIBRANT FOLLOW BUTTON PILL (Prominent at y=400) */}
-        <g transform={`translate(540, 400) scale(${Math.max(0, btnPop) * btnPulse})`}>
+        {/* 2. Character & Mascot Stage (Centered around Y=530, soles at Y=764, head well below header) */}
+        {/* Ground Contact Shadows directly under soles */}
+        <ellipse cx="380" cy="766" rx="105" ry="13" fill="rgba(0,0,0,0.55)" filter="blur(6px)" />
+        <ellipse cx="700" cy="620" rx="70" ry="12" fill="rgba(0,0,0,0.45)" filter="blur(5px)" />
+
+        <g transform="translate(380, 530)">
+          <MainCharacter
+            mood="happy"
+            scale={1.10}
+          />
+          {/* Floating Zzz / Yawn mood particles */}
+          {['Z', 'z', 'z'].map((item, idx) => {
+            const floatOffset = ((frame * 2.2 + idx * 30) % 90);
+            return (
+              <text
+                key={idx}
+                x={70 + idx * 20}
+                y={-120 - floatOffset}
+                fill="#a5b4fc"
+                fontSize={20 + idx * 3}
+                fontWeight="900"
+                fontFamily="'Fredoka', sans-serif"
+                opacity={1 - floatOffset / 90}
+              >
+                {item}
+              </text>
+            );
+          })}
+        </g>
+
+        <g transform="translate(700, 520)">
+          <BrainMascot mood="happy" scale={0.88} glasses={true} />
+        </g>
+
+        {/* 3. Interactive Poll Options (Centered at Y=890, safe < 1220) */}
+        <g transform={`translate(540, 890) scale(${Math.max(0, pollSpring)})`}>
+          {/* Option A: 1 - 2 Kali */}
+          <g transform="translate(-215, 0)">
+            <rect
+              x="-195"
+              y="-65"
+              width="390"
+              height="130"
+              rx="24"
+              fill="#1e1b4b"
+              stroke="#818cf8"
+              strokeWidth="3.5"
+              filter="url(#ctaShadow5)"
+            />
+            <text x="0" y="-12" fontSize="28" fontWeight="900" fill="#c7d2fe" textAnchor="middle" fontFamily="'Fredoka', sans-serif">
+              🥱 1 - 2 KALI
+            </text>
+            <text x="0" y="24" fontSize="18" fontWeight="700" fill="#e0e7ff" textAnchor="middle" fontFamily="'Plus Jakarta Sans', sans-serif">
+              Peka & Empati Tinggi! ✨
+            </text>
+          </g>
+
+          {/* Option B: Kebal Total */}
+          <g transform="translate(215, 0)">
+            <rect
+              x="-195"
+              y="-65"
+              width="390"
+              height="130"
+              rx="24"
+              fill="#0f172a"
+              stroke="#38bdf8"
+              strokeWidth="3.5"
+              filter="url(#ctaShadow5)"
+            />
+            <text x="0" y="-12" fontSize="28" fontWeight="900" fill="#7dd3fc" textAnchor="middle" fontFamily="'Fredoka', sans-serif">
+              🛡️ KEBAL TOTAL
+            </text>
+            <text x="0" y="24" fontSize="18" fontWeight="700" fill="#bae6fd" textAnchor="middle" fontFamily="'Plus Jakarta Sans', sans-serif">
+              Hati Baja atau Ngantuk Berat? 😴
+            </text>
+          </g>
+        </g>
+
+        {/* 4. Large CTA Comment Button (Centered at Y=1030, safe from 1220 max) */}
+        <g transform={`translate(540, 1030) scale(${ctaScale})`}>
           <rect
-            x="-290"
-            y="-38"
-            width="580"
-            height="76"
-            rx="38"
-            fill="url(#followGrad8)"
+            x="-380"
+            y="-40"
+            width="760"
+            height="80"
+            rx="40"
+            fill="url(#outroCtaGrad5)"
             stroke="#ffffff"
             strokeWidth="3.5"
-            filter="url(#ctaGlow8)"
+            filter="url(#ctaShadow5)"
           />
           <text
             x="0"
             y="12"
-            fill="#ffffff"
-            fontSize="32"
+            fontSize="26"
             fontWeight="900"
+            fill="#ffffff"
             textAnchor="middle"
+            letterSpacing="0.5"
             fontFamily="'Fredoka', sans-serif"
-            letterSpacing="2"
           >
-            🔔 FOLLOW @TibaTibaPaham
+            👇 TULIS DI KOMENTAR SEKARANG!
           </text>
         </g>
 
-        {/* 3. CHARACTERS: MainCharacter & BrainMascot standing proudly together */}
-        {/* Main Character */}
-        <g transform="translate(360, 1080)">
-          <MainCharacter
-            mood="happy"
-            holdingItem="none"
-            scale={1.55}
-          />
-        </g>
-
-        {/* Brain Mascot (Right beside character) */}
-        <g transform="translate(730, 960)">
-          <BrainMascot
-            mood="waving"
-            scale={1.25}
-            glasses={true}
-          />
-        </g>
-
-        {/* Floating social heart particles */}
-        {[
-          { x: 200, y: 720, char: '❤️' },
-          { x: 880, y: 740, char: '💬' },
-          { x: 540, y: 550, char: '✨' },
-        ].map((item, idx) => (
+        {/* 5. Channel Follow Pill (Centered at Y=1140, safe < 1220) */}
+        <g transform="translate(540, 1140)">
+          <rect x="-260" y="-22" width="520" height="44" rx="22" fill="#0f172a" stroke="#818cf8" strokeWidth="2" />
           <text
-            key={idx}
-            x={item.x}
-            y={item.y + Math.sin(frame * 0.2 + idx) * 10}
-            fontSize="38"
+            x="0"
+            y="7"
+            fontSize="18"
+            fontWeight="800"
+            fill="#a5b4fc"
             textAnchor="middle"
+            fontFamily="'Plus Jakarta Sans', sans-serif"
           >
-            {item.char}
+            FOLLOW @TibaTibaPaham • TIBA-TIBA PAHAM SAINS
           </text>
-        ))}
+        </g>
       </svg>
     </AbsoluteFill>
   );

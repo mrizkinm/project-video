@@ -78,8 +78,6 @@ export const HypnicJerkVideo: React.FC = () => {
         <Audio src={staticFile('audio/ep3_voiceover/scene1.mp3')} volume={1.0} />
         <Scene1_FloatingSleep />
         <ViralCaptions
-          badge="🛌 LAGI TERLENTANG"
-          badgeColor="#0ea5e9"
           text="Lagi enak-enak terlentang mau tidur nyenyak di kasur..."
           highlightWord="terlentang"
         />
@@ -100,8 +98,6 @@ export const HypnicJerkVideo: React.FC = () => {
         <Audio src={staticFile('audio/sfx/whoosh.wav')} volume={0.12} />
         <Scene2_CliffFall />
         <ViralCaptions
-          badge="💥 KAKI NYENTAK!"
-          badgeColor="#ef4444"
           text="Tiba-tiba... DEG! Kaki berasa melangkah ke jurang kosong!"
           highlightWord="jurang"
         />
@@ -122,8 +118,6 @@ export const HypnicJerkVideo: React.FC = () => {
         <Audio src={staticFile('audio/sfx/pop.wav')} volume={0.12} />
         <Scene3_WakeUpShock />
         <ViralCaptions
-          badge="😱 KAGET BUKAN MAIN"
-          badgeColor="#f59e0b"
           text="Tubuh langsung kesentak bangun, jantung deg-degan kencang!"
           highlightWord="kesentak"
         />
@@ -144,8 +138,6 @@ export const HypnicJerkVideo: React.FC = () => {
         <Audio src={staticFile('audio/sfx/chime.wav')} volume={0.12} />
         <Scene4_BrainDiagnosis />
         <ViralCaptions
-          badge="⚡ HYPNIC JERK"
-          badgeColor="#8b5cf6"
           text="Tenang, ini fenomena alami bernama Hypnic Jerk!"
           highlightWord="Hypnic"
         />
@@ -166,8 +158,6 @@ export const HypnicJerkVideo: React.FC = () => {
         <Audio src={staticFile('audio/sfx/whoosh.wav')} volume={0.12} />
         <Scene5_AncientTree />
         <ViralCaptions
-          badge="🌳 OTAK SALAH PAHAM"
-          badgeColor="#10b981"
           text="Pas otot tubuhmu mengendur cepat, otak purba mengira kamu lagi jatuh dari pohon!"
           highlightWord="pohon!"
         />
@@ -188,8 +178,6 @@ export const HypnicJerkVideo: React.FC = () => {
         <Audio src={staticFile('audio/sfx/glitch.wav')} volume={0.12} />
         <Scene6_ElectricSignal />
         <ViralCaptions
-          badge="⚡ SINYAL DARURAT"
-          badgeColor="#f59e0b"
           text="Makanya otak langsung kirim sinyal kejut listrik darurat ke kaki!"
           highlightWord="darurat"
         />
@@ -210,8 +198,6 @@ export const HypnicJerkVideo: React.FC = () => {
         <Audio src={staticFile('audio/sfx/ding.wav')} volume={0.12} />
         <Scene7_StretchingHack />
         <ViralCaptions
-          badge="💡 HACK TIDUR LELAP"
-          badgeColor="#10b981"
           text="Makin parah kalau kamu stres atau main HP! Coba peregangan ringan sebelum tidur."
           highlightWord="peregangan"
         />
@@ -232,58 +218,10 @@ export const HypnicJerkVideo: React.FC = () => {
         <Audio src={staticFile('audio/sfx/bell.wav')} volume={0.14} />
         <Scene8_OutroCTA />
         <ViralCaptions
-          badge="👇 TAG TEMEN KAMU!"
-          badgeColor="#3b82f6"
           text="Pernah ngalamin ini semalem? Tag temanmu dan follow biar Tiba-Tiba Paham!"
           highlightWord="follow"
         />
       </Sequence>
-
-      {/* 🏷️ TOP HEADER WATERMARK (Kurzgesagt/Vox Branding) */}
-      <div
-        style={{
-          position: 'absolute',
-          top: 60,
-          left: 50,
-          right: 50,
-          display: 'flex',
-          justifyContent: 'space-between',
-          alignItems: 'center',
-          zIndex: 90,
-          pointerEvents: 'none',
-        }}
-      >
-        <div
-          style={{
-            background: 'linear-gradient(90deg, #f59e0b 0%, #ef4444 100%)',
-            color: '#ffffff',
-            fontWeight: 900,
-            fontSize: 24,
-            padding: '10px 26px',
-            borderRadius: 30,
-            letterSpacing: 1.5,
-            fontFamily: "'Fredoka', sans-serif",
-            boxShadow: '0 6px 18px rgba(0,0,0,0.5)',
-            border: '2px solid rgba(255,255,255,0.25)',
-          }}
-        >
-          ⚡ SAINS TIDUR
-        </div>
-        <div
-          style={{
-            color: '#facc15',
-            fontWeight: 800,
-            fontSize: 26,
-            backgroundColor: 'rgba(15,23,42,0.85)',
-            padding: '8px 22px',
-            borderRadius: 20,
-            border: '2px solid rgba(250,204,21,0.5)',
-            fontFamily: "'Fredoka', sans-serif",
-          }}
-        >
-          #TibaTibaPaham
-        </div>
-      </div>
 
       {/* 📊 BOTTOM PROGRESS BAR */}
       <ProgressBar />

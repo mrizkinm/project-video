@@ -79,7 +79,7 @@ export const Scene1_VoiceNote: React.FC = () => {
         </g>
 
         {/* Sound Waves radiating upwards from smartphone held in hand */}
-        <g transform="translate(560, 960)">
+        <g transform="translate(530, 890)">
           {[1, 2, 3].map((rIdx) => {
             const waveProgress = ((frame * 4 + rIdx * 20) % 60) / 60;
             return (
@@ -97,12 +97,13 @@ export const Scene1_VoiceNote: React.FC = () => {
           })}
         </g>
 
-        {/* Character Shifted Slightly Left to Give Room to VN Bubble */}
-        <g transform="translate(410, 1070)">
+        {/* Character Safe at Y=960, soles at Y=1237, zero caption overlap */}
+        <ellipse cx="410" cy="1237" rx="120" ry="14" fill="rgba(0,0,0,0.45)" filter="blur(6px)" />
+        <g transform="translate(410, 960)">
           <MainCharacter
             mood="confused"
             holdingItem="phone"
-            scale={1.58}
+            scale={1.30}
             sweatDrop={true}
           />
         </g>

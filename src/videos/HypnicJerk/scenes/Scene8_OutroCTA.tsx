@@ -66,7 +66,7 @@ export const Scene8_OutroCTA: React.FC = () => {
             letterSpacing="1"
             fontFamily="'Fredoka', sans-serif"
           >
-            🛌 SEMALEM KAKI KAMU NYENTAK?
+            SEMALEM KAKI KAMU NYENTAK?
           </text>
         </g>
 
@@ -93,7 +93,7 @@ export const Scene8_OutroCTA: React.FC = () => {
             letterSpacing="1.5"
             fontFamily="'Fredoka', sans-serif"
           >
-            👉 FOLLOW @TibaTibaPaham
+            FOLLOW @TibaTibaPaham
           </text>
         </g>
 
@@ -102,11 +102,14 @@ export const Scene8_OutroCTA: React.FC = () => {
           {/* Soft ambient glow */}
           <circle cx="0" cy="0" r="50" fill="#facc15" opacity="0.3" />
           <circle cx="0" cy="0" r="35" fill="#fef08a" />
-          {/* Crescent Moon Icon */}
-          <text x="0" y="13" fontSize="40" textAnchor="middle">🌙</text>
-          {/* Sparkles */}
-          <text x="-55" y="-12" fontSize="20">✨</text>
-          <text x="45" y="-10" fontSize="20">✨</text>
+          {/* Clean SVG Crescent Moon */}
+          <path
+            d="M 10 -22 A 25 25 0 0 1 -18 16 A 25 25 0 0 0 10 -22 Z"
+            fill="#eab308"
+          />
+          {/* Clean 4-point vector stars */}
+          <path d="M -50 -12 Q -45 -12 -45 -17 Q -45 -12 -40 -12 Q -45 -12 -45 -7 Q -45 -12 -50 -12 Z" fill="#facc15" />
+          <path d="M 45 -10 Q 50 -10 50 -15 Q 50 -10 55 -10 Q 50 -10 50 -5 Q 50 -10 45 -10 Z" fill="#facc15" />
         </g>
 
         {/* Characters Side-by-Side: Main Character (1.6x) & Brain Mascot (1.25x) */}

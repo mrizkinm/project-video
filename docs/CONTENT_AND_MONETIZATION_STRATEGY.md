@@ -1,18 +1,18 @@
 # 🚀 Strategi Konten, Algoritma, & Monetisasi
 ## Brand: Tiba-Tiba Paham (`@tibatibapaham`)
-*Dokumen Rencana Pertumbuhan Jangka Pendek & Menengah (0 ke 100K+ Followers)*
+*Dokumen Rencana Pertumbuhan Jangka Pendek & Menengah (0 ke 100K+ Followers) — Tersinkron dengan `GEMINI.md` & `VIDEO_PRODUCTION_RULES.md`*
 
 ---
 
 ## 🎯 1. Filosofi Brand & Posisi Pasar (*Brand Positioning*)
 
 ### Value Proposition:
-> **"Bukan ngafalin rumus sekolah, tapi ngebongkar fenomena aneh & relatable yang dialami otak dan tubuh manusia setiap hari—dalam animasi 2D yang asyik, santai, dan langsung bikin 'OOH GITU!'."**
+> **"Bukan ngafalin rumus sekolah, tapi ngebongkar fenomena aneh & relatable yang dialami otak dan tubuh manusia setiap hari—dalam animasi pop-science 2D yang asyik, padat, dan langsung bikin 'OOH GITU!'."**
 
 ### Mengapa Niche Pop-Science Keseharian Sangat Mudah Viral?
-1. **Self-Relevance Tinggi:** Setiap orang punya otak dan tubuh. Ketika penonton melihat fenomena yang pernah mereka alami (*Doorway Effect*, kopi bikin ngantuk, overthinking jam 2 pagi), mereka merasakan validasi emosional.
-2. **Tingkat Shareability Luar Biasa:** Orang membagikan video pop-science bukan untuk pamer, tapi untuk menandai teman (*"Ini lu banget sumpah! 😂"*) atau terlihat pintar (*"Ternyata ada penjelasan ilmiahnya lho!"*).
-3. **Kompetisi Minim Kualitas Animasi:** Kebanyakan kreator hanya menampilkan wajah berbicara (*talking head*). Tiba-Tiba Paham memiliki keunggulan visual diferensiasi (*vector animation* khas Remotion dengan karakter eureka dan maskot otak) yang setara dengan channel internasional (*Kurzgesagt, Vox, AsapSCIENCE*).
+1. **Self-Relevance Tinggi (>80% Audiens):** Setiap orang punya otak dan tubuh. Ketika penonton melihat fenomena yang pernah mereka alami (*Doorway Effect*, kopi bikin ngantuk, chat di-read bikin overthinking, lagu nyangkut di kepala), mereka langsung merasa tervalidasi.
+2. **Tingkat Shareability Luar Biasa:** Orang membagikan video pop-science bukan untuk pamer, tapi untuk menandai teman (*"Ini kamu banget!"*) atau berbagi fakta unik (*"Ternyata ada penjelasan ilmiahnya!"*).
+3. **Diferensiasi Visual & Gaya Channel:** Mengusung identitas **80% Dark Atmospheric Pop-Science** (*Kurzgesagt / Vox style* dengan `MainCharacter`, `BrainMascot`, dan anatomi vektor presisi) + **20% Motion Polish** (*squash-and-stretch*, *gravity drop-in*, *crossfade* 15–18 frame, dan `CameraRig`), serta **latar kondisi real tanpa partikel** di scene pembuka.
 
 ---
 
@@ -22,87 +22,79 @@ Untuk menjaga pertumbuhan traffic sekaligus loyalitas penonton, gunakan pembagia
 
 ```
           ▲
-         / \     10% Community & Fun Interactive (Q&A, Tes Fokus, Challenge)
+         / \     10% Community & Fun Interactive (Q&A, Tes Otak, Polling)
         /---\
        /     \   20% Deep Mind-Blowing Science (Psikologi, Paradoks, Memori)
       /-------\
-     /         \ 70% Viral Everyday Glitches (Hal-hal relatable sehari-hari)
+     /         \ 70% Viral Everyday Glitches (Fenomena tubuh & otak >80% dialami orang)
     /___________\
 ```
 
 ### 1. 🟢 70% Viral Everyday Glitches (Mesin Traffic / FYP Magnet)
-* **Tujuan:** Menjangkau penonton baru seluas-luasnya di FYP TikTok, Explore Reels, dan Shorts Feed.
-* **Ciri Khas:** Wajib diawali kalimat *"Pernah nggak sih kamu..."* atau *"Kenapa kita suka..."*.
-* **Topik Siap Produksi (Ide Judul):**
-  1. *Kenapa buka kulkas sering bikin mendadak lupa mau ngambil apa?* (Variasi Doorway Effect)
-  2. *Kenapa minum kopi bukannya seger malah bikin makin ngantuk?* (Reseptor Adenosin)
-  3. *Kenapa suara rekaman sendiri kedengeran aneh & bikin jijik?* (Konduksi Tulang)
-  4. *Kenapa nguap itu bisa nular, bahkan cuma denger suaranya aja?* (Mirror Neurons)
-  5. *Kenapa waktu kerasa cepet pas main game/HP, tapi lama banget pas nunggu antrean?* (Dopamin & Time Perception)
-  6. *Kenapa mata kita suka kedutan sendiri? Pertanda apes atau sinyal tubuh?* (Myokymia)
-  7. *Kenapa pas mau tidur kaki tiba-tiba nendang/berasa jatuh dari jurang?* (Hypnic Jerk)
-  8. *Kenapa kita suka kepikiran skenario terburuk pas mau tidur?* (Overthinking & Threat Simulator)
+* **Tujuan:** Menjangkau penonton baru seluas-luasnya di FYP TikTok, Explore Reels, dan YouTube Shorts Feed.
+* **Standar Hook & Judul:**
+  * **DILARANG** memakai pembuka lambat/klise seperti *"Pernah nggak sih kamu..."* atau *"Lagi asyik..."*. Langsung masuk ke **konflik atau fakta kontradiktif pada 1.5 detik pertama** (*Frame-0 Action*).
+  * Panjang judul Shorts maksimal **45–55 karakter** agar tidak terpotong di layar HP, berfokus pada *curiosity gap* + kata kunci pencarian alami.
+* **Katalog Episode Terproduksi (Ep 1–13):** Dikelola lengkap di [docs/EPISODE_PRODUCTION_PACK.md](file:///c:/more/project-video/docs/EPISODE_PRODUCTION_PACK.md).
+* **Antrean Episode Selanjutnya (Ep 14–17 | Tersinkron dengan `EPISODE_PRODUCTION_PACK.md`):**
+  * **Ep 14 — Efek Dunning-Kruger:** *Kenapa orang yang ilmunya sedikit justru paling sok tahu?* (Judul Shorts: `Efek Dunning-Kruger: Ilmu Dikit Malah Sok Tahu?`)
+  * **Ep 15 — Placebo vs Nocebo:** *Bukti kalau pikiranmu bisa bikin tubuh sembuh atau beneran sakit.* (Judul Shorts: `Placebo vs Nocebo: Pikiran Bikin Sembuh/Sakit?`)
+  * **Ep 16 — Fenomena Déjà Vu:** *Kenapa kita sering ngerasa dejavu? Apakah bukti alam semesta paralel?* (Judul Shorts: `Kenapa Sering Merasa Deja Vu? Ini Kata Sains!`)
+  * **Ep 17 — Paradoks Pilihan:** *Kenapa makin banyak pilihan malah bikin kita makin stres?* (Judul Shorts: `Paradoks Pilihan: Banyak Opsi Malah Bikin Stres?`)
+  * **Ide Cadangan:** *Kenapa pas mau tidur malah keingat kejadian memalukan?* · *Kenapa makanan terasa hambar saat pilek?*
 
 ### 2. 🔵 20% Deep Mind-Blowing Science (Membangun Otoritas & Follower Setia)
 * **Tujuan:** Mengubah penonton sekali lewat menjadi *subscriber* setia yang menghormati kualitas edukasi channel.
-* **Topik:**
-  1. *Efek Dunning-Kruger: Kenapa orang yang ilmunya sedikit justru paling sok tahu?*
-  2. *Placebo vs Nocebo: Bukti kalau pikiranmu bisa bikin tubuh sembuh atau beneran sakit.*
-  3. *Kenapa kita sering ngerasa dejavu? Apakah bukti alam semesta paralel?*
-  4. *Paradoks Pilihan: Kenapa makin banyak pilihan malah bikin kita makin stres?*
+* **Fokus Topik Utama:** Diisi oleh antrean **Episode 14–17** di atas (*Dunning-Kruger*, *Placebo vs Nocebo*, *Déjà Vu*, dan *Paradoks Pilihan*) serta topik psikologi/persepsi waktu lainnya.
 
 ### 3. 🟡 10% Community & Interactive (Pemicu Algoritma Komentar)
-* **Tujuan:** Meledakkan jumlah komentar (*comments engagement*) yang merupakan bobot terbesar dalam algoritma TikTok dan Reels.
-* **Format:**
-  * *"Tes Otak 5 Detik: Coba hitung ada berapa titik hitam di gambar ini!"*
-  * *"Jawab Mitos Followers: Benarkah micin bikin bodoh?"*
+* **Tujuan:** Meledakkan jumlah komentar (*comments engagement*) tanpa mengganggu ritme video utama.
+* **Format:** Polling singkat di akhir video (*"Tim mana kamu?"*) atau *pinned comment* pemancing diskusi.
 
 ---
 
-## ⏱️ 3. Formula Struktur Video 35-45 Detik (*High Retention Hook*)
+## ⏱️ 3. Formula Struktur Video 30–42 Detik (*High Retention Standard*)
 
-| Detik | Tahapan | Elemen Visual & Audio | Tujuan Algoritma |
+Mengacu pada evaluasi analitik Shorts (`Stayed to Watch >= 65%`, `APV >= 85%–100%`), setiap episode baru dipadatkan menjadi **5–6 scene (30–42 detik)**:
+
+| Waktu | Tahapan | Standar Visual & Audio Wajib | Tujuan Algoritma |
 | :--- | :--- | :--- | :--- |
-| **0 – 3s** | **The Disruption Hook** | Animasi karakter kaget/bingung + SFX Pop + Teks tebal kontras | Menghentikan jempol penonton (*stop-the-scroll*). |
-| **3 – 12s** | **Agitation / Relatable Scenario** | Narasi situasi keseharian yang spesifik (*"Lagi asyik rebahan, mau ambil charger..."*) | Menimbulkan respon emosional: *"Wah, ini gue banget!"* |
-| **12 – 28s** | **The Science Twist (Aha! Moment)** | Karakter masuk ke *Brain Room* / Portal Sains, diagram simpel, analogi visual | Menjelaskan fakta ilmiah tanpa istilah rumit. |
-| **28 – 35s** | **The Life Hack / Solution** | Trik praktis (*"Solusinya: Jalan mundur ke kamar semula!"*) | Nilai guna praktis (*high save rate*). |
-| **35 – 38s** | **Looping Hook + Open CTA** | Kalimat penutup yang memicu komentar & menyambung ke detik pertama | *Rewatch retention > 100%* + banjir komentar. |
+| **0 – 4s**<br>*(Scene 1)* | **Frame-0 Disruption Hook** | **100% Latar Kondisi Real (Tanpa `ParticleBackground`):** Kamar, gerbong KRL, atau tepi kolam nyata sesuai judul. Karakter & objek langsung beraksi sejak Frame 0 + *hook headline* kontras tinggi (2–4 kata) + SFX Pop. | Menghentikan *swipe* pada 1.5 detik pertama (*anti-scroll*). |
+| **4 – 10s**<br>*(Scene 2)* | **Konflik / Mitos vs Realita** | Latar `ParticleBackground` gelap atmosferik + ilustrasi perbandingan organik (*anti-PPT*) + *gravity drop-in* token penekanan. | Validasi cepat: *"Ini kejadian di aku banget!"* |
+| **10 – 22s**<br>*(Scene 3)* | **Mekanisme Sains Inti** | Anatomi otak/organ vektor presisi + `BrainMascot` / siluet anatomi. Dipecah menjadi sub-fase tiap 2–3 detik dengan **crossfade 15–18 frame** (*anti-hard-cut*, minim teks statis). | Memicu *"Ooh gitu!"* tanpa membosankan layar. |
+| **22 – 31s**<br>*(Scene 4)* | **Plot Twist / Solusi Praktis** | Trik nyata yang langsung bisa dipraktikkan penonton (komponen visual asli + animasi *line drawing* `strokeDashoffset`). | Nilai guna praktis (*high save & share rate*). |
+| **31 – 35s**<br>*(Scene 5)* | **Pixel-Aligned Seamless Loop** | Koordinat latar real & karakter **100% identik piksel 1:1** dengan Frame 0 Scene 1. `CameraRig` kembali ke `scale = 1.0`. Pita ajakan *share* ringkas ditaruh di zona kosong atas. | *Rewatch retention > 100%* tanpa sinyal outro kaku. |
+
+### Aturan Pendukung Wajib (`GEMINI.md`):
+- **Subtitle Inklusif (`ViralCaptions`):** 100% verbatim dengan voiceover, dipisah berdasarkan jeda napas (*acoustic pause*), maksimal **3–4 kata per chunk** di `bottom: 380px`.
+- **Anti-AI Slop & Clean Screen:** Bebas watermark pojok atas, minim tulisan statis (*show, don't write*), dan **0 emoji** di diagram/header sains (maksimal 1–2 emoji di seluruh caption media sosial).
 
 ---
 
-## 📅 4. Jadwal Upload & Waktu Emas (*Optimal Posting Schedule*)
+## 📱 4. Standar Caption, Cover & Jadwal Upload
 
-### Ritme Upload Rekomendasi:
-* **Fase 1 (Minggu 1 – 2 | Algorithmic Seeding):** Upload **1 video per hari** (selama 7–14 hari berturut-turut) untuk memberi sinyal aktif ke algoritma TikTok dan Shorts bahwa akun ini adalah kreator konsisten.
-* **Fase 2 (Minggu 3 dst | Sustainable Cadence):** 
-  * **TikTok & Reels:** 4 – 5 video per minggu.
-  * **YouTube Shorts:** 3 – 4 video per minggu (Senin, Rabu, Jumat, Minggu).
+### Aturan Penulisan Caption Media Sosial (Anti-Panjang & Anti-AI Slop):
+- **Total Panjang:** Maksimal **2–3 kalimat pendek (25–45 kata)** agar langsung terbaca sekilas.
+- **Struktur 3 Bagian:** (1) Hook 1 baris → (2) Inti sains 1–2 baris → (3) CTA pertanyaan santai / ajakan share.
+- **Emoji & Tagar:** Cukup **1–2 emoji** wajar dan **3–4 tagar resmi** (misal: `#TibaTibaPaham #SainsTubuh #Psikologi #FaktaOtak`).
 
-### ⏰ Jam Emas Upload (WIB):
-1. **Slot Utama (Paling Direkomendasikan): 19.00 – 20.30 WIB** (Prime time santai malam saat orang lelah beraktivitas dan ingin hiburan edukatif ringan).
-2. **Slot Alternatif: 12.00 – 13.00 WIB** (Jam makan siang kantor/kampus).
-3. **Slot Weekend: 09.30 – 11.00 WIB** (Waktu luang akhir pekan).
+### Standar Cover / Thumbnail Episode (`Ep<N>_Cover.png`):
+- Ukuran **1080×1920**, zona aman *center-crop* `Y ≈ 235px–1350px`, headline **Fredoka Bold 76–104px**, tanpa badge nomor episode, dan komposisi variatif (*tidak* selalu memaksakan `MainCharacter` + `BrainMascot` bersamaan).
+
+### Ritme & Jam Emas Upload (WIB):
+* **Konsistensi Upload:** 4–5 video/minggu di TikTok & Instagram Reels; 3–4 video/minggu di YouTube Shorts + Facebook Reels.
+* **Jam Emas (WIB):**
+  1. **Slot Utama:** `19.00 – 20.30 WIB` (Prime time santai malam).
+  2. **Slot Alternatif:** `12.00 – 13.00 WIB` (Jam istirahat siang).
+  3. **Slot Weekend:** `09.30 – 11.00 WIB`.
 
 ---
 
-## 💡 5. Trik Algoritma Rahasia untuk Memicu Ledakan View
+## 💡 5. Trik Algoritma untuk Memicu Ledakan View
 
-### A. Trik Pin Komentar Interaktif (*The Engagement Trap*):
-Jangan biarkan kolom komentar sepi. Begitu video diunggah, langsung tulis dan sematkan komentar pertama:
-> *"Coba ngaku, siapa di sini yang barusan banget ngalamin hal ini? 😂👇"*
-> atau
-> *"Kamu paling sering mendadak lupa pas mau ngapain? Tulis di bawah, kita bedah sainsnya di video berikutnya!"*
-
-### B. Trik "Tag Teman" Organik:
-Pada akhir video atau caption, selipkan ajakan organik:
-> *"Kirim video ini ke temen kamu yang sering amnesia pas buka pintu!"* (Ini memicu fitur Share di DM Instagram/WhatsApp yang nilainya paling tinggi di algoritma Reels).
-
-### C. Teknik Seamless Loop:
-Kalimat akhir diusahakan menyambung ke kalimat awal.
-* *Contoh Akhir:* "...dan itulah alasan kenapa..."
-* *Awal Video:* "Pernah nggak sih kamu lagi di kamar..."
-* Penonton tidak sadar video sudah terulang, mendongkrak **Average Percentage Viewed** di atas 100%!
+1. **Pinned Comment Interaktif:** Segera sematkan pertanyaan ringan setelah upload (*"Kamu paling sering kena yang mana? Tulis di bawah!"*).
+2. **Ajakan "Kirim ke Teman" Organik:** Tampilkan teks ringkas 2–3 detik di zona atas Scene 5 (*"Kirim ke temanmu yang langsung panik kalau di-read!"*) untuk memicu share DM.
+3. **Zero Outro Cliché:** Hindari kalimat *"Jangan lupa like, comment, dan subscribe ya"* yang memicu penonton langsung *swipe* sebelum video selesai.
 
 ---
 
@@ -110,34 +102,21 @@ Kalimat akhir diusahakan menyambung ke kalimat awal.
 
 ### 🟢 Tahap 1: 0 – 10.000 Followers (Monetisasi Instan / Afiliasi)
 * **TikTok Shop & Shopee Affiliate:**
-  * Di setiap video sains, selipkan produk terkait di bio link / showcase:
-    * Video kopi/ngantuk ➔ Rekomendasi tumbler kopi ergonomis, kopi rendah asam, atau diffuser aromaterapi.
-    * Video fokus/otak ➔ Rekomendasi suplemen Omega-3, buku sains populer (*Atomic Habits*, *Thinking Fast and Slow*), lampu baca anti-radiasi.
-* **Komisi rata-rata:** Rp 5.000 – Rp 25.000 per penjualan (potensi: Rp 1 juta – Rp 5 juta/bulan).
+  * Video kopi/tidur → Tumbler kopi ergonomis, lampu tidur hangat, masker mata.
+  * Video fokus/musik/otak → Headphone nyaman, buku sains populer (*Atomic Habits*, *Thinking Fast and Slow*), permen karet bebas gula.
+* **Potensi:** Rp 1 juta – Rp 5 juta/bulan.
 
 ### 🔵 Tahap 2: 10.000 – 100.000 Followers (AdSense & Endorsement Mikro)
-* **YouTube Partner Program (YPP Shorts):**
-  * Memenuhi syarat 1.000 subscriber + 10 juta views Shorts dalam 90 hari.
-* **TikTok Creator Rewards / Program Kreativitas.**
-* **Native Brand Endorsement (Sponsorship Terintegrasi):**
-  * Brand tidak suka iklan kaku. Masukkan brand sebagai *studi kasus animasi*:
-    * *Contoh:* Brand aplikasi belajar/kursus dimasukkan di Scene 7 saat karakter butuh solusi fokus.
-    * *Rate Card Standar:* Rp 1.500.000 – Rp 4.000.000 per video short-form bersponsor.
+* **YouTube Partner Program (YPP Shorts)** & **Facebook/TikTok Creator Monetization**.
+* **Native Brand Endorsement:** Integrasi produk sebagai studi kasus animasi di Scene 4 (solusi praktis) — *Rate card* Rp 1.500.000 – Rp 4.000.000/video.
 
-### 🟣 Tahap 3: 100.000+ Followers (IP Eksklusif, Long-Form, & Digital Assets)
-* **Ekspansi Long-Form YouTube (8 – 12 Menit):**
-  * Kumpulan 3–4 fenomena tubuh dalam satu video komprehensif. Video horizontal berdurasi >8 menit memiliki CPM AdSense jauh lebih tinggi (Rp 15.000 – Rp 45.000 per 1000 views).
-* **Intellectual Property Merchandising:**
-  * Gantungan kunci akrilik *Brain Mascot* & *Eureka Character*.
-  * Kaos/hoodie streetwear sains minimalis dengan quotes pintar (*"Tiba-Tiba Paham"*, *"Blame My Dopamine"*).
-* **Digital Products:**
-  * E-book panduan praktis: *"Hack Otak Sehari-hari: Cara Mengatur Fokus, Tidur, & Kebiasaan Berdasarkan Neurosains Populer"*.
+### 🟣 Tahap 3: 100.000+ Followers (Long-Form, IP Merch, & Digital Assets)
+* **Kompilasi Long-Form YouTube (8–12 Menit)** dengan CPM lebih tinggi.
+* **IP Merchandising & Digital Products:** Stiker/gantungan kunci `BrainMascot`, kaos minimalis, dan e-book neurosains praktis.
 
 ---
 
-## 📝 7. Action Plan Minggu Ini (Peluncuran Resmi):
+## 📝 7. Aset Brand & Status Siap Tayang
 
-1. **Hari Ini:** Unggah [pfp_concept1_eureka.png](file:///c:/more/project-video/out/pfp_concept1_eureka.png) dan pasang [youtube_banner.png](file:///c:/more/project-video/out/youtube_banner.png). Lengkapi bio Instagram, TikTok, dan YouTube sesuai [docs/BRAND_IDENTITY_GUIDE.md](file:///c:/more/project-video/docs/BRAND_IDENTITY_GUIDE.md).
-2. **Besok (Hari 1):** Unggah [out/intro_tibatibapaham.mp4](file:///c:/more/project-video/out/intro_tibatibapaham.mp4) sebagai video perkenalan resmi. Sematkan (*Pin to top*) di profil.
-3. **Lusa (Hari 2):** Unggah [out/doorway_effect_final.mp4](file:///c:/more/project-video/out/doorway_effect_final.mp4) pada jam emas (19.00 WIB) dengan caption interaktif dan pin komentar pertama.
-4. **Minggu Depan:** Produksi Video 3 (Topik Rekomendasi: *Kenapa Minum Kopi Bukannya Melek Malah Bikin Tambah Ngantuk?*).
+- **Foto Profil & Sampul:** [pfp_concept1_eureka.png](file:///c:/more/project-video/out/pfp_concept1_eureka.png), [youtube_banner.png](file:///c:/more/project-video/out/youtube_banner.png), dan [Facebook_Cover.png](file:///c:/more/project-video/out/Facebook_Cover.png).
+- **Katalog Video Final Siap Upload:** Episode 1–13 lengkap dengan voiceover, *dynamic captions* 3–4 kata, dan cover masing-masing di folder [out/](file:///c:/more/project-video/out/).

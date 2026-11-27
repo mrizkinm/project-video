@@ -63,23 +63,23 @@ export const Scene5_BoneConduction: React.FC = () => {
             letterSpacing="1"
             fontFamily="'Fredoka', sans-serif"
           >
-            🔊 BASS BOOSTER ALAMI! (+6dB)
+            BASS BOOSTER ALAMI! (+6dB)
           </text>
         </g>
 
-        {/* Big Science X-Ray Showcase Box (Width 840px, centered nicely) */}
-        <g transform={`translate(540, 840) scale(${Math.max(0, cardPop)})`}>
-          <rect
-            x="-420"
-            y="-460"
-            width="840"
-            height="920"
-            rx="40"
-            fill="rgba(20, 16, 12, 0.95)"
-            stroke="#854d0e"
-            strokeWidth="4"
-            filter="drop-shadow(0px 16px 36px rgba(0,0,0,0.6))"
-          />
+        {/* Organic Science Stage (Centered at y=820, anti-PPT organic design) */}
+        <g transform={`translate(540, 820) scale(${Math.max(0, cardPop)})`}>
+          {/* Ambient Amber Glows & Orbit Guides */}
+          <circle cx="20" cy="-60" r="320" fill="rgba(251, 191, 36, 0.10)" />
+          <ellipse cx="20" cy="-60" rx="380" ry="240" fill="none" stroke="rgba(251, 191, 36, 0.18)" strokeWidth="2" strokeDasharray="8 8" />
+
+          {/* Floating Subtitle Badge */}
+          <g transform="translate(0, -320)">
+            <rect x="-280" y="-22" width="560" height="44" rx="22" fill="#451a03" stroke="#f59e0b" strokeWidth="2.5" />
+            <text x="0" y="8" fontSize="22" fontWeight="900" fill="#fde047" textAnchor="middle" fontFamily="'Fredoka', sans-serif">
+              💀 JALUR 2: KONDUKSI TULANG (BONE CONDUCTION)
+            </text>
+          </g>
 
           {/* Detailed Anatomical Human Skull Profile in X-Ray / Blueprint */}
           <g transform="translate(0, -60)">
@@ -302,7 +302,7 @@ export const Scene5_BoneConduction: React.FC = () => {
                 textAnchor="middle"
                 fontFamily="'Fredoka', sans-serif"
               >
-                Getaran Rahang 🦴
+                Getaran Rahang
               </text>
             </g>
           </g>

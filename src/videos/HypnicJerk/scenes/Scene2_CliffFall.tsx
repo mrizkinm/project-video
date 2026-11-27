@@ -103,7 +103,7 @@ export const Scene2_CliffFall: React.FC = () => {
               letterSpacing="1"
               fontFamily="'Fredoka', sans-serif"
             >
-              💥 JATUH KE JURANG?!
+              JATUH KE JURANG?!
             </text>
           </g>
         )}

@@ -11,6 +11,8 @@ export type CharacterMood =
 
 export type HoldingItem = 'none' | 'charger' | 'coffee' | 'phone' | 'scissors';
 
+export type TwitchingEye = 'none' | 'left' | 'right' | 'both';
+
 interface MainCharacterProps {
   mood?: CharacterMood;
   holdingItem?: HoldingItem;
@@ -19,6 +21,10 @@ interface MainCharacterProps {
   sweatDrop?: boolean;
   flipX?: boolean;
   scale?: number;
+  leftArmPose?: 'normal' | 'none';
+  rightArmPose?: 'normal' | 'none';
+  twitchingEye?: TwitchingEye;
+  outfit?: 'default' | 'shorts';
 }
 
 export const MainCharacter: React.FC<MainCharacterProps> = ({
@@ -29,6 +35,10 @@ export const MainCharacter: React.FC<MainCharacterProps> = ({
   sweatDrop = false,
   flipX = false,
   scale = 1,
+  leftArmPose = 'normal',
+  rightArmPose = 'normal',
+  twitchingEye = 'none',
+  outfit = 'default',
 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -69,6 +79,14 @@ export const MainCharacter: React.FC<MainCharacterProps> = ({
     [-2, 2]
   );
 
+  // 6. Eyelid Myokymia Twitch Animation (Subtle, natural fasciculation flutter)
+  const twitchCycle = frame % 22;
+  const isSpasming = twitchCycle < 14;
+  const twitchFreq = frame * 2.5;
+  const jitterY = isSpasming ? Math.sin(twitchFreq) * 1.2 : 0;
+  const jitterX = isSpasming ? Math.cos(twitchFreq * 1.2) * 0.6 : 0;
+  const squintAmount = isSpasming ? Math.max(0, Math.sin(twitchFreq * 1.5)) * 2.8 : 0;
+
   // Palette: Modern Young Adult Vector Explainer (Kurzgesagt / Webtoon aesthetic)
   const skinLight = '#fde3d0';
   const skinMid = '#f7c5a4';
@@ -81,6 +99,7 @@ export const MainCharacter: React.FC<MainCharacterProps> = ({
   const pantsColor = '#1e293b';
   const pantsShadow = '#0f172a';
   const sneakerSole = '#ffffff';
+  const armStroke = outfit === 'shorts' ? 'url(#skinGradModern)' : 'url(#sweaterGradModern)';
 
   return (
     <g transform={`scale(${flipX ? -scale : scale}, ${scale})`}>
@@ -141,33 +160,61 @@ export const MainCharacter: React.FC<MainCharacterProps> = ({
         fill="url(#shadowGradModern)"
       />
 
-      {/* ── 1. LEGS (Slim-Fit Chinos + Modern Sneakers) ── */}
+      {/* ── 1. LEGS (Slim-Fit Chinos or Swim Shorts + Modern Sneakers) ── */}
       <g transform="translate(0, 15)">
         {/* Left Leg */}
         <g transform={`rotate(${legAngleLeft}, -30, 0)`}>
-          <path
-            d="M -45 0 L -49 175 L -18 175 L -14 0 Z"
-            fill="url(#pantsGradModern)"
-          />
-          {/* Sneaker Left */}
+          {outfit === 'shorts' ? (
+            <>
+              <path d="M -45 0 L -47 84 L -16 84 L -14 0 Z" fill="#f97316" />
+              <line x1="-43" y1="8" x2="-45" y2="78" stroke="#ffffff" strokeWidth="3.5" strokeLinecap="round" />
+              <path d="M -43 84 L -46 175 L -20 175 L -18 84 Z" fill="url(#skinGradModern)" />
+            </>
+          ) : (
+            <path
+              d="M -45 0 L -49 175 L -18 175 L -14 0 Z"
+              fill="url(#pantsGradModern)"
+            />
+          )}
+          {/* Foot Left (Sneaker or Barefoot) */}
           <g transform="translate(-60, 170)">
-            <path d="M 0 20 L 52 20 C 60 20 58 6 45 6 L 10 6 Z" fill={sweaterDark} />
-            <rect x="0" y="19" width="54" height="9" rx="3.5" fill={sneakerSole} />
-            <path d="M 15 9 L 24 16" stroke="#ffffff" strokeWidth="3" strokeLinecap="round" />
+            {outfit === 'shorts' ? (
+              <path d="M 4 18 L 48 18 C 56 18 54 6 42 6 L 14 4 Z" fill="url(#skinGradModern)" stroke={skinShadow} strokeWidth="2.5" />
+            ) : (
+              <>
+                <path d="M 0 20 L 52 20 C 60 20 58 6 45 6 L 10 6 Z" fill={sweaterDark} />
+                <rect x="0" y="19" width="54" height="9" rx="3.5" fill={sneakerSole} />
+                <path d="M 15 9 L 24 16" stroke="#ffffff" strokeWidth="3" strokeLinecap="round" />
+              </>
+            )}
           </g>
         </g>
 
         {/* Right Leg */}
         <g transform={`rotate(${legAngleRight}, 30, 0)`}>
-          <path
-            d="M 14 0 L 18 175 L 49 175 L 45 0 Z"
-            fill="url(#pantsGradModern)"
-          />
-          {/* Sneaker Right */}
+          {outfit === 'shorts' ? (
+            <>
+              <path d="M 14 0 L 16 84 L 47 84 L 45 0 Z" fill="#f97316" />
+              <line x1="43" y1="8" x2="45" y2="78" stroke="#ffffff" strokeWidth="3.5" strokeLinecap="round" />
+              <path d="M 18 84 L 20 175 L 46 175 L 43 84 Z" fill="url(#skinGradModern)" />
+            </>
+          ) : (
+            <path
+              d="M 14 0 L 18 175 L 49 175 L 45 0 Z"
+              fill="url(#pantsGradModern)"
+            />
+          )}
+          {/* Foot Right (Sneaker or Barefoot) */}
           <g transform="translate(15, 170)">
-            <path d="M 0 6 L 35 6 C 48 6 46 20 55 20 L 0 20 Z" fill={sweaterDark} />
-            <rect x="-3" y="19" width="60" height="9" rx="3.5" fill={sneakerSole} />
-            <path d="M 18 9 L 27 16" stroke="#ffffff" strokeWidth="3" strokeLinecap="round" />
+            {outfit === 'shorts' ? (
+              <path d="M 0 4 L 32 6 C 44 6 42 18 50 18 L 0 18 Z" fill="url(#skinGradModern)" stroke={skinShadow} strokeWidth="2.5" />
+            ) : (
+              <>
+                <path d="M 0 6 L 35 6 C 48 6 46 20 55 20 L 0 20 Z" fill={sweaterDark} />
+                <rect x="-3" y="19" width="60" height="9" rx="3.5" fill={sneakerSole} />
+                <path d="M 18 9 L 27 16" stroke="#ffffff" strokeWidth="3" strokeLinecap="round" />
+              </>
+            )}
           </g>
         </g>
       </g>
@@ -187,7 +234,7 @@ export const MainCharacter: React.FC<MainCharacterProps> = ({
         {/* Neck shadow under jawline */}
         <ellipse cx="0" cy="-154" rx="18" ry="5" fill="#000000" opacity="0.12" />
 
-        {/* ── TORSO: MODERN CREWNECK SWEATER ── */}
+        {/* ── TORSO: MODERN CREWNECK SWEATER / SHORT-SLEEVE TEE ── */}
         <path
           d="M -68 -148 C -82 -80 -70 0 -52 30 L 52 30 C 70 0 82 -80 68 -148 C 36 -160 -36 -160 -68 -148 Z"
           fill="url(#sweaterGradModern)"
@@ -195,7 +242,7 @@ export const MainCharacter: React.FC<MainCharacterProps> = ({
           strokeWidth="4"
         />
 
-        {/* Ribbed Sweater Collar */}
+        {/* Ribbed Collar */}
         <path
           d="M -26 -154 Q 0 -136 26 -154"
           stroke={sweaterDark}
@@ -212,7 +259,7 @@ export const MainCharacter: React.FC<MainCharacterProps> = ({
           opacity="0.75"
         />
 
-        {/* Sweater Ribbed Bottom Hem */}
+        {/* Bottom Hem */}
         <line
           x1="-50"
           y1="26"
@@ -438,19 +485,134 @@ export const MainCharacter: React.FC<MainCharacterProps> = ({
             </g>
           )}
 
+          {/* ── EYELID MYOKYMIA / SUBTLE TWITCHING EYE ANIMATION ── */}
+          {(twitchingEye === 'right' || twitchingEye === 'both') && (
+            <g transform="translate(-22, 6)">
+              {/* Twitch Jitter Container */}
+              <g transform={`translate(${jitterX}, ${jitterY})`}>
+                {/* 1. Subtle Lower Eyelid Quivering Crease */}
+                <path
+                  d={`M -9 8 Q 0 ${8 - squintAmount} 9 8`}
+                  stroke="#0f172a"
+                  strokeWidth="2.2"
+                  strokeLinecap="round"
+                  fill="none"
+                />
+                <path
+                  d={`M -7 11 Q 0 ${11 - squintAmount * 0.6} 7 11`}
+                  stroke={skinShadow}
+                  strokeWidth="1.8"
+                  strokeLinecap="round"
+                  fill="none"
+                  opacity="0.8"
+                />
+
+                {/* 2. Dainty Micro-Spark at Outer Eyelid Corner */}
+                {isSpasming && (
+                  <g transform="translate(-10, -5) scale(0.9)">
+                    <polygon
+                      points="0,-6 2,-1 6,-2 2,1 4,6 0,2 -4,5 -2,1 -6,-1 -2,-1"
+                      fill="#facc15"
+                      stroke="#ca8a04"
+                      strokeWidth="0.8"
+                    />
+                  </g>
+                )}
+              </g>
+
+              {/* 3. Delicate Tremor Vibration Arcs (Subtle muscle twitch) */}
+              {isSpasming && (
+                <g opacity="0.85">
+                  <path
+                    d="M -13 2 Q -16 6 -13 10"
+                    stroke="#facc15"
+                    strokeWidth="2"
+                    strokeLinecap="round"
+                    fill="none"
+                  />
+                  <path
+                    d="M -16 0 Q -20 6 -16 12"
+                    stroke="#facc15"
+                    strokeWidth="1.5"
+                    strokeLinecap="round"
+                    fill="none"
+                    opacity="0.6"
+                  />
+                </g>
+              )}
+            </g>
+          )}
+
+          {(twitchingEye === 'left' || twitchingEye === 'both') && (
+            <g transform="translate(22, 6)">
+              {/* Twitch Jitter Container */}
+              <g transform={`translate(${jitterX}, ${jitterY})`}>
+                {/* 1. Subtle Lower Eyelid Quivering Crease */}
+                <path
+                  d={`M -9 8 Q 0 ${8 - squintAmount} 9 8`}
+                  stroke="#0f172a"
+                  strokeWidth="2.2"
+                  strokeLinecap="round"
+                  fill="none"
+                />
+                <path
+                  d={`M -7 11 Q 0 ${11 - squintAmount * 0.6} 7 11`}
+                  stroke={skinShadow}
+                  strokeWidth="1.8"
+                  strokeLinecap="round"
+                  fill="none"
+                  opacity="0.8"
+                />
+
+                {/* 2. Dainty Micro-Spark at Outer Eyelid Corner */}
+                {isSpasming && (
+                  <g transform="translate(10, -5) scale(0.9)">
+                    <polygon
+                      points="0,-6 2,-1 6,-2 2,1 4,6 0,2 -4,5 -2,1 -6,-1 -2,-1"
+                      fill="#facc15"
+                      stroke="#ca8a04"
+                      strokeWidth="0.8"
+                    />
+                  </g>
+                )}
+              </g>
+
+              {/* 3. Delicate Tremor Vibration Arcs (Subtle muscle twitch) */}
+              {isSpasming && (
+                <g opacity="0.85">
+                  <path
+                    d="M 13 2 Q 16 6 13 10"
+                    stroke="#facc15"
+                    strokeWidth="2"
+                    strokeLinecap="round"
+                    fill="none"
+                  />
+                  <path
+                    d="M 16 0 Q 20 6 16 12"
+                    stroke="#facc15"
+                    strokeWidth="1.5"
+                    strokeLinecap="round"
+                    fill="none"
+                    opacity="0.6"
+                  />
+                </g>
+              )}
+            </g>
+          )}
+
         </g>
         {/* ── END HEAD GROUP ── */}
 
         {/* ── 3. ARMS & HANDS (Rendered in Front of Torso for Natural Anatomy) ── */}
 
         {/* --- LEFT ARM --- */}
-        {mood === 'thinking' ? (
+        {leftArmPose === 'none' ? null : mood === 'thinking' ? (
           /* Thinking Pose: Arm crosses upward with hand resting thoughtfully under chin */
           <g>
             {/* Upper arm from shoulder to elbow */}
             <path
               d="M -66 -140 Q -102 -95 -75 -60"
-              stroke="url(#sweaterGradModern)"
+              stroke={armStroke}
               strokeWidth="28"
               strokeLinecap="round"
               fill="none"
@@ -458,7 +620,7 @@ export const MainCharacter: React.FC<MainCharacterProps> = ({
             {/* Forearm from elbow up to chin */}
             <path
               d="M -75 -60 Q -48 -95 -22 -145"
-              stroke="url(#sweaterGradModern)"
+              stroke={armStroke}
               strokeWidth="26"
               strokeLinecap="round"
               fill="none"
@@ -475,11 +637,20 @@ export const MainCharacter: React.FC<MainCharacterProps> = ({
           <g>
             <path
               d="M -66 -140 Q -102 -150 -60 -210"
-              stroke="url(#sweaterGradModern)"
+              stroke={armStroke}
               strokeWidth="28"
               strokeLinecap="round"
               fill="none"
             />
+            {outfit === 'shorts' && (
+              <path
+                d="M -66 -140 Q -84 -144 -78 -166"
+                stroke="url(#sweaterGradModern)"
+                strokeWidth="32"
+                strokeLinecap="round"
+                fill="none"
+              />
+            )}
             <circle cx="-60" cy="-212" r="14" fill="url(#skinGradModern)" stroke={skinShadow} strokeWidth="2.8" />
           </g>
         ) : (
@@ -487,11 +658,20 @@ export const MainCharacter: React.FC<MainCharacterProps> = ({
           <g transform={`rotate(${armSwingLeft}, -68, -140)`}>
             <path
               d="M -66 -140 Q -88 -60 -72 0"
-              stroke="url(#sweaterGradModern)"
+              stroke={armStroke}
               strokeWidth="28"
               strokeLinecap="round"
               fill="none"
             />
+            {outfit === 'shorts' && (
+              <path
+                d="M -66 -140 Q -76 -110 -78 -86"
+                stroke="url(#sweaterGradModern)"
+                strokeWidth="32"
+                strokeLinecap="round"
+                fill="none"
+              />
+            )}
             <circle
               cx="-72"
               cy="6"
@@ -504,12 +684,12 @@ export const MainCharacter: React.FC<MainCharacterProps> = ({
         )}
 
         {/* --- RIGHT ARM --- */}
-        {mood === 'eureka' ? (
+        {rightArmPose === 'none' ? null : mood === 'eureka' ? (
           /* Eureka Pose: Arm raised high in triumph */
           <g>
             <path
               d="M 66 -140 Q 102 -180 92 -260"
-              stroke="url(#sweaterGradModern)"
+              stroke={armStroke}
               strokeWidth="28"
               strokeLinecap="round"
               fill="none"
@@ -522,11 +702,20 @@ export const MainCharacter: React.FC<MainCharacterProps> = ({
           <g>
             <path
               d="M 66 -140 Q 102 -150 60 -210"
-              stroke="url(#sweaterGradModern)"
+              stroke={armStroke}
               strokeWidth="28"
               strokeLinecap="round"
               fill="none"
             />
+            {outfit === 'shorts' && (
+              <path
+                d="M 66 -140 Q 84 -144 78 -166"
+                stroke="url(#sweaterGradModern)"
+                strokeWidth="32"
+                strokeLinecap="round"
+                fill="none"
+              />
+            )}
             <circle cx="60" cy="-212" r="14" fill="url(#skinGradModern)" stroke={skinShadow} strokeWidth="2.8" />
           </g>
         ) : holdingItem !== 'none' ? (
@@ -534,7 +723,7 @@ export const MainCharacter: React.FC<MainCharacterProps> = ({
           <g>
             <path
               d="M 66 -140 Q 92 -80 66 -40"
-              stroke="url(#sweaterGradModern)"
+              stroke={armStroke}
               strokeWidth="28"
               strokeLinecap="round"
               fill="none"
@@ -545,11 +734,20 @@ export const MainCharacter: React.FC<MainCharacterProps> = ({
           <g transform={`rotate(${armSwingRight}, 68, -140)`}>
             <path
               d="M 66 -140 Q 88 -60 72 0"
-              stroke="url(#sweaterGradModern)"
+              stroke={armStroke}
               strokeWidth="28"
               strokeLinecap="round"
               fill="none"
             />
+            {outfit === 'shorts' && (
+              <path
+                d="M 66 -140 Q 76 -110 78 -86"
+                stroke="url(#sweaterGradModern)"
+                strokeWidth="32"
+                strokeLinecap="round"
+                fill="none"
+              />
+            )}
             <circle
               cx="72"
               cy="6"

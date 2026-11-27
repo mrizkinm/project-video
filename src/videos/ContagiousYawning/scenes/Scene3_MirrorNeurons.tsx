@@ -79,7 +79,7 @@ export const Scene3_MirrorNeurons: React.FC = () => {
             fontFamily="'Fredoka', sans-serif"
             letterSpacing="1"
           >
-            🧠 SISTEM MIRROR NEURONS
+            SISTEM MIRROR NEURONS
           </text>
         </g>
 
@@ -88,27 +88,22 @@ export const Scene3_MirrorNeurons: React.FC = () => {
           <BrainMascot mood="thinking" scale={0.98} glasses={true} />
         </g>
 
-        {/* 3. CENTRAL ANATOMICAL BRAIN CORTEX SHOWCASE (840px Wide, y=815 - Balanced Sweet Spot) */}
-        <g transform={`translate(540, 815) scale(${Math.max(0, cardPop)})`}>
-          <rect
-            x="-420"
-            y="-400"
-            width="840"
-            height="800"
-            rx="40"
-            fill="url(#boxGrad5)"
-            stroke="#334155"
-            strokeWidth="4"
-            filter="drop-shadow(0px 20px 40px rgba(0,0,0,0.5))"
-          />
+        {/* 3. Organic Kurzgesagt Brain Cortex Stage (Centered at y=845, Closer to Captions) */}
+        <g transform={`translate(540, 845) scale(${Math.max(0, cardPop)})`}>
+          {/* Subtle Ambient Radial Glow */}
+          <circle cx="15" cy="-40" r="380" fill="rgba(56, 189, 248, 0.12)" filter="url(#cortexGlow)" />
 
-          {/* Grid lines inside showcase box */}
-          {[-260, -130, 0, 130, 260].map((coord, i) => (
-            <React.Fragment key={i}>
-              <line x1="-380" y1={coord} x2="380" y2={coord} stroke="#1e293b" strokeWidth="2" strokeDasharray="6 6" />
-              <line x1={coord} y1="-360" x2={coord} y2="360" stroke="#1e293b" strokeWidth="2" strokeDasharray="6 6" />
-            </React.Fragment>
-          ))}
+          {/* Sci-Fi Orbit Guide Rings */}
+          <ellipse cx="15" cy="-40" rx="360" ry="245" fill="none" stroke="#1e293b" strokeWidth="2" strokeDasharray="8 8" opacity="0.6" />
+          <ellipse cx="15" cy="-40" rx="395" ry="275" fill="none" stroke="#0f172a" strokeWidth="2.5" />
+
+          {/* Subtitle Badge */}
+          <g transform="translate(0, -325)">
+            <rect x="-280" y="-24" width="560" height="48" rx="24" fill="#082f49" stroke="#38bdf8" strokeWidth="2.5" />
+            <text x="0" y="8" fontSize="22" fontWeight="900" fill="#7dd3fc" textAnchor="middle" fontFamily="'Fredoka', sans-serif">
+              🔬 REFLEKS NEURON CERMIN (MIRROR NEURONS)
+            </text>
+          </g>
 
           {/* Elegant Anatomical Human Head Outline Facing Left */}
           <path
@@ -203,9 +198,10 @@ export const Scene3_MirrorNeurons: React.FC = () => {
               width="700"
               height="84"
               rx="22"
-              fill="rgba(12, 74, 110, 0.75)"
+              fill="rgba(12, 74, 110, 0.95)"
               stroke="#0284c7"
               strokeWidth="2.5"
+              filter="drop-shadow(0 12px 28px rgba(2, 132, 199, 0.45))"
             />
             <text
               x="0"
@@ -227,7 +223,7 @@ export const Scene3_MirrorNeurons: React.FC = () => {
               textAnchor="middle"
               fontFamily="'Fredoka', sans-serif"
             >
-              membuat rahang kita refleks ikut terbuka! 🪞✨
+              membuat rahang kita refleks ikut terbuka!
             </text>
           </g>
         </g>

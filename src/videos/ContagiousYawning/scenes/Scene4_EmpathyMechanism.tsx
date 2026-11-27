@@ -67,23 +67,23 @@ export const Scene4_EmpathyMechanism: React.FC = () => {
             fontFamily="'Fredoka', sans-serif"
             letterSpacing="1"
           >
-            🪞 RESONANSI EMPATI NIRKABEL
+            RESONANSI EMPATI NIRKABEL
           </text>
         </g>
 
-        {/* 2. CENTRAL SCIENTIFIC SHOWCASE (Two Minds Synchronizing, 860px Wide, y=815 - Balanced Sweet Spot) */}
-        <g transform={`translate(540, 815) scale(${Math.max(0, cardPop)})`}>
-          <rect
-            x="-430"
-            y="-410"
-            width="860"
-            height="820"
-            rx="40"
-            fill="url(#boxGrad4Yawn)"
-            stroke="#1e293b"
-            strokeWidth="4"
-            filter="drop-shadow(0px 20px 40px rgba(0,0,0,0.6))"
-          />
+        {/* 2. Organic Kurzgesagt Empathy Resonance Stage (Centered at y=845, Closer to Captions) */}
+        <g transform={`translate(540, 845) scale(${Math.max(0, cardPop)})`}>
+          {/* Dual Organic Ambient Glow */}
+          <circle cx="-230" cy="-35" r="260" fill="rgba(56, 189, 248, 0.12)" filter="url(#beamGlow4)" />
+          <circle cx="230" cy="-35" r="260" fill="rgba(236, 72, 153, 0.12)" filter="url(#beamGlow4)" />
+
+          {/* Subtitle Badge */}
+          <g transform="translate(0, -325)">
+            <rect x="-280" y="-24" width="560" height="48" rx="24" fill="#0c4a6e" stroke="#38bdf8" strokeWidth="2.5" />
+            <text x="0" y="8" fontSize="22" fontWeight="900" fill="#7dd3fc" textAnchor="middle" fontFamily="'Fredoka', sans-serif">
+              📡 RESONANSI EMPATI NIRKABEL
+            </text>
+          </g>
 
           {/* ── LEFT PERSON A: ORANG YANG MENGUAP (Facing Right) ── */}
           <g transform="translate(-230, -35)">
@@ -130,7 +130,7 @@ export const Scene4_EmpathyMechanism: React.FC = () => {
 
             {/* Brain A Highlight inside Cranium */}
             <circle cx="-35" cy="-80" r="42" fill="rgba(56, 189, 248, 0.25)" stroke="#38bdf8" strokeWidth="2.5" />
-            <text x="-35" y="-71" fill="#7dd3fc" fontSize="28" textAnchor="middle">🧠</text>
+            <circle cx="-35" cy="-80" r="22" fill="#38bdf8" opacity="0.6" filter="url(#beamGlow4)" />
 
             {/* Yawn breath emission ripples */}
             {[1, 2, 3].map((rIdx) => (
@@ -149,7 +149,7 @@ export const Scene4_EmpathyMechanism: React.FC = () => {
             <g transform="translate(-10, 150)">
               <rect x="-85" y="-18" width="170" height="36" rx="18" fill="#0c4a6e" stroke="#0284c7" strokeWidth="2" />
               <text x="0" y="6" fill="#38bdf8" fontSize="18" fontWeight="900" textAnchor="middle" fontFamily="'Fredoka', sans-serif">
-                Orang A (Nguap) 🥱
+                Orang A (Nguap)
               </text>
             </g>
           </g>
@@ -171,7 +171,7 @@ export const Scene4_EmpathyMechanism: React.FC = () => {
 
             {/* Glowing Mirror Emblem in Center */}
             <circle cx="0" cy="0" r="42" fill="#0f172a" stroke="#f472b6" strokeWidth="3.5" filter="url(#beamGlow4)" />
-            <text x="0" y="10" fill="#f472b6" fontSize="30" textAnchor="middle">🪞</text>
+            <circle cx="0" cy="0" r="22" fill="#f472b6" opacity="0.6" />
 
             {/* Animated wireless ping waves */}
             {[1, 2].map((pIdx) => {
@@ -195,7 +195,7 @@ export const Scene4_EmpathyMechanism: React.FC = () => {
             <g transform="translate(0, -55)">
               <rect x="-140" y="-16" width="280" height="32" rx="16" fill="#1e1b4b" stroke="#818cf8" strokeWidth="2" />
               <text x="0" y="5" fill="#c7d2fe" fontSize="16" fontWeight="900" textAnchor="middle" fontFamily="'Fredoka', sans-serif">
-                Sinyal Mirror Neurons 📡
+                Sinyal Mirror Neurons
               </text>
             </g>
           </g>
@@ -254,13 +254,13 @@ export const Scene4_EmpathyMechanism: React.FC = () => {
               strokeWidth="2.5"
               filter="url(#beamGlow4)"
             />
-            <text x="35" y="-71" fill="#f472b6" fontSize="28" textAnchor="middle">⚡</text>
+            <circle cx="35" cy="-80" r="22" fill="#f472b6" opacity="0.6" />
 
             {/* Involuntary Jaw Trigger Label */}
             <g transform="translate(10, 150)">
               <rect x="-90" y="-18" width="180" height="36" rx="18" fill="#831843" stroke="#f472b6" strokeWidth="2" />
               <text x="0" y="6" fill="#fbcfe8" fontSize="18" fontWeight="900" textAnchor="middle" fontFamily="'Fredoka', sans-serif">
-                Orang B (Tertular!) 😲
+                Orang B (Tertular!)
               </text>
             </g>
           </g>
@@ -273,9 +273,10 @@ export const Scene4_EmpathyMechanism: React.FC = () => {
               width="720"
               height="84"
               rx="22"
-              fill="rgba(15, 23, 42, 0.9)"
+              fill="rgba(15, 23, 42, 0.95)"
               stroke="#0284c7"
               strokeWidth="3"
+              filter="drop-shadow(0 12px 28px rgba(2, 132, 199, 0.45))"
             />
             <text
               x="0"

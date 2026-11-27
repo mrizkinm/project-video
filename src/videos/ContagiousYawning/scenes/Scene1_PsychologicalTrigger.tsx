@@ -78,7 +78,7 @@ export const Scene1_PsychologicalTrigger: React.FC = () => {
             fontFamily="'Fredoka', sans-serif"
             letterSpacing="1"
           >
-            ⚡ UJI SUGESTI PSIKOLOGIS!
+            UJI SUGESTI PSIKOLOGIS!
           </text>
         </g>
 
@@ -106,7 +106,7 @@ export const Scene1_PsychologicalTrigger: React.FC = () => {
             fontFamily="'Fredoka', sans-serif"
             letterSpacing="4"
           >
-            "MENGUAP!" 🥱
+            "MENGUAP!"
           </text>
 
           {/* Radiating Yawning Hypnotic Waves */}
@@ -165,38 +165,39 @@ export const Scene1_PsychologicalTrigger: React.FC = () => {
             textAnchor="middle"
             fontFamily="'Fredoka', sans-serif"
           >
-            Rahang udah gatal mau kebuka?! 😭
+            Rahang udah gatal mau kebuka?!
           </text>
           {/* Bubble Pointer Tail */}
           <polygon points="-120,46 -90,46 -150,72" fill="#1e293b" stroke="#38bdf8" strokeWidth="2.5" />
         </g>
 
-        {/* 4. MAIN CHARACTER FIGHTING A YAWN */}
-        <g transform="translate(430, 1070)">
+        {/* 4. MAIN CHARACTER FIGHTING A YAWN (Safe at Y=960, soles at Y=1237, perfectly clear of captions) */}
+        <ellipse cx="430" cy="1237" rx="120" ry="14" fill="rgba(0,0,0,0.5)" filter="blur(6px)" />
+        <g transform="translate(430, 960)">
           <MainCharacter
             mood="confused"
-            scale={1.6}
+            scale={1.30}
             sweatDrop={true}
           />
 
           {/* Watery Yawn Tears at Eyes */}
           <circle
-            cx="48"
-            cy="-115"
+            cx={38}
+            cy={-140}
             r={5 + Math.sin(frame * 0.3) * 2}
             fill="#38bdf8"
             filter="url(#neonYawn)"
           />
           <circle
-            cx="-48"
-            cy="-115"
+            cx={-38}
+            cy={-140}
             r={5 + Math.sin(frame * 0.3) * 2}
             fill="#38bdf8"
             filter="url(#neonYawn)"
           />
 
-          {/* Floating Zzz / Yawn Ripple Particles */}
-          {['Z', 'z', 'z', '🥱'].map((item, idx) => {
+          {/* Floating Zzz Particles */}
+          {['Z', 'z', 'z'].map((item, idx) => {
             const floatOffset = ((frame * 2.5 + idx * 30) % 120);
             return (
               <text

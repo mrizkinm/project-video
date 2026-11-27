@@ -27,11 +27,7 @@ import { ProgressBar } from '../../components/ProgressBar';
  * Saluran: Tiba-Tiba Paham (@tibatibapaham)
  * Format: 9:16 Vertical (1080 x 1920) @ 30 FPS
  * Total Durasi Final: 2177 frame (~72.57 detik)
- *
- * Akustik & Audio:
- * - Voiceover User: public/audio/ep5_voiceover/scene1.mp3 s/d scene8.mp3
- * - BGM Ducking: 14% volume agar suara voiceover terdengar jernih dan tajam.
- * - Subtitle 100% Verbatim dengan Acoustic Pause Alignment per Rule 4.
+ * Subtitle Kinetik: Maksimal 3-4 kata per chunk (Rule 2 GEMINI.md)
  */
 export const ContagiousYawningVideo: React.FC = () => {
   return (
@@ -78,24 +74,29 @@ export const ContagiousYawningVideo: React.FC = () => {
         <Scene1_PsychologicalTrigger />
         <Audio src={staticFile('audio/ep5_voiceover/scene1.mp3')} volume={1.0} />
 
-        {/* Phrase 1 (frames 0 - 120) */}
-        <Sequence from={0} durationInFrames={120}>
-          <ViralCaptions
-            badge="🥱 UJI REFLEKS"
-            badgeColor="#f59e0b"
-            text="Lihat orang nguap, kamu ikutan nguap."
-            highlightWord="ikutan nguap."
-          />
+        {/* Dynamic Chunk 1 (frames 0 - 55) */}
+        <Sequence from={0} durationInFrames={55}>
+          <ViralCaptions text="Lihat orang nguap..." highlightWord="orang nguap..." />
         </Sequence>
-
-        {/* Phrase 2 (frames 120 - 278) */}
-        <Sequence from={120} durationInFrames={158}>
-          <ViralCaptions
-            badge="🥱 UJI PSIKOLOGIS"
-            badgeColor="#f59e0b"
-            text="Baru baca kata 'NGUAP' di layar aja, rahangmu udah mulai gatal mau kebuka, kan?"
-            highlightWord="NGUAP"
-          />
+        {/* Dynamic Chunk 2 (frames 55 - 110) */}
+        <Sequence from={55} durationInFrames={55}>
+          <ViralCaptions text="...kamu ikutan nguap." highlightWord="ikutan nguap." />
+        </Sequence>
+        {/* Dynamic Chunk 3 (frames 110 - 165) */}
+        <Sequence from={110} durationInFrames={55}>
+          <ViralCaptions text="Bahkan baru baca kata 'NGUAP'..." highlightWord="'NGUAP'" />
+        </Sequence>
+        {/* Dynamic Chunk 4 (frames 165 - 215) */}
+        <Sequence from={165} durationInFrames={50}>
+          <ViralCaptions text="...di layar ini aja..." highlightWord="di layar" />
+        </Sequence>
+        {/* Dynamic Chunk 5 (frames 215 - 250) */}
+        <Sequence from={215} durationInFrames={35}>
+          <ViralCaptions text="...rahangmu udah mulai gatal..." highlightWord="mulai gatal" />
+        </Sequence>
+        {/* Dynamic Chunk 6 (frames 250 - 278) */}
+        <Sequence from={250} durationInFrames={28}>
+          <ViralCaptions text="...mau kebuka, kan?" highlightWord="kebuka, kan?" />
         </Sequence>
       </Sequence>
 
@@ -114,24 +115,29 @@ export const ContagiousYawningVideo: React.FC = () => {
         <Scene2_PetContagion />
         <Audio src={staticFile('audio/ep5_voiceover/scene2.mp3')} volume={1.0} />
 
-        {/* Phrase 1 (frames 0 - 125) */}
-        <Sequence from={0} durationInFrames={125}>
-          <ViralCaptions
-            badge="🌍 FENOMENA ANEH"
-            badgeColor="#ec4899"
-            text="Nguap menular itu salah satu fenomena paling aneh di bumi."
-            highlightWord="paling aneh"
-          />
+        {/* Dynamic Chunk 1 (frames 0 - 50) */}
+        <Sequence from={0} durationInFrames={50}>
+          <ViralCaptions text="Nguap menular itu..." highlightWord="Nguap menular" />
         </Sequence>
-
-        {/* Phrase 2 (frames 125 - 273) */}
-        <Sequence from={125} durationInFrames={148}>
-          <ViralCaptions
-            badge="🐕 NULAR KE HEWAN"
-            badgeColor="#ec4899"
-            text="Bahkan anjing atau kucing peliharaanmu bisa ikutan nguap pas ngeliat kamu nguap!"
-            highlightWord="anjing atau kucing"
-          />
+        {/* Dynamic Chunk 2 (frames 50 - 95) */}
+        <Sequence from={50} durationInFrames={45}>
+          <ViralCaptions text="...salah satu fenomena..." highlightWord="fenomena" />
+        </Sequence>
+        {/* Dynamic Chunk 3 (frames 95 - 140) */}
+        <Sequence from={95} durationInFrames={45}>
+          <ViralCaptions text="...paling aneh di bumi." highlightWord="paling aneh" />
+        </Sequence>
+        {/* Dynamic Chunk 4 (frames 140 - 185) */}
+        <Sequence from={140} durationInFrames={45}>
+          <ViralCaptions text="Bahkan anjing atau kucing..." highlightWord="anjing atau kucing" />
+        </Sequence>
+        {/* Dynamic Chunk 5 (frames 185 - 230) */}
+        <Sequence from={185} durationInFrames={45}>
+          <ViralCaptions text="...peliharaanmu bisa ikutan nguap..." highlightWord="ikutan nguap" />
+        </Sequence>
+        {/* Dynamic Chunk 6 (frames 230 - 273) */}
+        <Sequence from={230} durationInFrames={43}>
+          <ViralCaptions text="...pas ngeliat kamu nguap!" highlightWord="kamu nguap!" />
         </Sequence>
       </Sequence>
 
@@ -150,24 +156,25 @@ export const ContagiousYawningVideo: React.FC = () => {
         <Scene3_MirrorNeurons />
         <Audio src={staticFile('audio/ep5_voiceover/scene3.mp3')} volume={1.0} />
 
-        {/* Phrase 1 (frames 0 - 120) */}
-        <Sequence from={0} durationInFrames={120}>
-          <ViralCaptions
-            badge="💤 BUKAN KURANG TIDUR"
-            badgeColor="#38bdf8"
-            text="Tapi tenang, kamu nguap bukan melulu karena kurang tidur."
-            highlightWord="kurang tidur."
-          />
+        {/* Dynamic Chunk 1 (frames 0 - 55) */}
+        <Sequence from={0} durationInFrames={55}>
+          <ViralCaptions text="Tapi tenang, kamu nguap..." highlightWord="Tapi tenang," />
         </Sequence>
-
-        {/* Phrase 2 (frames 120 - 269) */}
-        <Sequence from={120} durationInFrames={149}>
-          <ViralCaptions
-            badge="🧠 MIRROR NEURONS"
-            badgeColor="#38bdf8"
-            text="Di dalam otak kita, ada sistem saraf canggih bernama Mirror Neurons!"
-            highlightWord="Mirror Neurons!"
-          />
+        {/* Dynamic Chunk 2 (frames 55 - 110) */}
+        <Sequence from={55} durationInFrames={55}>
+          <ViralCaptions text="...bukan melulu karena kurang tidur." highlightWord="kurang tidur." />
+        </Sequence>
+        {/* Dynamic Chunk 3 (frames 110 - 165) */}
+        <Sequence from={110} durationInFrames={55}>
+          <ViralCaptions text="Di dalam otak kita..." highlightWord="otak kita..." />
+        </Sequence>
+        {/* Dynamic Chunk 4 (frames 165 - 215) */}
+        <Sequence from={165} durationInFrames={50}>
+          <ViralCaptions text="...ada sistem saraf canggih..." highlightWord="saraf canggih" />
+        </Sequence>
+        {/* Dynamic Chunk 5 (frames 215 - 269) */}
+        <Sequence from={215} durationInFrames={54}>
+          <ViralCaptions text="...bernama Mirror Neurons!" highlightWord="Mirror Neurons!" />
         </Sequence>
       </Sequence>
 
@@ -186,24 +193,25 @@ export const ContagiousYawningVideo: React.FC = () => {
         <Scene4_EmpathyMechanism />
         <Audio src={staticFile('audio/ep5_voiceover/scene4.mp3')} volume={1.0} />
 
-        {/* Phrase 1 (frames 0 - 130) */}
-        <Sequence from={0} durationInFrames={130}>
-          <ViralCaptions
-            badge="🪞 SISTEM EMPATI"
-            badgeColor="#06b6d4"
-            text="Neuron cermin ini bertugas meniru tindakan orang lain secara otomatis,"
-            highlightWord="meniru tindakan"
-          />
+        {/* Dynamic Chunk 1 (frames 0 - 60) */}
+        <Sequence from={0} durationInFrames={60}>
+          <ViralCaptions text="Neuron cermin ini bertugas..." highlightWord="Neuron cermin" />
         </Sequence>
-
-        {/* Phrase 2 (frames 130 - 261) */}
-        <Sequence from={130} durationInFrames={131}>
-          <ViralCaptions
-            badge="📡 RESONANSI OTAK"
-            badgeColor="#06b6d4"
-            text="agar kita bisa merasakan apa yang orang lain rasakan."
-            highlightWord="merasakan"
-          />
+        {/* Dynamic Chunk 2 (frames 60 - 115) */}
+        <Sequence from={60} durationInFrames={55}>
+          <ViralCaptions text="...meniru tindakan orang lain..." highlightWord="meniru tindakan" />
+        </Sequence>
+        {/* Dynamic Chunk 3 (frames 115 - 165) */}
+        <Sequence from={115} durationInFrames={50}>
+          <ViralCaptions text="...secara otomatis..." highlightWord="secara otomatis..." />
+        </Sequence>
+        {/* Dynamic Chunk 4 (frames 165 - 210) */}
+        <Sequence from={165} durationInFrames={45}>
+          <ViralCaptions text="...agar kita bisa merasakan..." highlightWord="bisa merasakan..." />
+        </Sequence>
+        {/* Dynamic Chunk 5 (frames 210 - 261) */}
+        <Sequence from={210} durationInFrames={51}>
+          <ViralCaptions text="...apa yang orang lain rasakan." highlightWord="orang lain rasakan." />
         </Sequence>
       </Sequence>
 
@@ -222,24 +230,29 @@ export const ContagiousYawningVideo: React.FC = () => {
         <Scene5_BrainRadiator />
         <Audio src={staticFile('audio/ep5_voiceover/scene5.mp3')} volume={1.0} />
 
-        {/* Phrase 1 (frames 0 - 140) */}
-        <Sequence from={0} durationInFrames={140}>
-          <ViralCaptions
-            badge="🔥 EVOLUSI PURBA"
-            badgeColor="#f59e0b"
-            text="Zaman purba dulu, nguap barengan dipakai buat sinkronisasi kelompok:"
-            highlightWord="sinkronisasi kelompok:"
-          />
+        {/* Dynamic Chunk 1 (frames 0 - 55) */}
+        <Sequence from={0} durationInFrames={55}>
+          <ViralCaptions text="Zaman purba dulu..." highlightWord="Zaman purba" />
         </Sequence>
-
-        {/* Phrase 2 (frames 140 - 283) */}
-        <Sequence from={140} durationInFrames={143}>
-          <ViralCaptions
-            badge="❄️ RADIATOR OTAK"
-            badgeColor="#0284c7"
-            text="mendinginkan suhu otak dan memastikan semua anggota tetap waspada!"
-            highlightWord="tetap waspada!"
-          />
+        {/* Dynamic Chunk 2 (frames 55 - 105) */}
+        <Sequence from={55} durationInFrames={50}>
+          <ViralCaptions text="...nguap barengan dipakai..." highlightWord="nguap barengan" />
+        </Sequence>
+        {/* Dynamic Chunk 3 (frames 105 - 150) */}
+        <Sequence from={105} durationInFrames={45}>
+          <ViralCaptions text="...buat sinkronisasi kelompok..." highlightWord="sinkronisasi kelompok" />
+        </Sequence>
+        {/* Dynamic Chunk 4 (frames 150 - 195) */}
+        <Sequence from={150} durationInFrames={45}>
+          <ViralCaptions text="...mendinginkan suhu otak..." highlightWord="mendinginkan suhu" />
+        </Sequence>
+        {/* Dynamic Chunk 5 (frames 195 - 240) */}
+        <Sequence from={195} durationInFrames={45}>
+          <ViralCaptions text="...dan memastikan semua anggota..." highlightWord="semua anggota" />
+        </Sequence>
+        {/* Dynamic Chunk 6 (frames 240 - 283) */}
+        <Sequence from={240} durationInFrames={43}>
+          <ViralCaptions text="...tetap waspada!" highlightWord="tetap waspada!" />
         </Sequence>
       </Sequence>
 
@@ -258,24 +271,33 @@ export const ContagiousYawningVideo: React.FC = () => {
         <Scene6_EmpathyRadar />
         <Audio src={staticFile('audio/ep5_voiceover/scene6.mp3')} volume={1.0} />
 
-        {/* Phrase 1 (frames 0 - 155) */}
-        <Sequence from={0} durationInFrames={155}>
-          <ViralCaptions
-            badge="📊 RADAR EMPATI"
-            badgeColor="#10b981"
-            text="Makanya, makin tinggi rasa empatimu, makin gampang kamu ketularan nguap."
-            highlightWord="rasa empatimu,"
-          />
+        {/* Dynamic Chunk 1 (frames 0 - 50) */}
+        <Sequence from={0} durationInFrames={50}>
+          <ViralCaptions text="Makanya, makin tinggi..." highlightWord="makin tinggi" />
         </Sequence>
-
-        {/* Phrase 2 (frames 155 - 319) */}
-        <Sequence from={155} durationInFrames={164}>
-          <ViralCaptions
-            badge="🛡️ MINIM EMPATI"
-            badgeColor="#ef4444"
-            text="Penelitian membuktikan orang yang manipulatif dan minim empati justru kebal!"
-            highlightWord="justru kebal!"
-          />
+        {/* Dynamic Chunk 2 (frames 50 - 100) */}
+        <Sequence from={50} durationInFrames={50}>
+          <ViralCaptions text="...rasa empatimu..." highlightWord="rasa empatimu..." />
+        </Sequence>
+        {/* Dynamic Chunk 3 (frames 100 - 150) */}
+        <Sequence from={100} durationInFrames={50}>
+          <ViralCaptions text="...makin gampang ketularan nguap." highlightWord="ketularan nguap." />
+        </Sequence>
+        {/* Dynamic Chunk 4 (frames 150 - 200) */}
+        <Sequence from={150} durationInFrames={50}>
+          <ViralCaptions text="Penelitian membuktikan..." highlightWord="Penelitian" />
+        </Sequence>
+        {/* Dynamic Chunk 5 (frames 200 - 245) */}
+        <Sequence from={200} durationInFrames={45}>
+          <ViralCaptions text="...orang yang manipulatif..." highlightWord="manipulatif" />
+        </Sequence>
+        {/* Dynamic Chunk 6 (frames 245 - 280) */}
+        <Sequence from={245} durationInFrames={35}>
+          <ViralCaptions text="...dan minim empati..." highlightWord="minim empati" />
+        </Sequence>
+        {/* Dynamic Chunk 7 (frames 280 - 319) */}
+        <Sequence from={280} durationInFrames={39}>
+          <ViralCaptions text="...justru kebal!" highlightWord="justru kebal!" />
         </Sequence>
       </Sequence>
 
@@ -294,24 +316,29 @@ export const ContagiousYawningVideo: React.FC = () => {
         <Scene7_SocialValidation />
         <Audio src={staticFile('audio/ep5_voiceover/scene7.mp3')} volume={1.0} />
 
-        {/* Phrase 1 (frames 0 - 125) */}
-        <Sequence from={0} durationInFrames={125}>
-          <ViralCaptions
-            badge="🌟 SELAMAT!"
-            badgeColor="#34d399"
-            text="Jadi kalau dari tadi kamu udah nguap berkali-kali, selamat!"
-            highlightWord="selamat!"
-          />
+        {/* Dynamic Chunk 1 (frames 0 - 55) */}
+        <Sequence from={0} durationInFrames={55}>
+          <ViralCaptions text="Jadi kalau dari tadi..." highlightWord="dari tadi" />
         </Sequence>
-
-        {/* Phrase 2 (frames 125 - 269) */}
-        <Sequence from={125} durationInFrames={144}>
-          <ViralCaptions
-            badge="🧠 OTAK SEHAT"
-            badgeColor="#34d399"
-            text="Itu bukti ilmiah kalau otakmu punya rasa empati sosial yang sehat."
-            highlightWord="empati sosial yang sehat."
-          />
+        {/* Dynamic Chunk 2 (frames 55 - 105) */}
+        <Sequence from={55} durationInFrames={50}>
+          <ViralCaptions text="...kamu udah nguap berkali-kali..." highlightWord="berkali-kali..." />
+        </Sequence>
+        {/* Dynamic Chunk 3 (frames 105 - 145) */}
+        <Sequence from={105} durationInFrames={40}>
+          <ViralCaptions text="...selamat!" highlightWord="selamat!" />
+        </Sequence>
+        {/* Dynamic Chunk 4 (frames 145 - 185) */}
+        <Sequence from={145} durationInFrames={40}>
+          <ViralCaptions text="Itu bukti ilmiah..." highlightWord="bukti ilmiah" />
+        </Sequence>
+        {/* Dynamic Chunk 5 (frames 185 - 225) */}
+        <Sequence from={185} durationInFrames={40}>
+          <ViralCaptions text="...kalau otakmu punya..." highlightWord="otakmu punya" />
+        </Sequence>
+        {/* Dynamic Chunk 6 (frames 225 - 269) */}
+        <Sequence from={225} durationInFrames={44}>
+          <ViralCaptions text="...rasa empati sosial sehat!" highlightWord="empati sosial sehat!" />
         </Sequence>
       </Sequence>
 
@@ -330,72 +357,23 @@ export const ContagiousYawningVideo: React.FC = () => {
         <Scene8_OutroCTA />
         <Audio src={staticFile('audio/ep5_voiceover/scene8.mp3')} volume={1.0} />
 
-        {/* Phrase 1 (frames 0 - 110) */}
-        <Sequence from={0} durationInFrames={110}>
-          <ViralCaptions
-            badge="💬 KUIS NGUAP"
-            badgeColor="#ef4444"
-            text="Jujur, selama nonton video ini kamu udah nguap berapa kali?"
-            highlightWord="berapa kali?"
-          />
+        {/* Dynamic Chunk 1 (frames 0 - 50) */}
+        <Sequence from={0} durationInFrames={50}>
+          <ViralCaptions text="Jujur, selama nonton video ini..." highlightWord="nonton video ini" />
         </Sequence>
-
-        {/* Phrase 2 (frames 110 - 225) */}
-        <Sequence from={110} durationInFrames={115}>
-          <ViralCaptions
-            badge="👉 FOLLOW @TibaTibaPaham"
-            badgeColor="#ef4444"
-            text="Tulis di komentar dan follow biar Tiba-Tiba Paham!"
-            highlightWord="Tiba-Tiba Paham!"
-          />
+        {/* Dynamic Chunk 2 (frames 50 - 105) */}
+        <Sequence from={50} durationInFrames={55}>
+          <ViralCaptions text="...kamu udah nguap berapa kali?" highlightWord="berapa kali?" />
+        </Sequence>
+        {/* Dynamic Chunk 3 (frames 105 - 155) */}
+        <Sequence from={105} durationInFrames={50}>
+          <ViralCaptions text="Tulis di komentar..." highlightWord="Tulis di komentar" />
+        </Sequence>
+        {/* Dynamic Chunk 4 (frames 155 - 225) */}
+        <Sequence from={155} durationInFrames={70}>
+          <ViralCaptions text="...dan follow biar Tiba-Tiba Paham!" highlightWord="Tiba-Tiba Paham!" />
         </Sequence>
       </Sequence>
-
-      {/* 🏷️ TOP HEADER WATERMARK (Kurzgesagt/Vox Branding) */}
-      <div
-        style={{
-          position: 'absolute',
-          top: 60,
-          left: 50,
-          right: 50,
-          display: 'flex',
-          justifyContent: 'space-between',
-          alignItems: 'center',
-          zIndex: 90,
-          pointerEvents: 'none',
-        }}
-      >
-        <div
-          style={{
-            background: 'linear-gradient(90deg, #f59e0b 0%, #ec4899 100%)',
-            color: '#ffffff',
-            fontWeight: 900,
-            fontSize: 24,
-            padding: '10px 26px',
-            borderRadius: 30,
-            letterSpacing: 1.5,
-            fontFamily: "'Fredoka', sans-serif",
-            boxShadow: '0 6px 18px rgba(0,0,0,0.5)',
-            border: '2px solid rgba(255,255,255,0.25)',
-          }}
-        >
-          🥱 SAINS NGUAP
-        </div>
-        <div
-          style={{
-            color: '#facc15',
-            fontWeight: 800,
-            fontSize: 26,
-            backgroundColor: 'rgba(15,23,42,0.85)',
-            padding: '8px 22px',
-            borderRadius: 20,
-            border: '2px solid rgba(250,204,21,0.5)',
-            fontFamily: "'Fredoka', sans-serif",
-          }}
-        >
-          #TibaTibaPaham
-        </div>
-      </div>
 
       {/* 📊 BOTTOM PROGRESS BAR */}
       <ProgressBar />

@@ -222,21 +222,23 @@ cmd.exe /c "cd c:\more\lain && npx remotion render DoorwayEffect out/NAMA_VIDEO.
 
 ## 10. Roadmap Video
 
-### ✅ Selesai
-| # | Topik | File | Durasi |
-|---|-------|------|--------|
-| 1 | **The Doorway Effect** | `doorway_effect_final_v3.mp4` | 32 detik |
+### ✅ Selesai (Rendered & Final)
+| # | Judul Episode | File Final | Durasi | Kategori | Fitur Khusus |
+|---|---------------|------------|--------|----------|--------------|
+| 1 | **The Doorway Effect** | `out/doorway_effect_final.mp4` | 38 detik | Everyday Glitches | Transisi kamar, reset memori |
+| 2 | **Coffee Paradox** | `out/coffee_paradox_final.mp4` | 62 detik | Everyday Glitches | Kafein vs Adenosin reseptor |
+| 3 | **Hypnic Jerk** | `out/hypnic_jerk_final.mp4` | 40 detik | Tidur & Evolusi | Pohon purba, walking cat progress bar |
+| 4 | **Voice Confrontation** | `out/voice_confrontation_final.mp4` | 59 detik | Sains Suara | Bone conduction, clean layout |
+| 5 | **Contagious Yawning** | `out/contagious_yawning_final.mp4` | 72 detik | Saraf & Empati | Mirror neurons, brain cooling |
+| 6 | **Spicy Food Paradox** | `out/spicy_food_paradox_final.mp4` | 68 detik | Kimia Makanan | Warung setting, 2-hand chug, kasein |
 
-### 📋 Ide Berikutnya
-| # | Topik | Hook Utama |
-|---|-------|------------|
-| 2 | **Efek Baader-Meinhof** | Kenapa kamu tiba-tiba lihat hal yang sama di mana-mana? |
-| 3 | **Paradox of Choice** | Kenapa banyak pilihan bikin kamu makin stres? |
-| 4 | **Spotlight Effect** | Orang lain nggak sepeduli itu sama kamu |
-| 5 | **Priming Effect** | Kata-kata bisa mengontrol pikiranmu tanpa sadar |
-| 6 | **Dunning-Kruger** | Orang yang paling sok tahu, sebenernya paling nggak tahu |
-| 7 | **Rubber Duck Debugging** | Ngomong ke benda mati bikin masalah terpecahkan? |
-| 8 | **IKEA Effect** | Kenapa kamu lebih sayang barang yang kamu rakit sendiri? |
+### 🚀 Roadmap Episode Berikutnya (7 – 10)
+| # | Judul Episode | Fenomena Ilmiah | Status | Hook Keresahan |
+|---|---------------|-----------------|--------|----------------|
+| 7 | **Mata Kedutan: Mitos Rezeki vs Glitch Otot** | *Eyelid Myokymia* & Otot Orbicularis Oculi | 🎬 Produksi (Siap Rekam) | Mata kedutan bukan tanda rezeki, tapi sinyal otot lelah/stres/kafein! |
+| 8 | **Brain Freeze: Makan Es Bikin Kepala Tertusuk** | *Sphenopalatine Ganglioneuralgia* | 📅 Terjadwal | Nyedot es cepat-cepat bikin saraf trigeminal kirim alarm nyeri palsu ke dahi. |
+| 9 | **Merinding: Kedinginan vs Terpukau Musik** | *Piloerection & Musical Frisson* | 📅 Terjadwal | Bulu kuduk berdiri saat dingin (otot arrector pili) vs harmoni musik (lonjakan dopamin). |
+| 10 | **The Earworm Effect: Lagu Nyangkut di Kepala** | *Involuntary Musical Imagery (INMI)* | 📅 Terjadwal | Kenapa potongan lagu bisa muter terus tanpa henti & trik permen karet untuk mematikannya! |
 
 ---
 
@@ -245,21 +247,24 @@ cmd.exe /c "cd c:\more\lain && npx remotion render DoorwayEffect out/NAMA_VIDEO.
 | Error | Solusi |
 |-------|--------|
 | `npm.ps1 cannot be loaded` | Gunakan `cmd.exe /c "npx ..."` bukan PowerShell |
-| Chrome OOM saat render | Tambahkan `--concurrency=1` |
+| Chrome OOM saat render | Tambahkan `--concurrency=1` atau `--concurrency=6` |
 | Edge-TTS 503 error | Jalankan dengan `BypassSandbox: true` (butuh network) |
 | Karakter tertutup partikel | Tambahkan `zIndex: 10` ke SVG wrapper |
-| BGM tidak terdengar | Pastikan file ada di `public/audio/bgm/`, volume min `0.15` |
+| BGM tidak terdengar | Pastikan file ada di `public/audio/bgm/`, volume min `0.14` |
 | TypeScript error baru | Cek imports & jalankan `npx tsc --noEmit` dulu |
 
 ---
 
-## 12. Output Files
+## 12. Output Files Utama
 
-| File | Ukuran | Keterangan |
-|------|--------|------------|
-| `out/doorway_effect_final_v3.mp4` | 5.1 MB | **FINAL** — 32s, 7 transisi, karakter baru ✅ |
-| `out/doorway_effect_optimized_32s.mp4` | 4.4 MB | v2 — tanpa transisi |
-| `out/doorway_effect.mp4` | 4.4 MB | v1 — awal |
+| File | Ukuran | Durasi | Status |
+|------|--------|--------|--------|
+| `out/doorway_effect_final.mp4` | 9.7 MB | 38 detik | Selesai ✅ |
+| `out/coffee_paradox_final.mp4` | 17.7 MB | 62 detik | Selesai ✅ |
+| `out/hypnic_jerk_final.mp4` | 12.6 MB | 40 detik | Selesai ✅ |
+| `out/voice_confrontation_final.mp4` | 20.1 MB | 59 detik | Selesai ✅ |
+| `out/contagious_yawning_final.mp4` | 24.5 MB | 72 detik | Selesai ✅ |
+| `out/spicy_food_paradox_final.mp4` | 20.2 MB | 68 detik | Selesai ✅ (Updated Scene 2 & Verbatim VO) |
 
 ---
 

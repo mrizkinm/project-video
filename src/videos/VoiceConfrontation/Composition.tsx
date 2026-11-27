@@ -27,11 +27,7 @@ import { ProgressBar } from '../../components/ProgressBar';
  * Saluran: Tiba-Tiba Paham (@tibatibapaham)
  * Format: 9:16 Vertical (1080 x 1920) @ 30 FPS
  * Total Durasi: 1783 frame (59.43 detik)
- *
- * Akustik & Audio:
- * - 8 File Voiceover: public/audio/ep4_voiceover/scene1.mp3 s/d scene8.mp3
- * - Audio Breathing Room: +15 s/d +16 frame di setiap akhir scene (Zero Voiceover Clipping)
- * - BGM Ducking: 14% volume agar vokal voiceover terdengar jernih, tebal, dan crisp.
+ * Subtitle Kinetik: Maksimal 3-4 kata per chunk (Rule 2 GEMINI.md)
  */
 export const VoiceConfrontationVideo: React.FC = () => {
   return (
@@ -77,24 +73,29 @@ export const VoiceConfrontationVideo: React.FC = () => {
         <Audio src={staticFile('audio/ep4_voiceover/scene1.mp3')} volume={1.0} />
         <Scene1_VoiceNote />
 
-        {/* Dynamic Caption 1A (0 - 110 | ~3.67s) */}
-        <Sequence from={0} durationInFrames={110}>
-          <ViralCaptions
-            badge="📱 PUTER BALIK VN"
-            badgeColor="#10b981"
-            text="Pernah nggak, pas iseng muter balik voice note WhatsApp sendiri..."
-            highlightWord="voice note WhatsApp"
-          />
+        {/* Dynamic Chunk 1 (0 - 45) */}
+        <Sequence from={0} durationInFrames={45}>
+          <ViralCaptions text="Pernah nggak, pas iseng..." highlightWord="pas iseng..." />
         </Sequence>
-
-        {/* Dynamic Caption 1B (110 - 258 | ~4.93s) */}
-        <Sequence from={110} durationInFrames={148}>
-          <ViralCaptions
-            badge="😱 SECEMPRENG INI?!"
-            badgeColor="#ef4444"
-            text='...kamu langsung geli dan mikir: "Hah, suaraku beneran secempreng ini?!"'
-            highlightWord="secempreng ini?!"
-          />
+        {/* Dynamic Chunk 2 (45 - 90) */}
+        <Sequence from={45} durationInFrames={45}>
+          <ViralCaptions text="...muter balik voice note..." highlightWord="voice note..." />
+        </Sequence>
+        {/* Dynamic Chunk 3 (90 - 130) */}
+        <Sequence from={90} durationInFrames={40}>
+          <ViralCaptions text="...WhatsApp sendiri..." highlightWord="WhatsApp sendiri" />
+        </Sequence>
+        {/* Dynamic Chunk 4 (130 - 170) */}
+        <Sequence from={130} durationInFrames={40}>
+          <ViralCaptions text="...kamu langsung geli..." highlightWord="langsung geli..." />
+        </Sequence>
+        {/* Dynamic Chunk 5 (170 - 210) */}
+        <Sequence from={170} durationInFrames={40}>
+          <ViralCaptions text='...dan mikir: "Hah...' highlightWord='"Hah...' />
+        </Sequence>
+        {/* Dynamic Chunk 6 (210 - 258) */}
+        <Sequence from={210} durationInFrames={48}>
+          <ViralCaptions text='...suaraku beneran secempreng ini?!"' highlightWord='secempreng ini?!"' />
         </Sequence>
       </Sequence>
 
@@ -112,24 +113,25 @@ export const VoiceConfrontationVideo: React.FC = () => {
         <Audio src={staticFile('audio/ep4_voiceover/scene2.mp3')} volume={1.0} />
         <Scene2_ExpectationVsReality />
 
-        {/* Dynamic Caption 2A (0 - 68 | ~2.27s) */}
-        <Sequence from={0} durationInFrames={68}>
-          <ViralCaptions
-            badge="🎙️ SUARA DI KEPALA"
-            badgeColor="#6366f1"
-            text="Padahal di dalam kepala kita..."
-            highlightWord="kepala kita"
-          />
+        {/* Dynamic Chunk 1 (0 - 45) */}
+        <Sequence from={0} durationInFrames={45}>
+          <ViralCaptions text="Padahal di dalam..." highlightWord="Padahal di dalam..." />
         </Sequence>
-
-        {/* Dynamic Caption 2B (68 - 206 | ~4.60s) */}
-        <Sequence from={68} durationInFrames={138}>
-          <ViralCaptions
-            badge="👑 BASS & BERWIBAWA"
-            badgeColor="#f59e0b"
-            text="...suara kita kerasa berat, berwibawa, dan keren banget!"
-            highlightWord="berat, berwibawa"
-          />
+        {/* Dynamic Chunk 2 (45 - 90) */}
+        <Sequence from={45} durationInFrames={45}>
+          <ViralCaptions text="...kepala kita..." highlightWord="kepala kita..." />
+        </Sequence>
+        {/* Dynamic Chunk 3 (90 - 135) */}
+        <Sequence from={90} durationInFrames={45}>
+          <ViralCaptions text="...suara kita kerasa berat..." highlightWord="kerasa berat..." />
+        </Sequence>
+        {/* Dynamic Chunk 4 (135 - 170) */}
+        <Sequence from={135} durationInFrames={35}>
+          <ViralCaptions text="...berwibawa..." highlightWord="berwibawa..." />
+        </Sequence>
+        {/* Dynamic Chunk 5 (170 - 206) */}
+        <Sequence from={170} durationInFrames={36}>
+          <ViralCaptions text="...dan keren banget!" highlightWord="keren banget!" />
         </Sequence>
       </Sequence>
 
@@ -147,24 +149,29 @@ export const VoiceConfrontationVideo: React.FC = () => {
         <Audio src={staticFile('audio/ep4_voiceover/scene3.mp3')} volume={1.0} />
         <Scene3_TwoAudioPaths />
 
-        {/* Dynamic Caption 3A (0 - 100 | ~3.33s) */}
-        <Sequence from={0} durationInFrames={100}>
-          <ViralCaptions
-            badge="📱 BUKAN SALAH HP"
-            badgeColor="#0284c7"
-            text="Tenang, ini bukan salah mikrofon HP-mu!"
-            highlightWord="bukan salah"
-          />
+        {/* Dynamic Chunk 1 (0 - 50) */}
+        <Sequence from={0} durationInFrames={50}>
+          <ViralCaptions text="Tenang, ini bukan salah..." highlightWord="bukan salah..." />
         </Sequence>
-
-        {/* Dynamic Caption 3B (100 - 265 | ~5.50s) */}
-        <Sequence from={100} durationInFrames={165}>
-          <ViralCaptions
-            badge="🧠 DUA JALUR SUARA"
-            badgeColor="#06b6d4"
-            text="Saat kamu ngomong langsung, otakmu nerima suara lewat dua jalur sekaligus!"
-            highlightWord="dua jalur sekaligus"
-          />
+        {/* Dynamic Chunk 2 (50 - 95) */}
+        <Sequence from={50} durationInFrames={45}>
+          <ViralCaptions text="...mikrofon HP-mu." highlightWord="mikrofon HP-mu." />
+        </Sequence>
+        {/* Dynamic Chunk 3 (95 - 145) */}
+        <Sequence from={95} durationInFrames={50}>
+          <ViralCaptions text="Saat kamu ngomong langsung..." highlightWord="ngomong langsung..." />
+        </Sequence>
+        {/* Dynamic Chunk 4 (145 - 195) */}
+        <Sequence from={145} durationInFrames={50}>
+          <ViralCaptions text="...otakmu nerima suara..." highlightWord="nerima suara..." />
+        </Sequence>
+        {/* Dynamic Chunk 5 (195 - 230) */}
+        <Sequence from={195} durationInFrames={35}>
+          <ViralCaptions text="...lewat dua jalur..." highlightWord="dua jalur..." />
+        </Sequence>
+        {/* Dynamic Chunk 6 (230 - 265) */}
+        <Sequence from={230} durationInFrames={35}>
+          <ViralCaptions text="...sekaligus!" highlightWord="sekaligus!" />
         </Sequence>
       </Sequence>
 
@@ -181,12 +188,23 @@ export const VoiceConfrontationVideo: React.FC = () => {
       <Sequence from={729} durationInFrames={182}>
         <Audio src={staticFile('audio/ep4_voiceover/scene4.mp3')} volume={1.0} />
         <Scene4_AirConduction />
-        <ViralCaptions
-          badge="💨 JALUR 1: UDARA"
-          badgeColor="#0ea5e9"
-          text="Pertama, gelombang suara merambat lewat udara dari mulut masuk ke lubang telinga."
-          highlightWord="lewat udara"
-        />
+
+        {/* Dynamic Chunk 1 (0 - 45) */}
+        <Sequence from={0} durationInFrames={45}>
+          <ViralCaptions text="Pertama, gelombang suara..." highlightWord="gelombang suara..." />
+        </Sequence>
+        {/* Dynamic Chunk 2 (45 - 90) */}
+        <Sequence from={45} durationInFrames={45}>
+          <ViralCaptions text="...merambat lewat udara..." highlightWord="lewat udara..." />
+        </Sequence>
+        {/* Dynamic Chunk 3 (90 - 135) */}
+        <Sequence from={90} durationInFrames={45}>
+          <ViralCaptions text="...dari mulut masuk..." highlightWord="dari mulut..." />
+        </Sequence>
+        {/* Dynamic Chunk 4 (135 - 182) */}
+        <Sequence from={135} durationInFrames={47}>
+          <ViralCaptions text="...ke lubang telinga." highlightWord="lubang telinga." />
+        </Sequence>
       </Sequence>
 
       {/* ✨ TRANSITION 4→5: Centered at frame 911 (frames 905-917) */}
@@ -202,12 +220,23 @@ export const VoiceConfrontationVideo: React.FC = () => {
       <Sequence from={911} durationInFrames={187}>
         <Audio src={staticFile('audio/ep4_voiceover/scene5.mp3')} volume={1.0} />
         <Scene5_BoneConduction />
-        <ViralCaptions
-          badge="🦴 JALUR 2: TULANG"
-          badgeColor="#eab308"
-          text="Tapi yang kedua, getaran pita suaramu juga merambat langsung menembus tulang tengkorak!"
-          highlightWord="tulang tengkorak"
-        />
+
+        {/* Dynamic Chunk 1 (0 - 45) */}
+        <Sequence from={0} durationInFrames={45}>
+          <ViralCaptions text="Tapi yang kedua..." highlightWord="yang kedua..." />
+        </Sequence>
+        {/* Dynamic Chunk 2 (45 - 90) */}
+        <Sequence from={45} durationInFrames={45}>
+          <ViralCaptions text="...getaran pita suaramu..." highlightWord="pita suaramu..." />
+        </Sequence>
+        {/* Dynamic Chunk 3 (90 - 135) */}
+        <Sequence from={90} durationInFrames={45}>
+          <ViralCaptions text="...juga merambat langsung..." highlightWord="merambat langsung..." />
+        </Sequence>
+        {/* Dynamic Chunk 4 (135 - 187) */}
+        <Sequence from={135} durationInFrames={52}>
+          <ViralCaptions text="...menembus tulang tengkorak!" highlightWord="tulang tengkorak!" />
+        </Sequence>
       </Sequence>
 
       {/* ✨ TRANSITION 5→6: Centered at frame 1098 (frames 1092-1104) */}
@@ -224,24 +253,29 @@ export const VoiceConfrontationVideo: React.FC = () => {
         <Audio src={staticFile('audio/ep4_voiceover/scene6.mp3')} volume={1.0} />
         <Scene6_PhoneSpeakerDissonance />
 
-        {/* Dynamic Caption 6A (0 - 108 | ~3.60s) */}
-        <Sequence from={0} durationInFrames={108}>
-          <ViralCaptions
-            badge="🔊 BASS ALAMI"
-            badgeColor="#10b981"
-            text="Tulang tengkorak bikin suaramu lebih nge-bass dan hangat..."
-            highlightWord="nge-bass dan hangat"
-          />
+        {/* Dynamic Chunk 1 (0 - 45) */}
+        <Sequence from={0} durationInFrames={45}>
+          <ViralCaptions text="Tulang tengkorak bikin..." highlightWord="Tulang tengkorak..." />
         </Sequence>
-
-        {/* Dynamic Caption 6B (108 - 235 | ~4.23s) */}
-        <Sequence from={108} durationInFrames={127}>
-          <ViralCaptions
-            badge="📱 HANYA GETARAN UDARA"
-            badgeColor="#ef4444"
-            text="...nah, speaker HP cuma muter getaran udara doang!"
-            highlightWord="getaran udara doang"
-          />
+        {/* Dynamic Chunk 2 (45 - 85) */}
+        <Sequence from={45} durationInFrames={40}>
+          <ViralCaptions text="...suaramu lebih nge-bass..." highlightWord="lebih nge-bass..." />
+        </Sequence>
+        {/* Dynamic Chunk 3 (85 - 120) */}
+        <Sequence from={85} durationInFrames={35}>
+          <ViralCaptions text="...dan hangat." highlightWord="dan hangat." />
+        </Sequence>
+        {/* Dynamic Chunk 4 (120 - 160) */}
+        <Sequence from={120} durationInFrames={40}>
+          <ViralCaptions text="Nah, speaker HP..." highlightWord="speaker HP..." />
+        </Sequence>
+        {/* Dynamic Chunk 5 (160 - 200) */}
+        <Sequence from={160} durationInFrames={40}>
+          <ViralCaptions text="...cuma muter getaran..." highlightWord="muter getaran..." />
+        </Sequence>
+        {/* Dynamic Chunk 6 (200 - 235) */}
+        <Sequence from={200} durationInFrames={35}>
+          <ViralCaptions text="...udara doang!" highlightWord="udara doang!" />
         </Sequence>
       </Sequence>
 
@@ -259,24 +293,29 @@ export const VoiceConfrontationVideo: React.FC = () => {
         <Audio src={staticFile('audio/ep4_voiceover/scene7.mp3')} volume={1.0} />
         <Scene7_Reassurance />
 
-        {/* Dynamic Caption 7A (0 - 135 | ~4.50s) */}
-        <Sequence from={0} durationInFrames={135}>
-          <ViralCaptions
-            badge="👥 SUDAH TERBIASA"
-            badgeColor="#10b981"
-            text="Kabar baiknya: semua temanmu udah terbiasa sama suaramu yang asli..."
-            highlightWord="udah terbiasa"
-          />
+        {/* Dynamic Chunk 1 (0 - 40) */}
+        <Sequence from={0} durationInFrames={40}>
+          <ViralCaptions text="Kabar baiknya: semua temanmu..." highlightWord="semua temanmu..." />
         </Sequence>
-
-        {/* Dynamic Caption 7B (135 - 235 | ~3.33s) */}
-        <Sequence from={135} durationInFrames={100}>
-          <ViralCaptions
-            badge="🧠 ILUSI KEPALA"
-            badgeColor="#6366f1"
-            text="...cuma kamu doang kok yang ngerasa suaramu aneh!"
-            highlightWord="cuma kamu doang"
-          />
+        {/* Dynamic Chunk 2 (40 - 80) */}
+        <Sequence from={40} durationInFrames={40}>
+          <ViralCaptions text="...udah terbiasa sama..." highlightWord="udah terbiasa..." />
+        </Sequence>
+        {/* Dynamic Chunk 3 (80 - 120) */}
+        <Sequence from={80} durationInFrames={40}>
+          <ViralCaptions text="...suaramu yang asli." highlightWord="suaramu yang asli." />
+        </Sequence>
+        {/* Dynamic Chunk 4 (120 - 160) */}
+        <Sequence from={120} durationInFrames={40}>
+          <ViralCaptions text="Cuma kamu doang kok..." highlightWord="kamu doang kok..." />
+        </Sequence>
+        {/* Dynamic Chunk 5 (160 - 200) */}
+        <Sequence from={160} durationInFrames={40}>
+          <ViralCaptions text="...yang ngerasa..." highlightWord="yang ngerasa..." />
+        </Sequence>
+        {/* Dynamic Chunk 6 (200 - 235) */}
+        <Sequence from={200} durationInFrames={35}>
+          <ViralCaptions text='...suaramu aneh!' highlightWord='suaramu aneh!' />
         </Sequence>
       </Sequence>
 
@@ -294,72 +333,31 @@ export const VoiceConfrontationVideo: React.FC = () => {
         <Audio src={staticFile('audio/ep4_voiceover/scene8.mp3')} volume={1.0} />
         <Scene8_OutroCTA />
 
-        {/* Dynamic Caption 8A (0 - 122 | ~4.07s) */}
-        <Sequence from={0} durationInFrames={122}>
-          <ViralCaptions
-            badge="📤 BAGIKAN KE TEMAN"
-            badgeColor="#22c55e"
-            text="Kirim video ini ke temanmu yang paling anti dengerin voice note-nya sendiri..."
-            highlightWord="anti dengerin"
-          />
+        {/* Dynamic Chunk 1 (0 - 40) */}
+        <Sequence from={0} durationInFrames={40}>
+          <ViralCaptions text="Kirim video ini..." highlightWord="Kirim video ini..." />
         </Sequence>
-
-        {/* Dynamic Caption 8B (122 - 215 | ~3.10s) */}
-        <Sequence from={122} durationInFrames={93}>
-          <ViralCaptions
-            badge="💡 TIBA-TIBA PAHAM"
-            badgeColor="#38bdf8"
-            text="...dan follow biar Tiba-Tiba Paham!"
-            highlightWord="Tiba-Tiba Paham!"
-          />
+        {/* Dynamic Chunk 2 (40 - 80) */}
+        <Sequence from={40} durationInFrames={40}>
+          <ViralCaptions text="...ke temanmu yang..." highlightWord="ke temanmu yang..." />
+        </Sequence>
+        {/* Dynamic Chunk 3 (80 - 120) */}
+        <Sequence from={80} durationInFrames={40}>
+          <ViralCaptions text="...paling anti dengerin..." highlightWord="paling anti dengerin..." />
+        </Sequence>
+        {/* Dynamic Chunk 4 (120 - 165) */}
+        <Sequence from={120} durationInFrames={45}>
+          <ViralCaptions text="...voice note-nya sendiri..." highlightWord="voice note-nya..." />
+        </Sequence>
+        {/* Dynamic Chunk 5 (165 - 195) */}
+        <Sequence from={165} durationInFrames={30}>
+          <ViralCaptions text="...dan follow biar..." highlightWord="dan follow biar..." />
+        </Sequence>
+        {/* Dynamic Chunk 6 (195 - 215) */}
+        <Sequence from={195} durationInFrames={20}>
+          <ViralCaptions text="...Tiba-Tiba Paham!" highlightWord="Tiba-Tiba Paham!" />
         </Sequence>
       </Sequence>
-
-      {/* 🏷️ TOP HEADER WATERMARK (Kurzgesagt/Vox Branding) */}
-      <div
-        style={{
-          position: 'absolute',
-          top: 60,
-          left: 50,
-          right: 50,
-          display: 'flex',
-          justifyContent: 'space-between',
-          alignItems: 'center',
-          zIndex: 90,
-          pointerEvents: 'none',
-        }}
-      >
-        <div
-          style={{
-            background: 'linear-gradient(90deg, #0ea5e9 0%, #8b5cf6 100%)',
-            color: '#ffffff',
-            fontWeight: 900,
-            fontSize: 24,
-            padding: '10px 26px',
-            borderRadius: 30,
-            letterSpacing: 1.5,
-            fontFamily: "'Fredoka', sans-serif",
-            boxShadow: '0 6px 18px rgba(0,0,0,0.5)',
-            border: '2px solid rgba(255,255,255,0.25)',
-          }}
-        >
-          🎙️ SAINS SUARA
-        </div>
-        <div
-          style={{
-            color: '#facc15',
-            fontWeight: 800,
-            fontSize: 26,
-            backgroundColor: 'rgba(15,23,42,0.85)',
-            padding: '8px 22px',
-            borderRadius: 20,
-            border: '2px solid rgba(250,204,21,0.5)',
-            fontFamily: "'Fredoka', sans-serif",
-          }}
-        >
-          #TibaTibaPaham
-        </div>
-      </div>
 
       {/* 📊 BOTTOM PROGRESS BAR */}
       <ProgressBar />

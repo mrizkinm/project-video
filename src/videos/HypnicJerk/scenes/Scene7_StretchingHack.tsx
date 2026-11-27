@@ -52,7 +52,7 @@ export const Scene7_StretchingHack: React.FC = () => {
             letterSpacing="1"
             fontFamily="'Fredoka', sans-serif"
           >
-            🧘 TIPS: PEREGANGAN SEBELUM TIDUR
+            TIPS: PEREGANGAN SEBELUM TIDUR
           </text>
         </g>
 

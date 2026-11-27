@@ -74,7 +74,7 @@ export const Scene6_ElectricSignal: React.FC = () => {
             letterSpacing="1"
             fontFamily="'Fredoka', sans-serif"
           >
-            ⚡ SINYAL KEJUT LISTRIK KE KAKI
+            SINYAL KEJUT LISTRIK KE KAKI
           </text>
         </g>
 
@@ -135,11 +135,6 @@ export const Scene6_ElectricSignal: React.FC = () => {
           <circle cx="0" cy="180" r="22" fill="#facc15" opacity={flashGlow} />
           <circle cx="0" cy="360" r="22" fill="#facc15" opacity={flashGlow} />
           <circle cx="0" cy="540" r="26" fill="#facc15" opacity={flashGlow} />
-
-          {/* Spark Burst Icons */}
-          <text x="35" y="190" fontSize="30" fill="#facc15">⚡</text>
-          <text x="-60" y="370" fontSize="30" fill="#facc15">⚡</text>
-          <text x="40" y="550" fontSize="34" fill="#facc15">⚡</text>
         </g>
 
         {/* Single Impact Action Stamp (No duplicate stacked boxes) */}
@@ -166,7 +161,7 @@ export const Scene6_ElectricSignal: React.FC = () => {
               letterSpacing="1"
               fontFamily="'Fredoka', sans-serif"
             >
-              💥 TENDANGAN REFLEKS!
+              TENDANGAN REFLEKS!
             </text>
           </g>
         )}

@@ -209,14 +209,243 @@ Jujur siapa yang dari detik pertama tadi udah nguap? Coba absen berapa kali di b
 
 ---
 
-## ⏳ EPISODE 6: "Kenapa Waktu Kerasa Cepet Pas Main HP, Tapi Lama Pas Nunggu?"
-* **Pilar:** 🔵 Deep Mind-Blowing Science (Persepsi Waktu & Dopamin)
-* **Durasi Estimasi:** 38 detik (1140 frames @ 30fps)
-* **Fenomena Ilmiah:** *Dopaminergic Novelty & Time Dilation*.
+## 🌶️ EPISODE 6: "Kenapa Minum Air Putih Pas Kepedasan Malah Tambah Terbakar?" (Spicy Food Paradox)
+* **File Video:** [out/spicy_food_paradox_final.mp4](file:///c:/more/project-video/out/spicy_food_paradox_final.mp4) (68.00 detik / 2040 frames @ 30fps, 1080x1920 Full HD Vertikal, 20.2 MB)
+* **Pilar:** 🟢 Viral Everyday Glitches (Makanan & Kimia Keseharian — **100% Non-Otak**)
+* **Status:** ✅ Selesai Render & Siap Diunggah (100% Utuh Voiceover Pengguna + Subtitle Kinetik Verbatim Inklusif)
+* **Fenomena Ilmiah:** *Capsaicin Hydrophobicity, TRPV1 Heat Receptors & Casein Micelle Binding*.
+* **Folder Voiceover:** `public/audio/ep6_voiceover/scene1.mp3` s/d `scene8.mp3`
 
-### 🎬 Ringkasan Naskah:
-1. **Hook (0-3s):** *"Niatnya cuma mau scroll TikTok 5 menit sebelum tidur, eh tiba-tiba ayam berkokok dan udah jam 3 subuh?! Tapi giliran nunggu lampu merah 60 detik... rasanya kayak 1 jam!"*
-2. **Relatable (3-10s):** Kenapa jam di dinding bisa seolah-olah jalan cepat atau lambat tergantung apa yang lagi kita lakuin?
-3. **Sains (10-24s):** Otak manusia nggak punya jam dinding digital. Otak ngukur waktu berdasarkan "jumlah memori baru" yang diproses. Saat kamu scroll medsos, banjir dopamin membuat otak sibuk menyerap informasi baru tanpa sempat mengecek waktu. Saat kamu bosan/nunggu, otak nggak punya kerjaan selain mengecek jam setiap 2 detik!
-4. **Hack (24-32s):** Kalau mau hari-harimu terasa lebih panjang dan bermakna: coba hal baru! Otak yang mengalami pengalaman baru akan merekam waktu lebih kaya dan tidak cepat berlalu.
-5. **CTA (32-35s):** *"Sadar nggak, kamu barusan nonton video ini 30 detik tanpa kerasa? Follow Tiba-Tiba Paham biar waktumu nggak terbuang sia-sia!"*
+### 📱 Paket Teks Upload Episode 6 (Tinggal Copy-Paste):
+
+#### 1. Pilihan Judul Video:
+* **TikTok / Reels:** *Lagi kepedesan terus langsung glek air putih seember? Awas makin kebakar! 😭🌶️*
+* **YouTube Shorts:** *Kenapa Minum Air Putih Pas Kepedasan Malah Makin Terbakar? (Spicy Food Paradox) 🌶️🥛*
+
+#### 2. Naskah Caption / Deskripsi (Sesuai Aturan Rule 7):
+```text
+Lagi kepedesan terus langsung glek es teh manis atau air putih seember? 🥵
+Ternyata air gak bisa larutkan kapsaisin yang sifatnya minyak non-polar, malah bikin pedasnya makin nyebar ke seluruh lidah! Kalau mau cepat reda, minum susu atau es krim yang mengandung kasein.
+Kalau kamu biasanya tim redain pedas pakai apa nih? 👇
+
+#TibaTibaPaham #SainsPedas #FaktaUnik #Kapsaisin
+```
+
+#### 3. Komentar Sematan Pertama (*Pinned Comment*):
+```text
+Level pedas terparah apa yang pernah bikin kamu nangis tersiksa? Sambal bawang, seblak level 10, atau ayam geprek cabai 50? Coba absen di bawah! 😂👇
+```
+
+#### 4. Rekomendasi Cover / Thumbnail:
+* Pilih frame di Scene 1 (karakter kepedasan dengan mulut menyemburkan api di warung mie pedas) atau di Scene 6 (molekul Kasein membungkus minyak capsaicin dengan karton susu segar).
+* Teks Cover Rekomendasi: **"LAGI KEPEDESAN... KOK MINUM AIR MAKIN TERBAKAR?!"**
+
+---
+
+## 👁️ EPISODE 7: "Mata Tiba-Tiba Kedutan: Mitos Rezeki vs Glitch Otot" (Eyelid Myokymia)
+* **File Video:** [out/EyelidMyokymia_final.mp4](file:///c:/more/project-video/out/EyelidMyokymia_final.mp4) (`43.33 detik` / `1300 frames @ 30fps`, `1080x1920`, `15.0 MB`)
+* **Cover / Thumbnail:** [out/Ep7_Cover.png](file:///c:/more/project-video/out/Ep7_Cover.png)
+* **Pilar:** 🟢 Sains Tubuh & Mitos Sehari-hari
+* **Status:** ✅ Selesai Render & Cover Siap
+* **Fenomena Ilmiah:** *Eyelid Myokymia, Orbicularis Oculi, & Defisit Magnesium*.
+* **Folder Voiceover:** `public/audio/ep7_voiceover/scene1.mp3` s/d `scene8.mp3`
+
+### 📱 Paket Teks Upload Episode 7 (Tinggal Copy-Paste):
+
+#### 1. Judul Video (38 karakter):
+* `Mata Kedutan Bukan Mau Dapat Rezeki?!`
+
+#### 2. Naskah Caption / Deskripsi (Sesuai Aturan Rule 7):
+```text
+Mata tiba-tiba kedutan sendiri? Bukan tanda mau dapat rezeki, tapi otot kelopak matamu lagi glitch (Eyelid Myokymia) akibat stres, kebanyakan kafein, atau kurang tidur! 👁️
+
+Kamu paling sering kedutan di mata kiri atau kanan?
+#TibaTibaPaham #SainsTubuh #MataKedutan
+```
+
+#### 3. Komentar Sematan Pertama (*Pinned Comment*):
+```text
+Lebih sering kedutan di kelopak mata kanan atau kiri nih? Atau pernah sampai seharian penuh? 👇
+```
+
+---
+
+## 🍦 EPISODE 8: "Kenapa Makan Es Bikin Kepala Tertusuk?" (Brain Freeze)
+* **File Video:** [out/BrainFreeze_final.mp4](file:///c:/more/project-video/out/BrainFreeze_final.mp4) (`44.27 detik` / `1328 frames @ 30fps`, `1080x1920`, `15.0 MB`)
+* **Cover / Thumbnail:** [out/Ep8_Cover.png](file:///c:/more/project-video/out/Ep8_Cover.png)
+* **Pilar:** 🟢 Sains Tubuh & Sensasi Fisik
+* **Status:** ✅ Selesai Render & Cover Siap
+* **Fenomena Ilmiah:** *Sphenopalatine Ganglioneuralgia & Referred Pain Saraf Trigeminal*.
+* **Folder Voiceover:** `public/audio/ep8_voiceover/scene1.mp3` s/d `scene8.mp3`
+
+### 📱 Paket Teks Upload Episode 8 (Tinggal Copy-Paste):
+
+#### 1. Judul Video (39 karakter):
+* `Kenapa Makan Es Bikin Kepala Tertusuk?!`
+
+#### 2. Naskah Caption / Deskripsi (Sesuai Aturan Rule 7):
+```text
+Lagi makan es krim tiba-tiba dahi serasa ditusuk? Otakmu nggak ikut membeku kok—saraf trigeminal di langit-langit mulut cuma salah kirim sinyal darurat ke dahi! 🍦
+
+Coba tempelkan lidah ke langit-langit mulut buat meredakannya!
+#TibaTibaPaham #BrainFreeze #SainsTubuh
+```
+
+#### 3. Komentar Sematan Pertama (*Pinned Comment*):
+```text
+Siapa yang baru tahu trik tempelin lidah ke langit-langit mulut biar brain freeze langsung reda? 👇
+```
+
+---
+
+## 🎵 EPISODE 9: "Kenapa Kita Merinding?" (Kedinginan vs Musik)
+* **File Video:** [out/MerindingFrisson_final.mp4](file:///c:/more/project-video/out/MerindingFrisson_final.mp4) (`60.43 detik` / `1813 frames @ 30fps`, `1080x1920`, `21.1 MB`)
+* **Cover / Thumbnail:** [out/Ep9_Cover.png](file:///c:/more/project-video/out/Ep9_Cover.png)
+* **Pilar:** 🟢 Sains Tubuh & Psikologi Musik
+* **Status:** ✅ Selesai Render & Cover Siap
+* **Fenomena Ilmiah:** *Piloerection (Arrector Pili) & Musical Frisson (Dopamin)*.
+* **Folder Voiceover:** `public/audio/ep9_voiceover/scene1.mp3` s/d `scene8.mp3`
+
+### 📱 Paket Teks Upload Episode 9 (Tinggal Copy-Paste):
+
+#### 1. Judul Video (41 karakter):
+* `Kenapa Lagu Favorit Bikin Kita Merinding?`
+
+#### 2. Naskah Caption / Deskripsi (Sesuai Aturan Rule 7):
+```text
+Kok bisa kedinginan dan dengar lagu favorit sama-sama bikin merinding? Ternyata keduanya memicu refleks purba yang sama, tapi Musical Frisson melepaskan dopamin ekstra di otak! 🎧
+
+Lagu apa yang paling sering bikin kamu merinding?
+#TibaTibaPaham #SainsOtak #Merinding
+```
+
+#### 3. Komentar Sematan Pertama (*Pinned Comment*):
+```text
+Coba sebutin 1 judul lagu yang selalu bikin bulu kudukmu berdiri pas dengerin bagian reff-nya! 👇
+```
+
+---
+
+## 🌊 EPISODE 10: "Jari Keriput di Air Bukan Kemasukan Air?!" (Pruney Fingers)
+* **File Video:** [out/Ep10_PruneyFingers.mp4](file:///c:/more/project-video/out/Ep10_PruneyFingers.mp4) (`34.97 detik` / `1049 frames @ 30fps`, `1080x1920`, `9.8 MB` — **Seamless Loop**)
+* **Cover / Thumbnail:** [out/Ep10_Cover.png](file:///c:/more/project-video/out/Ep10_Cover.png)
+* **Pilar:** 🟢 Sains Tubuh & Mitos Sehari-hari
+* **Status:** ✅ Selesai Render & Siap Diunggah
+* **Fenomena Ilmiah:** *Sympathetic Vasoconstriction & Wet-Grip Tire Tread Adaptation*.
+* **Folder Voiceover:** `public/audio/ep10_voiceover/scene1.mp3` s/d `scene5.mp3`
+
+### 📱 Paket Teks Upload Episode 10 (Tinggal Copy-Paste):
+
+#### 1. Judul Video (42 karakter):
+* `Jari Keriput di Air Bukan Kemasukan Air?!`
+
+#### 2. Naskah Caption / Deskripsi (Sesuai Aturan Rule 7):
+```text
+Masih ngira jari keriput habis berenang itu karena kulit menyerap air? Ternyata otakmu sengaja menyempitkan pembuluh darah biar jarimu berubah jadi tapak ban anti-slip! 🌊
+
+Kirim ke temanmu yang baru tahu fakta ini!
+#TibaTibaPaham #SainsTubuh #FaktaUnik
+```
+
+#### 3. Komentar Sematan Pertama (*Pinned Comment*):
+```text
+Jujur baru tahu hari ini atau dulu pernah ngira kulitnya kemasukan air? 👇
+```
+
+---
+
+## 🌙 EPISODE 11: "Kenapa Malah Begadang Scroll HP Padahal Ngantuk?" (Revenge Bedtime Procrastination)
+* **File Video:** [out/Ep11_RevengeBedtime.mp4](file:///c:/more/project-video/out/Ep11_RevengeBedtime.mp4) (`34.07 detik` / `1022 frames @ 30fps`, `1080x1920`, `15.5 MB` — **Pixel-Aligned Seamless Loop + Motion Polish**)
+* **Cover / Thumbnail:** [out/Ep11_Cover.png](file:///c:/more/project-video/out/Ep11_Cover.png)
+* **Pilar:** 🟢 Psikologi Otak & Kebiasaan Gen Z
+* **Status:** ✅ Selesai Render & Siap Diunggah
+* **Fenomena Ilmiah:** *Revenge Bedtime Procrastination* (Dopamin vs Melatonin).
+* **Folder Voiceover:** `public/audio/ep11_voiceover/scene1.mp3` s/d `scene5.mp3`
+
+### 📱 Paket Teks Upload Episode 11 (Tinggal Copy-Paste):
+
+#### 1. Judul Video (48 karakter):
+* `Kenapa Malah Begadang Scroll HP Padahal Ngantuk?`
+
+#### 2. Naskah Caption / Deskripsi (Sesuai Aturan Rule 7):
+```text
+Jam 11 malam mata udah sepet, tapi masih aja scroll sampai jam 2 pagi? Ternyata itu cara otak "balas dendam" nyari kebebasan setelah seharian sibuk! 🌙
+
+Kirim ke temanmu yang tiap malam bilang "satu video lagi"!
+#TibaTibaPaham #Psikologi #GenZ #Begadang
+```
+
+#### 3. Komentar Sematan Pertama (*Pinned Comment*):
+```text
+Jujur kemarin malam baru tidur jam berapa gara-gara scroll HP? 👇
+```
+
+---
+
+## 💬 EPISODE 12: "Kenapa Chat Di-Read Doang Bikin Overthinking?" (Read Receipt Anxiety)
+* **File Video:** [out/ep12_read_receipt_anxiety_final.mp4](file:///c:/more/project-video/out/ep12_read_receipt_anxiety_final.mp4) (`32.17 detik` / `965 frames @ 30fps`, `1080x1920`, `12.5 MB` — **Seamless Loop + Real Room Setting**)
+* **Cover / Thumbnail:** [out/Ep12_Cover.png](file:///c:/more/project-video/out/Ep12_Cover.png)
+* **Pilar:** 🟢 Psikologi Otak & Kebiasaan Sehari-hari
+* **Status:** ✅ Selesai Render & Siap Diunggah
+* **Fenomena Ilmiah:** *Negativity Bias & Amygdala Threat Alarm*.
+* **Folder Voiceover:** `public/audio/ep12_voiceover/scene1.mp3` s/d `scene5.mp3`
+
+### 📱 Paket Teks Upload Episode 12 (Tinggal Copy-Paste):
+
+#### 1. Judul Video (45 karakter):
+* `Kenapa Chat Di-Read Doang Bikin Overthinking?`
+
+#### 2. Naskah Caption / Deskripsi (Sesuai Aturan Rule 7):
+```text
+Chat cuma di-read tanpa dibalas, langsung mikir yang aneh-aneh? Itu jebakan Negativity Bias karena teks nggak punya nada suara, jadi amigdala langsung menyalakan alarm bahaya! 💬
+
+Kirim ke temanmu yang langsung panik kalau di-read!
+#TibaTibaPaham #Psikologi #Overthinking #Otak
+```
+
+#### 3. Komentar Sematan Pertama (*Pinned Comment*):
+```text
+Biasanya tahan nunggu berapa lama sebelum mulai overthinking pas chat di-read? 👇
+```
+
+---
+
+## 🎧 EPISODE 13: "Kenapa Lagu Suka Nyangkut di Kepala?" (Earworm Effect)
+* **File Video:** [out/Ep13_EarwormEffect_final.mp4](file:///c:/more/project-video/out/Ep13_EarwormEffect_final.mp4) (`30.83 detik` / `925 frames @ 30fps`, `1080x1920`, `9.7 MB` — **Seamless Loop + Real KRL Setting**)
+* **Cover / Thumbnail:** [out/Ep13_Cover.png](file:///c:/more/project-video/out/Ep13_Cover.png)
+* **Pilar:** 🟢 Viral Everyday Glitches (Memori & Otak)
+* **Status:** ✅ Selesai Render & Siap Diunggah
+* **Fenomena Ilmiah:** *Phonological Loop & Zeigarnik Effect*.
+* **Folder Voiceover:** `public/audio/ep13_voiceover/scene1.mp3` s/d `scene5.mp3`
+
+### 📱 Paket Teks Upload Episode 13 (Tinggal Copy-Paste):
+
+#### 1. Judul Video (48 karakter):
+* `Kenapa Lagu Suka Nyangkut di Kepala? (Earworm)`
+
+#### 2. Naskah Caption / Deskripsi (Sesuai Aturan Rule 7):
+```text
+Lagi mau fokus, kok potongan lagu nyebelin terus muter di kepala? Itu efek Earworm karena Phonological Loop di otak mengulang lagu yang terputus biar terasa tuntas! 🎧
+
+Kirim ke temanmu yang sering kena Earworm!
+#TibaTibaPaham #Earworm #SainsOtak #FaktaUnik
+```
+
+#### 3. Komentar Sematan Pertama (*Pinned Comment*):
+```text
+Lagu apa yang paling sering nyangkut di kepalamu minggu ini? Tulis di bawah! 👇
+```
+
+---
+
+## 🔮 Roadmap Produksi Episode Mendatang (14 – 17)
+*(Tersinkron dengan `docs/CONTENT_AND_MONETIZATION_STRATEGY.md` — Pilar 🔵 Deep Mind-Blowing Science & Psikologi)*
+
+| Episode | Judul Shorts (≤ 55 Karakter) | Konsep & Fokus Sains / Psikologi | Status Produksi |
+| :---: | :--- | :--- | :---: |
+| **EPISODE 14** | `Efek Dunning-Kruger: Ilmu Dikit Malah Sok Tahu?` *(48 kar)* | *Dunning-Kruger Effect:* Kenapa orang yang ilmunya sedikit justru paling sok tahu? (Metakognisi & Bias *Overconfidence*) | 📅 Terjadwal |
+| **EPISODE 15** | `Placebo vs Nocebo: Pikiran Bikin Sembuh/Sakit?` *(47 kar)* | *Placebo vs Nocebo:* Bukti kalau pikiranmu bisa bikin tubuh sembuh atau beneran sakit (Ekspektasi & Neurokimia Otak) | 📅 Terjadwal |
+| **EPISODE 16** | `Kenapa Sering Merasa Deja Vu? Ini Kata Sains!` *(46 kar)* | *Fenomena Déjà Vu:* Kenapa kita sering ngerasa deja vu? Apakah bukti alam semesta paralel atau kesalahan sinkronisasi memori? | 📅 Terjadwal |
+| **EPISODE 17** | `Paradoks Pilihan: Banyak Opsi Malah Bikin Stres?` *(48 kar)* | *Paradoks Pilihan:* Kenapa makin banyak pilihan malah bikin kita makin stres? (*Decision Fatigue* & Beban Kognitif) | 📅 Terjadwal |
+
+

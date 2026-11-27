@@ -74,7 +74,7 @@ export const Scene2_PetContagion: React.FC = () => {
             fontFamily="'Fredoka', sans-serif"
             letterSpacing="1"
           >
-            🐕 MENULAR LINTAS SPESIES!
+            MENULAR LINTAS SPESIES!
           </text>
         </g>
 
@@ -168,7 +168,7 @@ export const Scene2_PetContagion: React.FC = () => {
             <g transform="translate(10, -320)">
               <rect x="-160" y="-22" width="320" height="44" rx="22" fill="rgba(15, 23, 42, 0.92)" stroke="#f472b6" strokeWidth="2.5" />
               <text x="0" y="8" fill="#fbcfe8" fontSize="20" fontWeight="900" textAnchor="middle" fontFamily="'Fredoka', sans-serif">
-                🌊 Efek Tular Lintas Spesies
+                Efek Tular Lintas Spesies
               </text>
             </g>
           </g>

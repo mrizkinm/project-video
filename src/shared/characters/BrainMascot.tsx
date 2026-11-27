@@ -29,8 +29,16 @@ export const BrainMascot: React.FC<BrainMascotProps> = ({
     [-20, 20]
   );
 
+  // Subtle head tilt & natural auto-blink every ~90 frames (eyes open at frame 0)
+  const headTilt = interpolate(Math.sin((frame / fps) * Math.PI * 1.2), [-1, 1], [-2.5, 2.5]);
+  const blinkCycle = frame % 90;
+  const eyeScaleY =
+    frame > 0 && blinkCycle >= 72 && blinkCycle <= 78
+      ? interpolate(blinkCycle, [72, 75, 78], [1, 0.08, 1])
+      : 1;
+
   return (
-    <g transform={`translate(0, ${floatY}) scale(${scale})`}>
+    <g transform={`translate(0, ${floatY}) rotate(${headTilt}) scale(${scale})`}>
       <defs>
         <radialGradient id="brainGlow" cx="50%" cy="50%" r="50%">
           <stop offset="0%" stopColor="#f472b6" stopOpacity="0.5" />
@@ -73,14 +81,18 @@ export const BrainMascot: React.FC<BrainMascotProps> = ({
         strokeLinecap="round"
       />
 
-      {/* Big Cute Manga Eyes */}
-      <circle cx="-60" cy="-10" r="32" fill="#0f172a" />
-      <circle cx="-50" cy="-20" r="12" fill="#ffffff" />
-      <circle cx="-65" cy="-2" r="5" fill="#ffffff" />
+      {/* Big Cute Manga Eyes (with natural auto-blink) */}
+      <g transform={`translate(-60, -10) scale(1, ${eyeScaleY})`}>
+        <circle cx="0" cy="0" r="32" fill="#0f172a" />
+        <circle cx="10" cy="-10" r="12" fill="#ffffff" />
+        <circle cx="-5" cy="8" r="5" fill="#ffffff" />
+      </g>
 
-      <circle cx="60" cy="-10" r="32" fill="#0f172a" />
-      <circle cx="70" cy="-20" r="12" fill="#ffffff" />
-      <circle cx="55" cy="-2" r="5" fill="#ffffff" />
+      <g transform={`translate(60, -10) scale(1, ${eyeScaleY})`}>
+        <circle cx="0" cy="0" r="32" fill="#0f172a" />
+        <circle cx="10" cy="-10" r="12" fill="#ffffff" />
+        <circle cx="-5" cy="8" r="5" fill="#ffffff" />
+      </g>
 
       {/* Rosy Cheeks */}
       <ellipse cx="-100" cy="25" rx="20" ry="10" fill="#f43f5e" opacity="0.45" />

@@ -50,31 +50,17 @@ export const Scene3_TwoAudioPaths: React.FC = () => {
         </defs>
 
         {/* Brain Mascot (Top Right, professor role, perfectly synchronized with glasses) */}
-        <g transform={`translate(770, 360) scale(${Math.max(0, mascotPop) * 1.15})`}>
+        <g transform={`translate(770, 260) scale(${Math.max(0, mascotPop) * 1.15})`}>
           <BrainMascot mood="thinking" scale={1.15} glasses={true} />
         </g>
 
-        {/* Central Anatomical Showcase Box (Wide 840px, y=980) */}
-        <g transform={`translate(540, 980) scale(${Math.max(0, diagramPop)})`}>
-          <rect
-            x="-420"
-            y="-390"
-            width="840"
-            height="780"
-            rx="40"
-            fill="url(#boxGrad3)"
-            stroke="#334155"
-            strokeWidth="4"
-            filter="drop-shadow(0px 20px 40px rgba(0,0,0,0.5))"
-          />
-
-          {/* Grid lines inside box */}
-          {[-260, -130, 0, 130, 260].map((coord, i) => (
-            <React.Fragment key={i}>
-              <line x1="-380" y1={coord} x2="380" y2={coord} stroke="#1e293b" strokeWidth="2" strokeDasharray="6 6" />
-              <line x1={coord} y1="-350" x2={coord} y2="350" stroke="#1e293b" strokeWidth="2" strokeDasharray="6 6" />
-            </React.Fragment>
-          ))}
+        {/* Central Anatomical Organic Stage (Centered at y=820, anti-PPT organic design) */}
+        <g transform={`translate(540, 820) scale(${Math.max(0, diagramPop)})`}>
+          {/* Ambient Glows */}
+          <circle cx="20" cy="0" r="340" fill="rgba(56, 189, 248, 0.10)" />
+          <circle cx="20" cy="0" r="240" fill="rgba(234, 179, 8, 0.08)" />
+          {/* Elegant Orbit Guides */}
+          <ellipse cx="20" cy="0" rx="360" ry="240" fill="none" stroke="rgba(56, 189, 248, 0.18)" strokeWidth="2" strokeDasharray="8 8" />
 
           {/* 1. ANATOMICALLY ACCURATE HUMAN HEAD PROFILE (Smooth, Beautiful & Natural) */}
           <path
@@ -290,7 +276,7 @@ export const Scene3_TwoAudioPaths: React.FC = () => {
               textAnchor="middle"
               fontFamily="'Fredoka', sans-serif"
             >
-              💨 JALUR UDARA (Air)
+              JALUR UDARA (Air)
             </text>
           </g>
 
@@ -315,7 +301,7 @@ export const Scene3_TwoAudioPaths: React.FC = () => {
               textAnchor="middle"
               fontFamily="'Fredoka', sans-serif"
             >
-              🦴 JALUR TULANG (Bone)
+              JALUR TULANG (Bone)
             </text>
           </g>
         </g>

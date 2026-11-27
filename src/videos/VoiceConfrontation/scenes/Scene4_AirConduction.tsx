@@ -47,19 +47,20 @@ export const Scene4_AirConduction: React.FC = () => {
           </linearGradient>
         </defs>
 
-        {/* Big Science Showcase Stage (Width 860px, centered nicely at y=800) */}
-        <g transform={`translate(540, 800) scale(${Math.max(0, cardPop)})`}>
-          <rect
-            x="-430"
-            y="-460"
-            width="860"
-            height="920"
-            rx="40"
-            fill="url(#boxGrad4)"
-            stroke="#1e293b"
-            strokeWidth="4"
-            filter="drop-shadow(0px 16px 36px rgba(0,0,0,0.6))"
-          />
+        {/* Organic Science Stage (Centered at y=820, anti-PPT organic design) */}
+        <g transform={`translate(540, 820) scale(${Math.max(0, cardPop)})`}>
+          {/* Ambient Glows & Orbit Guides */}
+          <circle cx="-250" cy="0" r="280" fill="rgba(56, 189, 248, 0.10)" />
+          <circle cx="250" cy="0" r="280" fill="rgba(14, 165, 233, 0.10)" />
+          <ellipse cx="0" cy="0" rx="420" ry="260" fill="none" stroke="rgba(56, 189, 248, 0.16)" strokeWidth="2" strokeDasharray="8 8" />
+
+          {/* Floating Subtitle Badge */}
+          <g transform="translate(0, -320)">
+            <rect x="-280" y="-22" width="560" height="44" rx="22" fill="#082f49" stroke="#38bdf8" strokeWidth="2.5" />
+            <text x="0" y="8" fontSize="22" fontWeight="900" fill="#7dd3fc" textAnchor="middle" fontFamily="'Fredoka', sans-serif">
+              🌬️ JALUR 1: KONDUKSI UDARA (AIR CONDUCTION)
+            </text>
+          </g>
 
           {/* ══════════════════════════════════════════════════════════
               LEFT: BEAUTIFULLY PROPORTIONED HUMAN FACE & SAGITTAL VOCAL TRACT
@@ -226,7 +227,7 @@ export const Scene4_AirConduction: React.FC = () => {
                 textAnchor="middle"
                 fontFamily="'Fredoka', sans-serif"
               >
-                Rongga Mulut 👄
+                Rongga Mulut
               </text>
               {/* Guide pointer down to oral cavity */}
               <path d="M 0 18 L 10 45" fill="none" stroke="#38bdf8" strokeWidth="2" strokeDasharray="3 3" />
@@ -244,7 +245,7 @@ export const Scene4_AirConduction: React.FC = () => {
                 textAnchor="middle"
                 fontFamily="'Fredoka', sans-serif"
               >
-                Pita Suara ⚡
+                Pita Suara
               </text>
             </g>
           </g>
@@ -309,7 +310,7 @@ export const Scene4_AirConduction: React.FC = () => {
                 textAnchor="middle"
                 fontFamily="'Fredoka', sans-serif"
               >
-                Partikel Udara Bebas 💨
+                Partikel Udara Bebas
               </text>
             </g>
           </g>
@@ -440,7 +441,7 @@ export const Scene4_AirConduction: React.FC = () => {
                 textAnchor="middle"
                 fontFamily="'Fredoka', sans-serif"
               >
-                Daun Telinga 👂
+                Daun Telinga
               </text>
             </g>
 

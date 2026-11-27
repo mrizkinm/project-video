@@ -68,7 +68,7 @@ export const Scene3_WakeUpShock: React.FC = () => {
             textAnchor="middle"
             fontFamily="'Fredoka', sans-serif"
           >
-            💓 DETAK: 130 BPM
+            DETAK: 130 BPM
           </text>
           {/* Mini EKG Waveform */}
           <path

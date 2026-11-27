@@ -3,6 +3,7 @@ import { interpolate, useCurrentFrame, useVideoConfig } from 'remotion';
 
 interface ParticleBackgroundProps {
   theme?: 'indigo' | 'darkblue' | 'purple' | 'amber' | 'emerald' | 'rose' | 'cyber';
+  transparentBg?: boolean;
 }
 
 const THEMES = {
@@ -79,6 +80,7 @@ const HEX_GRID = [
 
 export const ParticleBackground: React.FC<ParticleBackgroundProps> = ({
   theme = 'indigo',
+  transparentBg = false,
 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -98,7 +100,7 @@ export const ParticleBackground: React.FC<ParticleBackgroundProps> = ({
     <div style={{
       position: 'absolute',
       inset: 0,
-      background: t.bg,
+      background: transparentBg ? 'transparent' : t.bg,
       overflow: 'hidden',
     }}>
       <svg

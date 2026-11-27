@@ -58,12 +58,12 @@ export const Scene2_ExpectationVsReality: React.FC = () => {
             letterSpacing="1"
             fontFamily="'Fredoka', sans-serif"
           >
-            👑 NGE-BASS & BERWIBAWA!
+            NGE-BASS & BERWIBAWA!
           </text>
         </g>
 
         {/* Studio Golden Vintage Microphone right beside Character */}
-        <g transform="translate(340, 840)">
+        <g transform="translate(340, 700)">
           {/* Golden Sound Radiance */}
           {[1, 2, 3].map((wIdx) => {
             const wProg = ((frame * 3 + wIdx * 25) % 80) / 80;
@@ -82,8 +82,8 @@ export const Scene2_ExpectationVsReality: React.FC = () => {
           })}
 
           {/* Stand */}
-          <line x1="0" y1="70" x2="0" y2="440" stroke="#475569" strokeWidth="12" strokeLinecap="round" />
-          <ellipse cx="0" cy="440" rx="70" ry="16" fill="#1e293b" />
+          <line x1="0" y1="70" x2="0" y2="540" stroke="#475569" strokeWidth="12" strokeLinecap="round" />
+          <ellipse cx="0" cy="540" rx="70" ry="16" fill="#1e293b" />
           {/* Vintage Capsule */}
           <rect x="-35" y="-40" width="70" height="110" rx="35" fill="#facc15" stroke="#ca8a04" strokeWidth="5" filter="url(#micGlow)" />
           {/* Metallic Grille Lines */}
@@ -93,11 +93,12 @@ export const Scene2_ExpectationVsReality: React.FC = () => {
           <circle cx="0" cy="20" r="16" fill="#ca8a04" />
         </g>
 
-        {/* Character confident (radio DJ vibe) */}
-        <g transform="translate(540, 1060)">
+        {/* Character confident (radio DJ vibe, soles at Y=1237, perfectly clear from captions) */}
+        <ellipse cx="540" cy="1237" rx="125" ry="15" fill="rgba(0,0,0,0.45)" filter="blur(6px)" />
+        <g transform="translate(540, 960)">
           <MainCharacter
             mood="happy"
-            scale={1.60}
+            scale={1.30}
           />
         </g>
       </svg>

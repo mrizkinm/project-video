@@ -95,24 +95,14 @@ export const Scene5_BrainRadiator: React.FC = () => {
             fontFamily="'Fredoka', sans-serif"
             letterSpacing="1"
           >
-            🔥 RADIATOR ALAMI & EVOLUSI PURBA
+            RADIATOR ALAMI & EVOLUSI PURBA
           </text>
         </g>
 
-        {/* 2. CENTRAL PREHISTORIC SHOWCASE CARD (880px Wide, y=790) */}
-        <g transform={`translate(540, 790) scale(${Math.max(0, cardPop)})`}>
-          {/* Outer Showcase Box */}
-          <rect
-            x="-440"
-            y="-430"
-            width="880"
-            height="860"
-            rx="40"
-            fill="url(#caveCardGrad)"
-            stroke="#334155"
-            strokeWidth="4"
-            filter="drop-shadow(0px 20px 40px rgba(0,0,0,0.7))"
-          />
+        {/* 2. Organic Prehistoric Stage (Centered at y=845, Closer to Captions) */}
+        <g transform={`translate(540, 845) scale(${Math.max(0, cardPop)})`}>
+          {/* Ambient Warmth from Campfire */}
+          <circle cx="0" cy="0" r="390" fill="rgba(245, 158, 11, 0.12)" />
 
           {/* Starry night & Moon in prehistoric sky */}
           {[-340, -220, 260, 360].map((starX, i) => (
@@ -136,7 +126,7 @@ export const Scene5_BrainRadiator: React.FC = () => {
           <g transform="translate(0, -360)">
             <rect x="-210" y="-22" width="420" height="44" rx="22" fill="rgba(15, 23, 42, 0.95)" stroke="#38bdf8" strokeWidth="2.5" />
             <text x="0" y="8" fill="#7dd3fc" fontSize="20" fontWeight="900" textAnchor="middle" fontFamily="'Fredoka', sans-serif">
-              📡 RADAR KEWASPADAAN KELOMPOK
+              RADAR KEWASPADAAN KELOMPOK
             </text>
           </g>
 
@@ -217,7 +207,8 @@ export const Scene5_BrainRadiator: React.FC = () => {
             {/* Alert Eye Icon */}
             <g transform="translate(0, -180)">
               <circle cx="0" cy="0" r="24" fill="#0f172a" stroke="#facc15" strokeWidth="3" />
-              <text x="0" y="8" fill="#facc15" fontSize="24" textAnchor="middle">👁️</text>
+              <path d="M -12 0 Q 0 -9 12 0 Q 0 9 -12 0 Z" fill="none" stroke="#facc15" strokeWidth="2.5" />
+              <circle cx="0" cy="0" r="4.5" fill="#facc15" />
             </g>
 
             {/* Body / Fur Tunic */}
@@ -244,7 +235,7 @@ export const Scene5_BrainRadiator: React.FC = () => {
 
             {/* Label */}
             <text x="0" y="112" fill="#cbd5e1" fontSize="18" fontWeight="900" textAnchor="middle" fontFamily="'Fredoka', sans-serif">
-              Waspada 🛡️
+              Waspada
             </text>
           </g>
 
@@ -300,22 +291,18 @@ export const Scene5_BrainRadiator: React.FC = () => {
               <path d="M -20 -28 Q -8 -10 -22 12" stroke="#bae6fd" strokeWidth="3" fill="none" strokeLinecap="round" />
               <path d="M 20 -28 Q 8 -10 22 12" stroke="#bae6fd" strokeWidth="3" fill="none" strokeLinecap="round" />
 
-              {/* Cold Snowflakes on Brain */}
-              <text x="-28" y="-32" fill="#ffffff" fontSize="22" filter="url(#coolGlow5)">❄️</text>
-              <text x="14" y="-32" fill="#ffffff" fontSize="22" filter="url(#coolGlow5)">❄️</text>
-
               {/* Cooling Thermostat Tag */}
               <g transform="translate(0, 68)">
                 <rect x="-115" y="-18" width="230" height="36" rx="18" fill="#0f172a" stroke="#38bdf8" strokeWidth="2.5" />
                 <text x="0" y="6" fill="#38bdf8" fontSize="17" fontWeight="900" textAnchor="middle" fontFamily="'Fredoka', sans-serif">
-                  ❄️ Suhu Turun 0.5°C ⬇️
+                  Suhu Turun 0.5°C
                 </text>
               </g>
             </g>
 
             {/* Label */}
             <text x="0" y="180" fill="#fde047" fontSize="18" fontWeight="900" textAnchor="middle" fontFamily="'Fredoka', sans-serif">
-              Nguap Mendinginkan Otak 🥱
+              Nguap Mendinginkan Otak
             </text>
           </g>
 
@@ -324,7 +311,7 @@ export const Scene5_BrainRadiator: React.FC = () => {
             {/* Alert / Exclamation Icon */}
             <g transform="translate(0, -170)">
               <circle cx="0" cy="0" r="24" fill="#0f172a" stroke="#f43f5e" strokeWidth="3" />
-              <text x="0" y="8" fill="#f43f5e" fontSize="22" fontWeight="900" textAnchor="middle">⚡</text>
+              <path d="M 2 -11 L -7 1 L 0 1 L -2 11 L 7 -1 L 0 -1 Z" fill="#f43f5e" />
             </g>
 
             {/* Body / Fur Tunic */}
@@ -358,7 +345,7 @@ export const Scene5_BrainRadiator: React.FC = () => {
 
             {/* Label */}
             <text x="0" y="118" fill="#fbcfe8" fontSize="18" fontWeight="900" textAnchor="middle" fontFamily="'Fredoka', sans-serif">
-              Ikutan Nguap! 😲
+              Ikutan Nguap!
             </text>
           </g>
 
@@ -370,9 +357,10 @@ export const Scene5_BrainRadiator: React.FC = () => {
               width="760"
               height="84"
               rx="22"
-              fill="rgba(15, 23, 42, 0.92)"
+              fill="rgba(15, 23, 42, 0.95)"
               stroke="#f59e0b"
               strokeWidth="3"
+              filter="drop-shadow(0 12px 28px rgba(245, 158, 11, 0.45))"
             />
             <text
               x="0"
@@ -394,7 +382,7 @@ export const Scene5_BrainRadiator: React.FC = () => {
               textAnchor="middle"
               fontFamily="'Plus Jakarta Sans', sans-serif"
             >
-              membuat seluruh kawanan tetap waspada dari predator malam! 🐆🛡️
+              membuat seluruh kawanan tetap waspada dari predator malam!
             </text>
           </g>
         </g>

@@ -57,7 +57,7 @@ export const Scene4_BrainDiagnosis: React.FC = () => {
             letterSpacing="1"
             fontFamily="'Fredoka', sans-serif"
           >
-            🔬 DIAGNOSA: HYPNIC JERK
+            DIAGNOSA: HYPNIC JERK
           </text>
         </g>
 
@@ -85,7 +85,7 @@ export const Scene4_BrainDiagnosis: React.FC = () => {
               letterSpacing="1"
               fontFamily="'Fredoka', sans-serif"
             >
-              ✅ 70% ORANG PERNAH ALAMI!
+              70% ORANG PERNAH ALAMI!
             </text>
           </g>
         )}

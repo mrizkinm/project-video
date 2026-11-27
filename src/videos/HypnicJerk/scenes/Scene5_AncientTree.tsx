@@ -108,7 +108,7 @@ export const Scene5_AncientTree: React.FC = () => {
             letterSpacing="1"
             fontFamily="'Fredoka', sans-serif"
           >
-            🌳 REFLEKS PURBA: TIDUR DI POHON
+            REFLEKS PURBA: TIDUR DI POHON
           </text>
         </g>
 
@@ -139,7 +139,7 @@ export const Scene5_AncientTree: React.FC = () => {
               textAnchor="middle"
               fontFamily="'Fredoka', sans-serif"
             >
-              💥 "Gawat! Tubuh kita jatuh dari dahan!"
+              "Gawat! Tubuh kita jatuh dari dahan!"
             </text>
           </g>
         )}
@@ -302,7 +302,7 @@ export const Scene5_AncientTree: React.FC = () => {
             textAnchor="middle"
             fontFamily="'Fredoka', sans-serif"
           >
-            🧠 OTAK PURBA
+            OTAK PURBA
           </text>
         </g>
 

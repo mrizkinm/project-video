@@ -2,7 +2,7 @@ import React from 'react';
 import { interpolate, spring, useCurrentFrame, useVideoConfig } from 'remotion';
 
 interface ViralCaptionsProps {
-  badge: string;
+  badge?: string;
   badgeColor?: string;
   text: string;
   highlightWord?: string;
@@ -41,25 +41,27 @@ export const ViralCaptions: React.FC<ViralCaptionsProps> = ({
         pointerEvents: 'none',
       }}
     >
-      {/* Top Rounded Category Badge */}
-      <div
-        style={{
-          backgroundColor: badgeColor,
-          color: '#ffffff',
-          fontWeight: 900,
-          fontSize: 26,
-          padding: '10px 28px',
-          borderRadius: 40,
-          boxShadow: '0 8px 24px rgba(0,0,0,0.5)',
-          marginBottom: 16,
-          letterSpacing: 1.5,
-          fontFamily: "'Plus Jakarta Sans', sans-serif",
-          border: '3px solid #ffffff',
-          transform: `scale(${Math.max(0.9, popScale)})`,
-        }}
-      >
-        {badge}
-      </div>
+      {/* Top Rounded Category Badge (Optional - only rendered if provided) */}
+      {badge && (
+        <div
+          style={{
+            backgroundColor: badgeColor,
+            color: '#ffffff',
+            fontWeight: 900,
+            fontSize: 26,
+            padding: '10px 28px',
+            borderRadius: 40,
+            boxShadow: '0 8px 24px rgba(0,0,0,0.5)',
+            marginBottom: 16,
+            letterSpacing: 1.5,
+            fontFamily: "'Plus Jakarta Sans', sans-serif",
+            border: '3px solid #ffffff',
+            transform: `scale(${Math.max(0.9, popScale)})`,
+          }}
+        >
+          {badge}
+        </div>
+      )}
 
       {/* Main Kinetic Subtitle Box with Modern Soft Rounded Styling */}
       <div
