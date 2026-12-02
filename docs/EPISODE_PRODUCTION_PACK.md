@@ -438,13 +438,67 @@ Lagu apa yang paling sering nyangkut di kepalamu minggu ini? Tulis di bawah! �
 
 ---
 
-## 🔮 Roadmap Produksi Episode Mendatang (14 – 17)
+## 🧠 EPISODE 14: "Efek Dunning-Kruger: Ilmu Dikit Malah Sok Tahu?" (Dunning-Kruger Effect)
+* **File Video:** [out/Ep14_DunningKruger_final.mp4](file:///c:/more/project-video/out/Ep14_DunningKruger_final.mp4) (`30.13 detik` / `904 frames @ 30fps`, `1080x1920`, `11.0 MB` — **Seamless Loop + Full Environmental Storytelling**)
+* **Cover / Thumbnail:** [out/Ep14_Cover.png](file:///c:/more/project-video/out/Ep14_Cover.png)
+* **Pilar:** 🔵 Deep Mind-Blowing Science & Psikologi
+* **Status:** ✅ Selesai Render & Siap Diunggah
+* **Fenomena Ilmiah:** *Dunning-Kruger Effect, Mount Stupid, & Metacognitive Blind Spot*.
+* **Folder Voiceover:** `public/audio/ep14_voiceover/scene1.mp3` s/d `scene5.mp3`
+
+### 📱 Paket Teks Upload Episode 14 (Tinggal Copy-Paste):
+
+#### 1. Judul Video (48 karakter):
+* `Efek Dunning-Kruger: Ilmu Dikit Malah Sok Tahu?`
+
+#### 2. Naskah Caption / Deskripsi (Sesuai Aturan Rule 7):
+```text
+Kenapa orang yang ilmunya baru sedikit justru paling sok tahu? Itu jebakan Dunning-Kruger Effect karena otak butuh ilmu yang cukup dulu untuk sadar titik butanya sendiri! 🧠
+
+Kirim ke temanmu yang paling merasa paling tahu!
+#TibaTibaPaham #Psikologi #DunningKruger #SainsOtak
+```
+
+#### 3. Komentar Sematan Pertama (*Pinned Comment*):
+```text
+Pernah ketemu orang yang paling percaya diri padahal baru belajar dikit? Ceritain di bawah! 👇
+```
+
+---
+
+## 🧠 EPISODE 15: "Placebo vs Nocebo: Pikiran Bikin Sembuh/Sakit?" (Placebo & Nocebo Effect)
+* **File Video:** [out/ep15_placebo_nocebo.mp4](file:///c:/more/project-video/out/ep15_placebo_nocebo.mp4) (`35.00 detik` / `1050 frames @ 30fps`, `1080x1920`, `12.9 MB` — **Seamless Loop + Full Environmental Storytelling**)
+* **Cover / Thumbnail:** [out/Ep15_Cover.png](file:///c:/more/project-video/out/Ep15_Cover.png)
+* **Pilar:** 🔵 Deep Mind-Blowing Science & Psikologi
+* **Status:** ✅ Selesai Render & Siap Diunggah
+* **Fenomena Ilmiah:** *Placebo Effect (Endorfin/Dopamin), Nocebo Effect (Kortisol/Kecemasan), & Ekspektasi Otak*.
+* **Folder Voiceover:** `public/audio/ep15_voiceover/scene1.mp3` s/d `scene6.mp3` (Gemini TTS `gemini-3.8-flash-tts`, voice `Fenrir`)
+
+### 📱 Paket Teks Upload Episode 15 (Tinggal Copy-Paste):
+
+#### 1. Judul Video (47 karakter):
+* `Placebo vs Nocebo: Pikiran Bikin Sembuh/Sakit?`
+
+#### 2. Naskah Caption / Deskripsi (Sesuai Aturan Rule 7):
+```text
+Baru dioles salep hangat, kok pegalnya langsung reda padahal obatnya belum meresap? Itu bukti nyata Efek Placebo—otakmu punya apotek alami yang melepas endorfin, tapi kebalikannya (Nocebo) juga bisa bikin sakit beneran kalau kamu kebanyakan cemas. 🧠
+
+Pernah ngalamin yang mana nih, Placebo atau Nocebo? 👇
+#TibaTibaPaham #SainsTubuh #Psikologi #Placebo
+```
+
+#### 3. Komentar Sematan Pertama (*Pinned Comment*):
+```text
+Kamu lebih sering kena efek Placebo atau malah Nocebo pas lagi baca gejala penyakit di internet? Tulis di bawah! 👇
+```
+
+---
+
+## 🔮 Roadmap Produksi Episode Mendatang (16 – 17)
 *(Tersinkron dengan `docs/CONTENT_AND_MONETIZATION_STRATEGY.md` — Pilar 🔵 Deep Mind-Blowing Science & Psikologi)*
 
 | Episode | Judul Shorts (≤ 55 Karakter) | Konsep & Fokus Sains / Psikologi | Status Produksi |
 | :---: | :--- | :--- | :---: |
-| **EPISODE 14** | `Efek Dunning-Kruger: Ilmu Dikit Malah Sok Tahu?` *(48 kar)* | *Dunning-Kruger Effect:* Kenapa orang yang ilmunya sedikit justru paling sok tahu? (Metakognisi & Bias *Overconfidence*) | 📅 Terjadwal |
-| **EPISODE 15** | `Placebo vs Nocebo: Pikiran Bikin Sembuh/Sakit?` *(47 kar)* | *Placebo vs Nocebo:* Bukti kalau pikiranmu bisa bikin tubuh sembuh atau beneran sakit (Ekspektasi & Neurokimia Otak) | 📅 Terjadwal |
 | **EPISODE 16** | `Kenapa Sering Merasa Deja Vu? Ini Kata Sains!` *(46 kar)* | *Fenomena Déjà Vu:* Kenapa kita sering ngerasa deja vu? Apakah bukti alam semesta paralel atau kesalahan sinkronisasi memori? | 📅 Terjadwal |
 | **EPISODE 17** | `Paradoks Pilihan: Banyak Opsi Malah Bikin Stres?` *(48 kar)* | *Paradoks Pilihan:* Kenapa makin banyak pilihan malah bikin kita makin stres? (*Decision Fatigue* & Beban Kognitif) | 📅 Terjadwal |
 

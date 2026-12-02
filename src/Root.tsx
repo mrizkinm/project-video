@@ -28,6 +28,12 @@ import { ReadReceiptAnxietyCover } from './videos/ReadReceiptAnxiety/Cover';
 import { EarwormEffectVideo } from './videos/EarwormEffect/Composition';
 import { EarwormEffectCover } from './videos/EarwormEffect/Cover';
 import { FacebookCover } from './videos/IntroTibaTibaPaham/FacebookCover';
+import { DunningKrugerVideo } from './videos/DunningKruger/Composition';
+import { DunningKrugerCover } from './videos/DunningKruger/Cover';
+import { PlaceboNoceboVideo } from './videos/PlaceboNocebo/Composition';
+import { PlaceboNoceboCover } from './videos/PlaceboNocebo/Cover';
+import { DejaVuEffectVideo } from './videos/DejaVuEffect/Composition';
+import { DejaVuEffectCover } from './videos/DejaVuEffect/Cover';
 import { Scene1_ColdGoosebumps } from './videos/MerindingFrisson/scenes/Scene1_ColdGoosebumps';
 import { Scene2_TwoTypesParadox } from './videos/MerindingFrisson/scenes/Scene2_TwoTypesParadox';
 import { Scene3_ArrectorPiliAnatomy } from './videos/MerindingFrisson/scenes/Scene3_ArrectorPiliAnatomy';
@@ -582,6 +588,66 @@ export const Root: React.FC = () => {
         fps={30}
         width={1640}
         height={924}
+      />
+
+      {/* VIDEO 14: Dunning-Kruger Effect (30.13 seconds / 904 frames @ 30 fps) */}
+      <Composition
+        id="DunningKruger"
+        component={DunningKrugerVideo}
+        durationInFrames={904}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+
+      {/* EPISODE 14 COVER */}
+      <Composition
+        id="Ep14-Cover"
+        component={DunningKrugerCover}
+        durationInFrames={1}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+
+      {/* VIDEO 15: Placebo vs Nocebo (35.00 seconds / 1050 frames @ 30 fps) */}
+      <Composition
+        id="PlaceboNocebo"
+        component={PlaceboNoceboVideo}
+        durationInFrames={1050}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+
+      {/* EPISODE 15 COVER */}
+      <Composition
+        id="Ep15-Cover"
+        component={PlaceboNoceboCover}
+        durationInFrames={1}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+
+      {/* VIDEO 16: Deja Vu Effect (34.00 seconds / 1020 frames @ 30 fps) */}
+      <Composition
+        id="DejaVuEffect"
+        component={DejaVuEffectVideo}
+        durationInFrames={1020}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+
+      {/* EPISODE 16 COVER */}
+      <Composition
+        id="Ep16-Cover"
+        component={DejaVuEffectCover}
+        durationInFrames={1}
+        fps={30}
+        width={1080}
+        height={1920}
       />
     </>
   );

@@ -25,6 +25,9 @@ interface MainCharacterProps {
   rightArmPose?: 'normal' | 'none';
   twitchingEye?: TwitchingEye;
   outfit?: 'default' | 'shorts';
+  shirtColor?: 'blue' | 'emerald' | 'purple';
+  hairStyle?: 'curtain' | 'spiky';
+  glasses?: boolean;
 }
 
 export const MainCharacter: React.FC<MainCharacterProps> = ({
@@ -39,6 +42,9 @@ export const MainCharacter: React.FC<MainCharacterProps> = ({
   rightArmPose = 'normal',
   twitchingEye = 'none',
   outfit = 'default',
+  shirtColor = 'blue',
+  hairStyle = 'curtain',
+  glasses = false,
 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -88,18 +94,21 @@ export const MainCharacter: React.FC<MainCharacterProps> = ({
   const squintAmount = isSpasming ? Math.max(0, Math.sin(twitchFreq * 1.5)) * 2.8 : 0;
 
   // Palette: Modern Young Adult Vector Explainer (Kurzgesagt / Webtoon aesthetic)
-  const skinLight = '#fde3d0';
-  const skinMid = '#f7c5a4';
-  const skinShadow = '#e09e78';
-  const hairDark = '#181826';
+  const skinLight = hairStyle === 'spiky' ? '#f8d5b8' : '#fde3d0';
+  const skinMid = hairStyle === 'spiky' ? '#eab48b' : '#f7c5a4';
+  const skinShadow = hairStyle === 'spiky' ? '#cc895d' : '#e09e78';
+  const hairDark = hairStyle === 'spiky' ? '#291509' : '#181826';
   const hairMid = '#2a283e';
-  const sweaterPrimary = '#0284c7';
-  const sweaterAccent = '#38bdf8';
-  const sweaterDark = '#0369a1';
+  const sweaterPrimary =
+    shirtColor === 'emerald' ? '#10b981' : shirtColor === 'purple' ? '#9333ea' : '#0284c7';
+  const sweaterAccent =
+    shirtColor === 'emerald' ? '#34d399' : shirtColor === 'purple' ? '#c084fc' : '#38bdf8';
+  const sweaterDark =
+    shirtColor === 'emerald' ? '#047857' : shirtColor === 'purple' ? '#6b21a8' : '#0369a1';
   const pantsColor = '#1e293b';
   const pantsShadow = '#0f172a';
   const sneakerSole = '#ffffff';
-  const armStroke = outfit === 'shorts' ? 'url(#skinGradModern)' : 'url(#sweaterGradModern)';
+  const armStroke = outfit === 'shorts' ? 'url(#skinGradModern)' : `url(#sweaterGradModern-${shirtColor})`;
 
   return (
     <g transform={`scale(${flipX ? -scale : scale}, ${scale})`}>
@@ -129,7 +138,7 @@ export const MainCharacter: React.FC<MainCharacterProps> = ({
           <path d="M -56 -20 C -62 -105 62 -105 56 -20 C 50 -8 38 2 30 -6 C 20 -18 12 -34 0 -34 C -12 -34 -20 -18 -30 -6 C -38 2 -50 -8 -56 -20 Z" />
         </clipPath>
 
-        <linearGradient id="sweaterGradModern" x1="0%" y1="0%" x2="0%" y2="100%">
+        <linearGradient id={`sweaterGradModern-${shirtColor}`} x1="0%" y1="0%" x2="0%" y2="100%">
           <stop offset="0%" stopColor={sweaterAccent} />
           <stop offset="45%" stopColor={sweaterPrimary} />
           <stop offset="100%" stopColor={sweaterDark} />
@@ -237,7 +246,7 @@ export const MainCharacter: React.FC<MainCharacterProps> = ({
         {/* ── TORSO: MODERN CREWNECK SWEATER / SHORT-SLEEVE TEE ── */}
         <path
           d="M -68 -148 C -82 -80 -70 0 -52 30 L 52 30 C 70 0 82 -80 68 -148 C 36 -160 -36 -160 -68 -148 Z"
-          fill="url(#sweaterGradModern)"
+          fill={`url(#sweaterGradModern-${shirtColor})`}
           stroke={sweaterDark}
           strokeWidth="4"
         />
@@ -310,40 +319,52 @@ export const MainCharacter: React.FC<MainCharacterProps> = ({
             strokeWidth="3.5"
           />
 
-          {/* ── MODERN CURTAIN HAIR WITH RICH TEXTURE & LIGHTING (CLIPPED) ── */}
-          <g clipPath="url(#hairClipModern)">
-            {/* 1. Base Hair Volume */}
-            <path
-              d="M -56 -20 C -62 -105 62 -105 56 -20 C 50 -8 38 2 30 -6 C 20 -18 12 -34 0 -34 C -12 -34 -20 -18 -30 -6 C -38 2 -50 -8 -56 -20 Z"
-              fill="url(#hairGradModern)"
-            />
-
-            {/* 2. Soft Organic Hair Highlights (Subtle sheen along hair curvature) */}
-            <path
-              d="M -38 -74 Q 0 -86 38 -74 C 24 -82 0 -83 -38 -74 Z"
-              fill="#818cf8"
-              opacity="0.35"
-            />
-            <path
-              d="M -22 -78 Q 0 -86 22 -78"
-              stroke="#ffffff"
-              strokeWidth="2"
-              strokeLinecap="round"
-              fill="none"
-              opacity="0.35"
-            />
-
-            {/* 3. Subtle Hair Flow Strands (Natural texture following curtain curvature) */}
-            <g stroke="#433f66" strokeLinecap="round" fill="none" opacity="0.6">
-              {/* Parting flow lines */}
-              <path d="M -5 -38 C -15 -42 -28 -34 -42 -22" strokeWidth="2" />
-              <path d="M 5 -38 C 15 -42 28 -34 42 -22" strokeWidth="2" />
-              
-              {/* Side flow strands */}
-              <path d="M -18 -66 C -32 -56 -44 -40 -48 -24" strokeWidth="1.8" />
-              <path d="M 18 -66 C 32 -56 44 -40 48 -24" strokeWidth="1.8" />
+          {/* ── HAIR: CURTAIN OR SPIKY/SIDE-SWEPT ── */}
+          {hairStyle === 'spiky' ? (
+            <g>
+              <path
+                d="M -54 -22 C -62 -78 -36 -108 -10 -98 C 4 -116 32 -106 38 -88 C 58 -92 64 -52 54 -22 C 42 -36 16 -46 -12 -38 C -30 -32 -42 -26 -54 -22 Z"
+                fill="#451a03"
+                stroke="#291509"
+                strokeWidth="2.5"
+              />
+              <path d="M -28 -68 Q 0 -86 30 -64" stroke="#92400e" strokeWidth="3.5" strokeLinecap="round" fill="none" opacity="0.6" />
             </g>
-          </g>
+          ) : (
+            <g clipPath="url(#hairClipModern)">
+              {/* 1. Base Hair Volume */}
+              <path
+                d="M -56 -20 C -62 -105 62 -105 56 -20 C 50 -8 38 2 30 -6 C 20 -18 12 -34 0 -34 C -12 -34 -20 -18 -30 -6 C -38 2 -50 -8 -56 -20 Z"
+                fill="url(#hairGradModern)"
+              />
+
+              {/* 2. Soft Organic Hair Highlights (Subtle sheen along hair curvature) */}
+              <path
+                d="M -38 -74 Q 0 -86 38 -74 C 24 -82 0 -83 -38 -74 Z"
+                fill="#818cf8"
+                opacity="0.35"
+              />
+              <path
+                d="M -22 -78 Q 0 -86 22 -78"
+                stroke="#ffffff"
+                strokeWidth="2"
+                strokeLinecap="round"
+                fill="none"
+                opacity="0.35"
+              />
+
+              {/* 3. Subtle Hair Flow Strands (Natural texture following curtain curvature) */}
+              <g stroke="#433f66" strokeLinecap="round" fill="none" opacity="0.6">
+                {/* Parting flow lines */}
+                <path d="M -5 -38 C -15 -42 -28 -34 -42 -22" strokeWidth="2" />
+                <path d="M 5 -38 C 15 -42 28 -34 42 -22" strokeWidth="2" />
+                
+                {/* Side flow strands */}
+                <path d="M -18 -66 C -32 -56 -44 -40 -48 -24" strokeWidth="1.8" />
+                <path d="M 18 -66 C 32 -56 44 -40 48 -24" strokeWidth="1.8" />
+              </g>
+            </g>
+          )}
 
           {/* Healthy Cheek Blush */}
           <ellipse cx="-30" cy="22" rx="11" ry="6" fill="#f43f5e" opacity="0.2" />
@@ -358,6 +379,15 @@ export const MainCharacter: React.FC<MainCharacterProps> = ({
             strokeLinejoin="round"
             fill="none"
           />
+
+          {/* Optional Round Glasses */}
+          {glasses && (
+            <g stroke="#facc15" strokeWidth="3.2" fill="rgba(255,255,255,0.08)">
+              <circle cx="-22" cy="6" r="15" />
+              <circle cx="22" cy="6" r="15" />
+              <line x1="-7" y1="6" x2="7" y2="6" strokeWidth="3" />
+            </g>
+          )}
 
           {/* ── FACIAL EXPRESSIONS BY MOOD ── */}
           {isBlinking ? (
@@ -645,7 +675,7 @@ export const MainCharacter: React.FC<MainCharacterProps> = ({
             {outfit === 'shorts' && (
               <path
                 d="M -66 -140 Q -84 -144 -78 -166"
-                stroke="url(#sweaterGradModern)"
+                stroke={`url(#sweaterGradModern-${shirtColor})`}
                 strokeWidth="32"
                 strokeLinecap="round"
                 fill="none"
@@ -666,7 +696,7 @@ export const MainCharacter: React.FC<MainCharacterProps> = ({
             {outfit === 'shorts' && (
               <path
                 d="M -66 -140 Q -76 -110 -78 -86"
-                stroke="url(#sweaterGradModern)"
+                stroke={`url(#sweaterGradModern-${shirtColor})`}
                 strokeWidth="32"
                 strokeLinecap="round"
                 fill="none"
@@ -710,7 +740,7 @@ export const MainCharacter: React.FC<MainCharacterProps> = ({
             {outfit === 'shorts' && (
               <path
                 d="M 66 -140 Q 84 -144 78 -166"
-                stroke="url(#sweaterGradModern)"
+                stroke={`url(#sweaterGradModern-${shirtColor})`}
                 strokeWidth="32"
                 strokeLinecap="round"
                 fill="none"
@@ -742,7 +772,7 @@ export const MainCharacter: React.FC<MainCharacterProps> = ({
             {outfit === 'shorts' && (
               <path
                 d="M 66 -140 Q 76 -110 78 -86"
-                stroke="url(#sweaterGradModern)"
+                stroke={`url(#sweaterGradModern-${shirtColor})`}
                 strokeWidth="32"
                 strokeLinecap="round"
                 fill="none"

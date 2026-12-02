@@ -60,9 +60,9 @@ Mengacu pada evaluasi analitik Shorts (`Stayed to Watch >= 65%`, `APV >= 85%–1
 | Waktu | Tahapan | Standar Visual & Audio Wajib | Tujuan Algoritma |
 | :--- | :--- | :--- | :--- |
 | **0 – 4s**<br>*(Scene 1)* | **Frame-0 Disruption Hook** | **100% Latar Kondisi Real (Tanpa `ParticleBackground`):** Kamar, gerbong KRL, atau tepi kolam nyata sesuai judul. Karakter & objek langsung beraksi sejak Frame 0 + *hook headline* kontras tinggi (2–4 kata) + SFX Pop. | Menghentikan *swipe* pada 1.5 detik pertama (*anti-scroll*). |
-| **4 – 10s**<br>*(Scene 2)* | **Konflik / Mitos vs Realita** | Latar `ParticleBackground` gelap atmosferik + ilustrasi perbandingan organik (*anti-PPT*) + *gravity drop-in* token penekanan. | Validasi cepat: *"Ini kejadian di aku banget!"* |
-| **10 – 22s**<br>*(Scene 3)* | **Mekanisme Sains Inti** | Anatomi otak/organ vektor presisi + `BrainMascot` / siluet anatomi. Dipecah menjadi sub-fase tiap 2–3 detik dengan **crossfade 15–18 frame** (*anti-hard-cut*, minim teks statis). | Memicu *"Ooh gitu!"* tanpa membosankan layar. |
-| **22 – 31s**<br>*(Scene 4)* | **Plot Twist / Solusi Praktis** | Trik nyata yang langsung bisa dipraktikkan penonton (komponen visual asli + animasi *line drawing* `strokeDashoffset`). | Nilai guna praktis (*high save & share rate*). |
+| **4 – 10s**<br>*(Scene 2)* | **Konflik / Mitos vs Realita** | **Latar metafora ruang nyata bernuansa *moody dark*** (misal pegunungan berkabut, meja kerja vs awan badai) + ilustrasi organik (*anti-PPT*) + *gravity drop-in* token penekanan. | Validasi cepat: *"Ini kejadian di aku banget!"* |
+| **10 – 22s**<br>*(Scene 3)* | **Mekanisme Sains Inti** | **Lingkungan tematik nyata / anatomi** (misal perpustakaan gelap bersenter, penampang otak, klinik) + `BrainMascot`. Dipecah menjadi sub-fase tiap 2–3 detik dengan **crossfade 15–18 frame** (*anti-hard-cut*, minim teks statis). | Memicu *"Ooh gitu!"* tanpa membosankan layar. |
+| **22 – 31s**<br>*(Scene 4)* | **Plot Twist / Solusi Praktis** | Trik nyata dalam ruang tematik hangat (misal ruang belajar terang, meja praktik) + komponen visual asli & animasi *line drawing* (`strokeDashoffset`). | Nilai guna praktis (*high save & share rate*). |
 | **31 – 35s**<br>*(Scene 5)* | **Pixel-Aligned Seamless Loop** | Koordinat latar real & karakter **100% identik piksel 1:1** dengan Frame 0 Scene 1. `CameraRig` kembali ke `scale = 1.0`. Pita ajakan *share* ringkas ditaruh di zona kosong atas. | *Rewatch retention > 100%* tanpa sinyal outro kaku. |
 
 ### Aturan Pendukung Wajib (`GEMINI.md`):

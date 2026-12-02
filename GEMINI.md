@@ -70,9 +70,9 @@ Dokumen ini adalah pedoman wajib (*hard rules*) untuk agen dan tim produksi vide
 - **Minimal Teks Statis & Utamakan Komponen Visual Asli (*Show, Don't Write*):**
   - **DILARANG** memenuhi scene dengan teks penjelasan panjang, sub-label berulang, atau pill indikator langkah yang sudah dibacakan oleh `ViralCaptions`.
   - Utamakan **komponen visual asli yang menggambarkan scene** (ilustrasi anatomi, objek nyata, ekspresi karakter, atau properti antropomorfik). Teks di dalam scene cukup berupa **label singkat 1–3 kata** (atau *hook headline* 2–4 kata di Scene 1).
-- **Latar Kondisi Real Tanpa Partikel di Scene Awal (Real-World Opening Environment):**
-  - Pada **Scene 1** (dan scene penutup jika memakai *Seamless Loop* 1:1), **DILARANG** menggunakan `ParticleBackground` atau partikel abstrak apabila setting cerita berada di keadaan nyata (misal di dalam kamar, dapur, kantor, atau jalanan).
-  - Scene awal wajib menampilkan **latar kondisi real yang utuh** sesuai judul (misal kamar nyata: dinding, lantai/karpet, jendela + tirai, rak buku, jam dinding, meja, lampu, dan properti yang relevan). `ParticleBackground` gelap atmosferik hanya digunakan pada scene penjelasan sains/mekanisme otak (Scene 2–4).
+- **Latar Kondisi Real & Metafora Ruang Nyata di Seluruh Scene (*Full Environmental Storytelling*):**
+  - Pada **Scene 1** (dan scene penutup jika memakai *Seamless Loop* 1:1), **DILARANG** menggunakan `ParticleBackground` atau partikel abstrak apabila setting cerita berada di keadaan nyata (misal di dalam kamar, kafe diskusi, gerbong KRL, atau tepi kolam). Wajib menampilkan latar kondisi real yang utuh.
+  - Pada **Scene 2–4 (Penjelasan Sains)**, utamakan **metafora ruang nyata yang tematik dan bernuansa *moody dark*** (misal pegunungan berkabut untuk kurva *Mount Stupid*, perpustakaan raksasa gelap bersenter untuk *Blind Spot*, ruang belajar hangat untuk solusi, klinik/apotek untuk *Placebo*, atau lorong rak supermarket untuk *Paradoks Pilihan*) daripada sekadar ikon di atas latar partikel abstrak kosong. Jika memakai `ParticleBackground`, hanya sebagai pelapis tipis dan tidak boleh menggantikan latar lingkungan utama.
 
 ---
 
