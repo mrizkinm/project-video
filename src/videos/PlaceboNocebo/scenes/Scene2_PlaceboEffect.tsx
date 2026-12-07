@@ -27,7 +27,7 @@ export const Scene2_PlaceboEffect: React.FC = () => {
   const glowPulse = 0.8 + Math.sin((frame / fps) * Math.PI * 3) * 0.2;
 
   return (
-    <CameraRig zoomFrom={1.0} zoomTo={1.05} startFrame={0} endFrame={197}>
+    <CameraRig zoomFrom={1.0} zoomTo={1.05} startFrame={0} endFrame={196}>
       <AbsoluteFill style={{ backgroundColor: '#0b1120' }}>
         {/* Lapisan atmosfer tipis di belakang ruang lab moody dark */}
         <ParticleBackground theme="cyber" />

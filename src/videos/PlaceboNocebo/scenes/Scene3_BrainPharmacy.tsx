@@ -41,7 +41,7 @@ export const Scene3_BrainPharmacy: React.FC = () => {
   });
 
   return (
-    <CameraRig zoomFrom={1.0} zoomTo={1.06} startFrame={0} endFrame={249}>
+    <CameraRig zoomFrom={1.0} zoomTo={1.06} startFrame={0} endFrame={244}>
       <AbsoluteFill style={{ backgroundColor: '#0b1120' }}>
         <ParticleBackground theme="darkblue" />
 

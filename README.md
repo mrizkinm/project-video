@@ -38,6 +38,7 @@ Repositori ini memuat seluruh kode sumber, aset vektor, sistem animasi berbasis 
 | **13** | Earworm Effect (Lagu Nyangkut) | `EarwormEffect` | [Ep13_EarwormEffect_final.mp4](file:///c:/more/project-video/out/Ep13_EarwormEffect_final.mp4) | [Ep13_Cover.png](file:///c:/more/project-video/out/Ep13_Cover.png) |
 | **14** | Dunning-Kruger Effect | `DunningKruger` | [Ep14_DunningKruger_final.mp4](file:///c:/more/project-video/out/Ep14_DunningKruger_final.mp4) | [Ep14_Cover.png](file:///c:/more/project-video/out/Ep14_Cover.png) |
 | **15** | Placebo vs Nocebo (Pikiran Sembuh/Sakit) | `PlaceboNocebo` | [ep15_placebo_nocebo.mp4](file:///c:/more/project-video/out/ep15_placebo_nocebo.mp4) | [Ep15_Cover.png](file:///c:/more/project-video/out/Ep15_Cover.png) |
+| **16** | Kenapa Sering Merasa Deja Vu? | `DejaVuEffect` | [ep16_deja_vu.mp4](file:///c:/more/project-video/out/ep16_deja_vu.mp4) | [Ep16_Cover.png](file:///c:/more/project-video/out/Ep16_Cover.png) |
 
 *Paket naskah, judul Shorts, caption, dan pinned comment siap copas tersimpan di [docs/EPISODE_PRODUCTION_PACK.md](file:///c:/more/project-video/docs/EPISODE_PRODUCTION_PACK.md). Sampul Facebook Page tersedia di [out/Facebook_Cover.png](file:///c:/more/project-video/out/Facebook_Cover.png).*
 
@@ -49,12 +50,12 @@ Repositori ini memuat seluruh kode sumber, aset vektor, sistem animasi berbasis 
 project-video/
 ├── docs/                               # Dokumentasi Produksi, Strategi & Katalog
 ├── public/
-│   ├── audio/                          # Voiceover ep2..ep15, BGM, dan SFX
+│   ├── audio/                          # Voiceover ep2..ep16, BGM, dan SFX
 │   └── fonts/                          # Fredoka.ttf & PlusJakartaSans.ttf
 ├── src/
 │   ├── Root.tsx                        # Pendaftaran Composition & Cover
 │   ├── shared/                         # MainCharacter, BrainMascot, CameraRig, ViralCaptions
-│   └── videos/                         # Folder tiap episode (Ep 0–15)
+│   └── videos/                         # Folder tiap episode (Ep 0–16)
 ├── out/                                # Output MP4 & Cover PNG
 ├── GEMINI.md                           # Hard rules produksi video
 ├── PRD.md                              # Product Requirements Document

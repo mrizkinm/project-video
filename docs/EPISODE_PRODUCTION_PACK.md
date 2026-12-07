@@ -467,7 +467,7 @@ Pernah ketemu orang yang paling percaya diri padahal baru belajar dikit? Ceritai
 ---
 
 ## 🧠 EPISODE 15: "Placebo vs Nocebo: Pikiran Bikin Sembuh/Sakit?" (Placebo & Nocebo Effect)
-* **File Video:** [out/ep15_placebo_nocebo.mp4](file:///c:/more/project-video/out/ep15_placebo_nocebo.mp4) (`35.00 detik` / `1050 frames @ 30fps`, `1080x1920`, `12.9 MB` — **Seamless Loop + Full Environmental Storytelling**)
+* **File Video:** [out/ep15_placebo_nocebo.mp4](file:///c:/more/project-video/out/ep15_placebo_nocebo.mp4) (`35.27 detik` / `1058 frames @ 30fps`, `1080x1920`, `13.1 MB` — **Seamless Loop + Full Environmental Storytelling**)
 * **Cover / Thumbnail:** [out/Ep15_Cover.png](file:///c:/more/project-video/out/Ep15_Cover.png)
 * **Pilar:** 🔵 Deep Mind-Blowing Science & Psikologi
 * **Status:** ✅ Selesai Render & Siap Diunggah
@@ -494,12 +494,39 @@ Kamu lebih sering kena efek Placebo atau malah Nocebo pas lagi baca gejala penya
 
 ---
 
-## 🔮 Roadmap Produksi Episode Mendatang (16 – 17)
+## 🧠 EPISODE 16: "Kenapa Sering Merasa Deja Vu? Ini Kata Sains!" (Déjà Vu Effect)
+* **File Video:** [out/ep16_deja_vu.mp4](file:///c:/more/project-video/out/ep16_deja_vu.mp4) (`29.03 detik` / `871 frames @ 30fps`, `1080x1920`, `10.8 MB` — **Seamless Loop + Full Environmental Storytelling**)
+* **Cover / Thumbnail:** [out/Ep16_Cover.png](file:///c:/more/project-video/out/Ep16_Cover.png)
+* **Pilar:** 🔵 Deep Mind-Blowing Science & Psikologi
+* **Status:** ✅ Selesai Render & Siap Diunggah
+* **Fenomena Ilmiah:** *Déjà Vu, Lobus Temporal, & Kesalahan Sinkronisasi Jalur Memori*.
+* **Folder Voiceover:** `public/audio/ep16_voiceover/scene1.mp3` s/d `scene5.mp3`
+
+### 📱 Paket Teks Upload Episode 16 (Tinggal Copy-Paste):
+
+#### 1. Judul Video (46 karakter):
+* `Kenapa Sering Merasa Deja Vu? Ini Kata Sains!`
+
+#### 2. Naskah Caption / Deskripsi (Sesuai Aturan Rule 7):
+```text
+Rasanya momen ini kayak pernah terjadi sebelumnya? Itu bukan ramalan atau alam semesta paralel, tapi glitch memori saat sinyal di lobus temporal salah masuk ke jalur memori jangka panjang. 🧠
+
+Kamu paling sering kena Deja Vu pas lagi ngapain? 👇
+#TibaTibaPaham #DejaVu #SainsOtak #Psikologi
+```
+
+#### 3. Komentar Sematan Pertama (*Pinned Comment*):
+```text
+Pernah ngalamin Deja Vu yang bikin merinding atau mikir keras? Ceritain momennya di bawah! 👇
+```
+
+---
+
+## 🔮 Roadmap Produksi Episode Mendatang (17)
 *(Tersinkron dengan `docs/CONTENT_AND_MONETIZATION_STRATEGY.md` — Pilar 🔵 Deep Mind-Blowing Science & Psikologi)*
 
 | Episode | Judul Shorts (≤ 55 Karakter) | Konsep & Fokus Sains / Psikologi | Status Produksi |
 | :---: | :--- | :--- | :---: |
-| **EPISODE 16** | `Kenapa Sering Merasa Deja Vu? Ini Kata Sains!` *(46 kar)* | *Fenomena Déjà Vu:* Kenapa kita sering ngerasa deja vu? Apakah bukti alam semesta paralel atau kesalahan sinkronisasi memori? | 📅 Terjadwal |
 | **EPISODE 17** | `Paradoks Pilihan: Banyak Opsi Malah Bikin Stres?` *(48 kar)* | *Paradoks Pilihan:* Kenapa makin banyak pilihan malah bikin kita makin stres? (*Decision Fatigue* & Beban Kognitif) | 📅 Terjadwal |
 
 

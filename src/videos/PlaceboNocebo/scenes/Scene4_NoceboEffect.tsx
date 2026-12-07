@@ -26,7 +26,7 @@ export const Scene4_NoceboEffect: React.FC = () => {
   const screenFlicker = 0.78 + Math.sin((frame / fps) * Math.PI * 6) * 0.22;
 
   return (
-    <CameraRig zoomFrom={1.0} zoomTo={1.05} startFrame={0} endFrame={238}>
+    <CameraRig zoomFrom={1.0} zoomTo={1.05} startFrame={0} endFrame={244}>
       <AbsoluteFill style={{ backgroundColor: '#110b14' }}>
         <ParticleBackground theme="rose" />
 

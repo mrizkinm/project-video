@@ -12,16 +12,16 @@ export const Scene4_FatigueHack: React.FC = () => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
 
-  const charge = interpolate(frame, [40, 185], [0.22, 0.96], {
+  const charge = interpolate(frame, [30, 145], [0.22, 0.96], {
     extrapolateLeft: 'clamp',
     extrapolateRight: 'clamp',
   });
-  const isCharged = frame > 140;
-  const card1 = spring({ frame: Math.max(0, frame - 90), fps, config: { damping: 12, stiffness: 170 } });
-  const card2 = spring({ frame: Math.max(0, frame - 104), fps, config: { damping: 12, stiffness: 170 } });
+  const isCharged = frame > 115;
+  const card1 = spring({ frame: Math.max(0, frame - 70), fps, config: { damping: 12, stiffness: 170 } });
+  const card2 = spring({ frame: Math.max(0, frame - 84), fps, config: { damping: 12, stiffness: 170 } });
 
   return (
-    <CameraRig zoomFrom={1.0} zoomTo={1.05} startFrame={0} endFrame={276}>
+    <CameraRig zoomFrom={1.0} zoomTo={1.05} startFrame={0} endFrame={206}>
       <AbsoluteFill style={{ backgroundColor: '#0b1817' }}>
         <ParticleBackground theme="emerald" />
 

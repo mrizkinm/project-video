@@ -13,12 +13,12 @@ import { ParticleBackground } from '../../../shared/effects/ParticleBackground';
 export const Scene3_TemporalLobe: React.FC = () => {
   const frame = useCurrentFrame();
 
-  const phase3AOpacity = interpolate(frame, [168, 184], [1, 0], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
-  const phase3BOpacity = interpolate(frame, [168, 184], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
-  const routeDraw = interpolate(frame, [185, 290], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
+  const phase3AOpacity = interpolate(frame, [124, 140], [1, 0], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
+  const phase3BOpacity = interpolate(frame, [124, 140], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
+  const routeDraw = interpolate(frame, [142, 235], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
 
   return (
-    <CameraRig zoomFrom={1.0} zoomTo={1.06} startFrame={0} endFrame={360}>
+    <CameraRig zoomFrom={1.0} zoomTo={1.06} startFrame={0} endFrame={280}>
       <AbsoluteFill style={{ backgroundColor: '#0b1120' }}>
         <ParticleBackground theme="darkblue" />
 

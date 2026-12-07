@@ -17,7 +17,7 @@ export const Scene2_MythVsGlitch: React.FC = () => {
   const crossOffset = interpolate(crossProgress, [0, 1], [240, 0]);
 
   return (
-    <CameraRig zoomFrom={1.0} zoomTo={1.05} startFrame={0} endFrame={180}>
+    <CameraRig zoomFrom={1.0} zoomTo={1.05} startFrame={0} endFrame={175}>
       <AbsoluteFill style={{ backgroundColor: '#0b0f1d' }}>
         <ParticleBackground theme="purple" />
 

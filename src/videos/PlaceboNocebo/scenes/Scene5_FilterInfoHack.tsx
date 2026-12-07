@@ -19,7 +19,7 @@ export const Scene5_FilterInfoHack: React.FC = () => {
   ];
 
   return (
-    <CameraRig zoomFrom={1.0} zoomTo={1.04} startFrame={0} endFrame={156}>
+    <CameraRig zoomFrom={1.0} zoomTo={1.04} startFrame={0} endFrame={167}>
       <AbsoluteFill style={{ backgroundColor: '#0b1918' }}>
         <ParticleBackground theme="emerald" />
 

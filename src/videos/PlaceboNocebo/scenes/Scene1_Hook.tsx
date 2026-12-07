@@ -20,7 +20,7 @@ export const Scene1_Hook: React.FC = () => {
   const scaleY = interpolate(headlineSpring, [0, 0.65, 1], [0.9, 1.03, 1.0]);
 
   return (
-    <CameraRig zoomFrom={1.0} zoomTo={1.05} startFrame={0} endFrame={130}>
+    <CameraRig zoomFrom={1.0} zoomTo={1.05} startFrame={0} endFrame={124}>
       <AbsoluteFill style={{ backgroundColor: '#1e293b' }}>
         <SalepLivingRoomStage warmGlowIntensity={1} />
 

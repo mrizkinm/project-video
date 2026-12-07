@@ -126,4 +126,4 @@ Gunakan panduan matriks tema di bawah ini saat memproduksi episode baru:
   * `bell.wav` — Momen kemenangan/eureka/CTA (`volume=0.16`)
 * **Voiceover (`public/audio/`):**
   * `intro_voiceover/` (Intro channel)
-  * `voiceover/` (Episode 1) & `ep2_voiceover/` s/d `ep14_voiceover/` (Episode 2–14)
+  * `voiceover/` (Episode 1) & `ep2_voiceover/` s/d `ep16_voiceover/` (Episode 2–16)

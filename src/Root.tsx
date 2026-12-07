@@ -610,11 +610,11 @@ export const Root: React.FC = () => {
         height={1920}
       />
 
-      {/* VIDEO 15: Placebo vs Nocebo (35.00 seconds / 1050 frames @ 30 fps) */}
+      {/* VIDEO 15: Placebo vs Nocebo (35.27 seconds / 1058 frames @ 30 fps) */}
       <Composition
         id="PlaceboNocebo"
         component={PlaceboNoceboVideo}
-        durationInFrames={1050}
+        durationInFrames={1058}
         fps={30}
         width={1080}
         height={1920}
@@ -630,11 +630,11 @@ export const Root: React.FC = () => {
         height={1920}
       />
 
-      {/* VIDEO 16: Deja Vu Effect (34.00 seconds / 1020 frames @ 30 fps) */}
+      {/* VIDEO 16: Deja Vu Effect (29.03 seconds / 871 frames @ 30 fps) */}
       <Composition
         id="DejaVuEffect"
         component={DejaVuEffectVideo}
-        durationInFrames={1020}
+        durationInFrames={871}
         fps={30}
         width={1080}
         height={1920}
